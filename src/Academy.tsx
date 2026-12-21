@@ -81,7 +81,7 @@ export default function Academy({ grade, avatarId, onAvatar }: { grade: Grade; a
     const op = island.ops[rnd(0, island.ops.length - 1)];
     const question = makeQuestion(op, grade, 1);
     setQ(question);
-    setChoices(Math.random() < 0.5 ? choicesFor(question.answer) : null);
+    setChoices(Math.random() < 0.5 && question.answer >= 0 && question.skill !== 'الأعداد العشرية' ? choicesFor(question.answer) : null);
     setTyped(''); setAnswered(false); setMsg({ t: '', ok: null });
   }
   function openIsland(k: number) {
