@@ -1,4 +1,4 @@
-export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle';
+export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle' | 'geometry' | 'measurement' | 'data';
 export type Grade = 3 | 4 | 5 | 6;
 export type Stage = 1 | 2 | 3 | 4 | 5;
 export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number; trial?: {ok:boolean;ms:number}[]; misses?: number; slow?: boolean };
@@ -13,7 +13,38 @@ const pick = <T,>(items: T[]) => items[rand(items.length)];
 const clampLevel = (level:number):Stage => Math.max(1,Math.min(5,Math.round(level))) as Stage;
 
 /** يولّد فضاء مسائل كبيراً من قوالب وحجوم متعددة؛ لا يعتمد على بنك ثابت محدود. */
+/** أسئلة الهندسة والقياس والبيانات (للدروس التي لم تكن مرتبطة بمولد أسئلة). */
+function makeTopicQuestion(operation: 'geometry'|'measurement'|'data', grade: Grade, level: number): Question {
+  const stage=clampLevel(level), big=grade===5||grade===6?10:1;
+  const r=(min:number,max:number)=>min+rand(Math.max(1,max-min+1));
+  const mk=(prompt:string,answer:number,explanation:string,hint:string,strategy:string,skill:string):Question=>({prompt,answer,explanation,hint,strategy,skill,operation,level:stage as Stage});
+  if(operation==='geometry'){
+    const t=r(0,4);
+    if(t===0){const a=r(2,9+stage*4)*big,b=r(2,9+stage*4)*big;return mk(`مستطيل طوله ${a} سم وعرضه ${b} سم. ما مساحته بالسنتيمتر المربع؟`,a*b,`المساحة = الطول × العرض = ${a} × ${b} = ${a*b}`,'اضرب الطول في العرض.','حساب المساحة','المساحة والمحيط');}
+    if(t===1){const a=r(2,9+stage*4)*big,b=r(2,9+stage*4)*big;return mk(`مستطيل طوله ${a} سم وعرضه ${b} سم. ما محيطه؟`,2*(a+b),`المحيط = (الطول + العرض) × 2 = ${2*(a+b)}`,'اجمع الطول والعرض ثم ضاعف الناتج.','حساب المحيط','المساحة والمحيط');}
+    if(t===2){const s2=r(2,9+stage*4)*big;return mk(`مربع طول ضلعه ${s2} سم. ما محيطه؟`,4*s2,`المحيط = 4 × ${s2} = ${4*s2}`,'المربع له أربعة أضلاع متساوية.','حساب المحيط','المساحة والمحيط');}
+    const shapes:[string,number][]=[['المثلث',3],['المربع',4],['المستطيل',4],['الخماسي',5],['السداسي',6]];
+    if(t===3){const [n,c]=pick(shapes);return mk(`كم عدد أضلاع ${n}؟`,c,`${n} له ${c} أضلاع.`,'عُدّ الأضلاع واحداً واحداً.','تمييز الأشكال','الأشكال');}
+    return mk('كم عدد الأوجه في المكعب؟',6,'المكعب له 6 أوجه مربعة متساوية.','تخيّل المكعب من كل جهة.','تمييز الأشكال ثلاثية الأبعاد','الأشكال ثلاثية الأبعاد');
+  }
+  if(operation==='measurement'){
+    const t=r(0,4);
+    if(t===0){const m=r(2,9+stage*4)*big;return mk(`كم سنتيمتراً في ${m} متر؟`,m*100,`كل متر = 100 سم، إذن ${m} × 100 = ${m*100}`,'اضرب عدد الأمتار في 100.','تحويل الطول','الطول والمسافة');}
+    if(t===1){const h=r(1,2+stage),m=r(1,59);return mk(`${h} ساعة و${m} دقيقة = كم دقيقة؟`,h*60+m,`${h} × 60 + ${m} = ${h*60+m}`,'حوّل الساعات إلى دقائق ثم أضف الدقائق.','الزمن','الزمن');}
+    if(t===2){const k=r(2,5+stage*2);return mk(`${k} كيلوغرام = كم غراماً؟`,k*1000,`كل كيلوغرام = 1000 غرام، إذن ${k} × 1000 = ${k*1000}`,'كل كيلوغرام يساوي ألف غرام.','تحويل الوزن','الوزن');}
+    if(t===3){const l=r(2,5+stage*2);return mk(`${l} لتر = كم ملليلتراً؟`,l*1000,`كل لتر = 1000 ملليلتر، إذن ${l} × 1000 = ${l*1000}`,'كل لتر يساوي ألف ملليلتر.','تحويل السعة','السعة');}
+    const h=r(2,6+stage*2);return mk(`${h} ساعات = كم دقيقة؟`,h*60,`${h} × 60 = ${h*60}`,'الساعة الواحدة 60 دقيقة.','تحويل الزمن','الزمن');
+  }
+  // data
+  const t=r(0,2);
+  if(t===0){const a=r(3,10+stage*5)*big,b=r(3,10+stage*5)*big;return mk(`في الجدول: عدد الكتب المستعارة يوم الأحد ${a} كتاباً، ويوم الاثنين ${b} كتاباً. كم كتاباً استُعير في اليومين؟`,a+b,`${a} + ${b} = ${a+b}`,'اجمع عدد اليومين.','قراءة الجداول','الجداول والرسوم البيانية');}
+  if(t===1){const avg=r(3,8+stage*3),d1=r(1,avg-1),d2=r(1,avg-1);const x=avg+d1,y=avg-d2,c=avg-d1+d2;return mk(`ما متوسط الأعداد ${x} و${y} و${c}؟`,avg,`مجموعها ${x+y+c}، والمتوسط = ${x+y+c} ÷ 3 = ${avg}`,'اجمع الأعداد ثم اقسم على عددها.','حساب المتوسط','معالجة البيانات');}
+  const a=r(2,6+stage*3),b=r(2,6+stage*3),c=r(2,6+stage*3);const mx=Math.max(a,b,c);
+  return mk(`في الرسم البياني: الفريق الأحمر ${a}، والأزرق ${b}، والأخضر ${c}. كم يزيد الأكبر على الأصغر؟`,mx-Math.min(a,b,c),`${mx} − ${Math.min(a,b,c)} = ${mx-Math.min(a,b,c)}`,'قارن بين أكبر قيمة وأصغر قيمة.','قراءة الرسوم البيانية','البيانات');
+}
+
 export function makeQuestion(operation: Operation, grade: Grade, level: number = 1): Question {
+  if(operation==='geometry'||operation==='measurement'||operation==='data') return makeTopicQuestion(operation,grade,level);
   const stage=clampLevel(level), factor=grade===3||grade===4?1:10;
   const digitMax=[10,20,100,500,1000][stage-1]*factor;
   const integer=(min=1,max=digitMax)=>min+rand(Math.max(1,max-min+1));
@@ -77,4 +108,4 @@ export function recommendation(state:SkillState | undefined):string {
   return 'تقدم جميل؛ تلميح صغير قد يكشف الطريق.';
 }
 export const STAGE_LABELS:Record<Stage,string>={1:'أجسّدها',2:'أرسمها',3:'أخطط لها',4:'أحسبها ذهنياً',5:'أبتكر وأتحدى'};
-export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',puzzle:'ألغاز الأعداد'};
+export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',geometry:'الهندسة',measurement:'القياس',data:'البيانات',puzzle:'ألغاز الأعداد'};

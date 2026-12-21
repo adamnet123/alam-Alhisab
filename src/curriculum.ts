@@ -1,6 +1,6 @@
 // Generated from the lesson index of the school books (titles only, no book text).
 // op: the existing question generator it maps to, or null = coming soon.
-export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|null };
+export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|"geometry"|"measurement"|"data"|null };
 export const CURRICULUM: CurriculumLesson[] = [
  {
   "grade": 3,
@@ -84,21 +84,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "الأشكال ثنائية الأبعاد",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الهندسة",
   "title": "استكشاف الأشكال ثلاثية الأبعاد",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الهندسة",
   "title": "شبكات الأشكال ثلاثية الأبعاد",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 3,
@@ -119,14 +119,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الزمن",
   "title": "الساعات الرقمية",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "الزمن",
   "title": "الفترات الزمنية",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
@@ -217,14 +217,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الإحصاء والتقدير",
   "title": "الإحصاء بواسطة علامات العد",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "الإحصاء والتقدير",
   "title": "التمثيل بالصورات والأعمدة",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 3,
@@ -343,21 +343,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس",
   "title": "السعة",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "القياس",
   "title": "الطول",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "القياس",
   "title": "المزيد من قياس الطول",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
@@ -469,21 +469,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "المساحة (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 1,
   "domain": "القياس",
   "title": "المحيط (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "التمثيل بعلامات العدّ والأعمدة",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
@@ -567,21 +567,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأنماط والأشكال",
   "title": "أشكال ثنائية وثلاثية الأبعاد",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "الأنماط والأشكال",
   "title": "الأشكال والأنماط",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "القياس",
   "title": "السنتيمتر والمتر",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 4,
@@ -595,28 +595,28 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس",
   "title": "المساحة والمحيط (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "القياس",
   "title": "المساحة والمحيط (2)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "القياس",
   "title": "قياس السعة",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "القياس",
   "title": "قياس الوزن",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 4,
@@ -693,14 +693,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "البيانات",
   "title": "الجداول البيانية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "البيانات",
   "title": "الرسوم البيانية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
@@ -721,14 +721,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "البيانات",
   "title": "الجداول البيانية والرسوم البيانية المخططة",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "البيانات",
   "title": "الرسوم البيانية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
@@ -833,7 +833,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "المكعب ومتوازي المستطيلات",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
@@ -875,14 +875,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "المساحة (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
   "semester": 1,
   "domain": "القياس",
   "title": "المحيط (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
@@ -994,7 +994,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "إيجاد المتوسط",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
@@ -1022,14 +1022,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (1)",
   "title": "المساحة (2)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "القياس (1)",
   "title": "المحيط (2)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
@@ -1120,7 +1120,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "الأشكال ثلاثية الأبعاد والشبكات",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 5,
@@ -1148,7 +1148,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "المساحة والمحيط",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
@@ -1232,7 +1232,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "التعامل مع الطول",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1260,7 +1260,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "المساحة والمحيط (1)",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
@@ -1274,7 +1274,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "خصائص الأشكال ثلاثية الأبعاد ومقاطعها العرضية",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
@@ -1316,14 +1316,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (1)",
   "title": "حساب المساحة والمحيط",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "الجداول والرسومات البيانية الخطية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 6,
@@ -1449,7 +1449,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "المساحة",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
@@ -1470,7 +1470,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "المستطيلات",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
