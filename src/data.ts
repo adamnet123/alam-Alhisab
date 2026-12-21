@@ -1,4 +1,4 @@
-export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle' | 'geometry' | 'measurement' | 'data';
+export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle' | 'geometry' | 'measurement' | 'data' | 'numbers' | 'fractions';
 export type Grade = 3 | 4 | 5 | 6;
 export type Stage = 1 | 2 | 3 | 4 | 5;
 export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number; trial?: {ok:boolean;ms:number}[]; misses?: number; slow?: boolean };
@@ -14,7 +14,7 @@ const clampLevel = (level:number):Stage => Math.max(1,Math.min(5,Math.round(leve
 
 /** يولّد فضاء مسائل كبيراً من قوالب وحجوم متعددة؛ لا يعتمد على بنك ثابت محدود. */
 /** أسئلة الهندسة والقياس والبيانات (للدروس التي لم تكن مرتبطة بمولد أسئلة). */
-function makeTopicQuestion(operation: 'geometry'|'measurement'|'data', grade: Grade, level: number): Question {
+function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|'fractions', grade: Grade, level: number): Question {
   const stage=clampLevel(level), big=grade===5||grade===6?10:1;
   const r=(min:number,max:number)=>min+rand(Math.max(1,max-min+1));
   const mk=(prompt:string,answer:number,explanation:string,hint:string,strategy:string,skill:string):Question=>({prompt,answer,explanation,hint,strategy,skill,operation,level:stage as Stage});
@@ -35,6 +35,17 @@ function makeTopicQuestion(operation: 'geometry'|'measurement'|'data', grade: Gr
     if(t===3){const l=r(2,5+stage*2);return mk(`${l} لتر = كم ملليلتراً؟`,l*1000,`كل لتر = 1000 ملليلتر، إذن ${l} × 1000 = ${l*1000}`,'كل لتر يساوي ألف ملليلتر.','تحويل السعة','السعة');}
     const h=r(2,6+stage*2);return mk(`${h} ساعات = كم دقيقة؟`,h*60,`${h} × 60 = ${h*60}`,'الساعة الواحدة 60 دقيقة.','تحويل الزمن','الزمن');
   }
+  if(operation==='numbers'){
+    const t=r(0,2);
+    if(t===0){const n=r(100,999), digits=String(n).split(''), pos=r(0,2), idx=pos, d=Number(digits[idx]); const place=[1,10,100][2-idx]; const ans=d*place; if(d===0) return mk(`في العدد ${n}، ما قيمة رقم الآحاد؟`,Number(digits[2]),`رقم الآحاد هو ${digits[2]}، قيمته ${digits[2]}`,'الرقم الأخير يمثل الآحاد.','القيمة المكانية','القيمة المكانية'); return mk(`في العدد ${n}، ما قيمة الرقم ${d}؟`,ans,`الرقم ${d} في خانة ${['المئات','العشرات','الآحاد'][idx]}، إذن قيمته ${ans}`,'انظر إلى موقع الرقم: مئات أم عشرات أم آحاد.','القيمة المكانية','القيمة المكانية');}
+    if(t===1){let n=r(11,999); if(n%10===5) n+=1; return mk(`قرّب العدد ${n} إلى أقرب عشرة.`,Math.round(n/10)*10,`${n} أقرب إلى ${Math.round(n/10)*10}`,'انظر إلى رقم الآحاد: إن كان 5 أو أكبر فاجمع عشرة.','التقريب','التقدير والتقريب');}
+    const n=r(10,999), m=n+r(1,9)*(rand(2)?1:-1);
+    return mk(`أي العددين ${n} أو ${m} أكبر؟ اكتب العدد الأكبر.`,Math.max(n,m),`${Math.max(n,m)} أكبر من ${Math.min(n,m)}`,'قارن الخانات من اليسار.','المقارنة','المقارنة والترتيب');
+  }
+  if(operation==='fractions'){
+    const b=r(2,6+stage), k=r(2,4), a=r(1,b-1);
+    return mk(`${a}/${b} = ${a*k}/؟ ما المقام المفقود؟`,b*k,`نضرب البسط والمقام في ${k}، فيصبح المقام ${b*k}`,'اضرب البسط والمقام في العدد نفسه.','الكسور المتكافئة','الكسور');
+  }
   // data
   const t=r(0,2);
   if(t===0){const a=r(3,10+stage*5)*big,b=r(3,10+stage*5)*big;return mk(`في الجدول: عدد الكتب المستعارة يوم الأحد ${a} كتاباً، ويوم الاثنين ${b} كتاباً. كم كتاباً استُعير في اليومين؟`,a+b,`${a} + ${b} = ${a+b}`,'اجمع عدد اليومين.','قراءة الجداول','الجداول والرسوم البيانية');}
@@ -44,7 +55,7 @@ function makeTopicQuestion(operation: 'geometry'|'measurement'|'data', grade: Gr
 }
 
 export function makeQuestion(operation: Operation, grade: Grade, level: number = 1): Question {
-  if(operation==='geometry'||operation==='measurement'||operation==='data') return makeTopicQuestion(operation,grade,level);
+  if(operation==='geometry'||operation==='measurement'||operation==='data'||operation==='numbers'||operation==='fractions') return makeTopicQuestion(operation,grade,level);
   const stage=clampLevel(level), factor=grade===3||grade===4?1:10;
   const digitMax=[10,20,100,500,1000][stage-1]*factor;
   const integer=(min=1,max=digitMax)=>min+rand(Math.max(1,max-min+1));
@@ -108,4 +119,4 @@ export function recommendation(state:SkillState | undefined):string {
   return 'تقدم جميل؛ تلميح صغير قد يكشف الطريق.';
 }
 export const STAGE_LABELS:Record<Stage,string>={1:'أجسّدها',2:'أرسمها',3:'أخطط لها',4:'أحسبها ذهنياً',5:'أبتكر وأتحدى'};
-export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',geometry:'الهندسة',measurement:'القياس',data:'البيانات',puzzle:'ألغاز الأعداد'};
+export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',geometry:'الهندسة',measurement:'القياس',data:'البيانات',numbers:'الأعداد',fractions:'الكسور',puzzle:'ألغاز الأعداد'};

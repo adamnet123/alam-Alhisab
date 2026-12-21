@@ -1,34 +1,34 @@
 // Generated from the lesson index of the school books (titles only, no book text).
 // op: the existing question generator it maps to, or null = coming soon.
-export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|"geometry"|"measurement"|"data"|null };
+export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|"geometry"|"measurement"|"data"|"numbers"|"fractions"|"puzzle"|null };
 export const CURRICULUM: CurriculumLesson[] = [
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "المئات والعشرات والآحاد",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "العد حتى 1000",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "القيمة المكانية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "أقل من 10 وأكثر من 10",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
@@ -42,14 +42,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "الضعف والنصف (1)",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "الأزواج العددية للعدد 100",
-  "op": null
+  "op": "addition"
  },
  {
   "grade": 3,
@@ -63,21 +63,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "مضاعفات الأعداد 2 و5 و10",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "مضاعفات مختارة",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الأعداد",
   "title": "أنماط المضاعفات",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 3,
@@ -203,7 +203,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الإحصاء والتقدير",
   "title": "التقدير",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
@@ -231,7 +231,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "المقارنة والترتيب والتقريب",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 3,
@@ -252,7 +252,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "تكافؤ الكسور ومقارنتها",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 3,
@@ -266,14 +266,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "المزيد من الأضعاف والأنصاف",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "متمّمات الـ100",
-  "op": null
+  "op": "addition"
  },
  {
   "grade": 3,
@@ -287,7 +287,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "المجموع والفرق",
-  "op": null
+  "op": "addition"
  },
  {
   "grade": 3,
@@ -378,14 +378,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "قراءة الأعداد وكتابتها وتجزئتها",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
   "semester": 1,
   "domain": "الأعداد",
   "title": "مقارنة الأعداد وترتيبها وتقريبها",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
@@ -427,7 +427,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "استخدام المضاعفات",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 4,
@@ -462,7 +462,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "استخدام الجداول الزمنية",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 4,
@@ -644,7 +644,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الكسور",
   "title": "الكسور المتكافئة",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 4,
@@ -735,21 +735,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "القيمة المكانية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
   "semester": 1,
   "domain": "الأعداد",
   "title": "الترتيب والتقريب",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
   "semester": 1,
   "domain": "الأعداد",
   "title": "المتتاليات (1)",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 5,
@@ -798,7 +798,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "المضاعفات والأعداد المربعة",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 5,
@@ -868,7 +868,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "الجداول الزمنية",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 5,
@@ -889,7 +889,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "المتتاليات (2)",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 5,
@@ -910,7 +910,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "النظام العشري",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
@@ -931,7 +931,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "المضاعفة والتنصيف",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 5,
@@ -1155,21 +1155,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "العدد",
   "title": "القيمة المكانية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
   "semester": 1,
   "domain": "العدد",
   "title": "ترتيب ومقارنة وتقريب الأعداد",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
   "semester": 1,
   "domain": "العدد",
   "title": "المضاعفات والعوامل",
-  "op": null
+  "op": "multiplication"
  },
  {
   "grade": 6,
@@ -1225,7 +1225,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "العدد",
   "title": "المتتاليات العددية",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 6,
@@ -1246,7 +1246,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "الجداول الزمنية",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
