@@ -56,7 +56,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "العمليات الحسابية المتساوية (رمز المساواة)",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 3,
@@ -210,7 +210,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الإحصاء والتقدير",
   "title": "القياس",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
@@ -245,7 +245,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد والعمليات",
   "title": "العدد الكسري",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 3,
@@ -329,7 +329,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "تمييز الأشكال المتماثلة",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
@@ -490,14 +490,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "التمثيل بالمصورات",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "مخطط كارول (1)",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
@@ -518,7 +518,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "الأعداد الفردية والزوجية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
@@ -560,7 +560,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأنماط والأشكال",
   "title": "أنماط فرايز",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 4,
@@ -637,7 +637,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الكسور",
   "title": "الكسور",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 4,
@@ -707,14 +707,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "البيانات",
   "title": "بطاقات النتائج",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
   "semester": 2,
   "domain": "البيانات",
   "title": "الكرة في الدولاب",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
@@ -812,7 +812,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد",
   "title": "العوامل",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
@@ -896,7 +896,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "العبارات العامة",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 5,
@@ -966,28 +966,28 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "الأسئلة والاستبيانات",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "فحص البيانات",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "الاحتمال",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "الرسم البياني الخطي",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 5,
@@ -1001,7 +1001,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (1)",
   "title": "قياس الخطوط ورسمها",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 5,
@@ -1036,7 +1036,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد",
   "title": "استخدام الاستراتيجيات الذهنية",
-  "op": null
+  "op": "addition"
  },
  {
   "grade": 5,
@@ -1176,14 +1176,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "العدد",
   "title": "الأعداد الفردية والأعداد الزوجية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
   "semester": 1,
   "domain": "العدد",
   "title": "الأعداد الأولية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
@@ -1239,7 +1239,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "رسم الخطوط",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1309,7 +1309,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (1)",
   "title": "المناطق الزمنية (1)",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1330,28 +1330,28 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "المخططات الدائرية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "المقاييس الإحصائية",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "استخدام الإحصاء",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "معالجة البيانات",
   "title": "لغة الاحتمال",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 6,
@@ -1393,7 +1393,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "العدد",
   "title": "قوانين الحساب",
-  "op": null
+  "op": "puzzle"
  },
  {
   "grade": 6,
@@ -1407,21 +1407,21 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "العدد",
   "title": "الكسور",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "العدد",
   "title": "الأعداد الكسرية والكسور غير الاعتيادية",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "العدد",
   "title": "الكسور والكسور العشرية",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 6,
@@ -1456,7 +1456,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "المناطق الزمنية (2)",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1477,7 +1477,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "الأشكال غير المنتظمة",
-  "op": null
+  "op": "geometry"
  },
  {
   "grade": 6,
