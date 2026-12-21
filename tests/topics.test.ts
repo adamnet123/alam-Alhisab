@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { makeQuestion, type Grade, type Operation } from '../src/data';
 
-const ops: Operation[] = ['geometry', 'measurement', 'data', 'numbers', 'fractions'];
+const ops: Operation[] = ['geometry', 'measurement', 'data', 'numbers', 'fractions', 'shapes'];
 const grades: Grade[] = [3, 4, 5, 6];
 
 describe('topic generators', () => {

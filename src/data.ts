@@ -1,4 +1,4 @@
-export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle' | 'geometry' | 'measurement' | 'data' | 'numbers' | 'fractions';
+export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle' | 'geometry' | 'measurement' | 'data' | 'numbers' | 'fractions' | 'shapes';
 export type Grade = 3 | 4 | 5 | 6;
 export type Stage = 1 | 2 | 3 | 4 | 5;
 export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number; trial?: {ok:boolean;ms:number}[]; misses?: number; slow?: boolean };
@@ -14,7 +14,7 @@ const clampLevel = (level:number):Stage => Math.max(1,Math.min(5,Math.round(leve
 
 /** يولّد فضاء مسائل كبيراً من قوالب وحجوم متعددة؛ لا يعتمد على بنك ثابت محدود. */
 /** أسئلة الهندسة والقياس والبيانات (للدروس التي لم تكن مرتبطة بمولد أسئلة). */
-function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|'fractions', grade: Grade, level: number): Question {
+function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|'fractions'|'shapes', grade: Grade, level: number): Question {
   const stage=clampLevel(level), big=grade===5||grade===6?10:1;
   const r=(min:number,max:number)=>min+rand(Math.max(1,max-min+1));
   const mk=(prompt:string,answer:number,explanation:string,hint:string,strategy:string,skill:string):Question=>({prompt,answer,explanation,hint,strategy,skill,operation,level:stage as Stage});
@@ -28,12 +28,14 @@ function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|
     return mk('كم عدد الأوجه في المكعب؟',6,'المكعب له 6 أوجه مربعة متساوية.','تخيّل المكعب من كل جهة.','تمييز الأشكال ثلاثية الأبعاد','الأشكال ثلاثية الأبعاد');
   }
   if(operation==='measurement'){
-    const t=r(0,4);
+    const t=r(0,5);
     if(t===0){const m=r(2,9+stage*4)*big;return mk(`كم سنتيمتراً في ${m} متر؟`,m*100,`كل متر = 100 سم، إذن ${m} × 100 = ${m*100}`,'اضرب عدد الأمتار في 100.','تحويل الطول','الطول والمسافة');}
     if(t===1){const h=r(1,2+stage),m=r(1,59);return mk(`${h} ساعة و${m} دقيقة = كم دقيقة؟`,h*60+m,`${h} × 60 + ${m} = ${h*60+m}`,'حوّل الساعات إلى دقائق ثم أضف الدقائق.','الزمن','الزمن');}
     if(t===2){const k=r(2,5+stage*2);return mk(`${k} كيلوغرام = كم غراماً؟`,k*1000,`كل كيلوغرام = 1000 غرام، إذن ${k} × 1000 = ${k*1000}`,'كل كيلوغرام يساوي ألف غرام.','تحويل الوزن','الوزن');}
     if(t===3){const l=r(2,5+stage*2);return mk(`${l} لتر = كم ملليلتراً؟`,l*1000,`كل لتر = 1000 ملليلتر، إذن ${l} × 1000 = ${l*1000}`,'كل لتر يساوي ألف ملليلتر.','تحويل السعة','السعة');}
-    const h=r(2,6+stage*2);return mk(`${h} ساعات = كم دقيقة؟`,h*60,`${h} × 60 = ${h*60}`,'الساعة الواحدة 60 دقيقة.','تحويل الزمن','الزمن');
+    if(t===4){const h=r(2,6+stage*2);return mk(`${h} ساعات = كم دقيقة؟`,h*60,`${h} × 60 = ${h*60}`,'الساعة الواحدة 60 دقيقة.','تحويل الزمن','الزمن');}
+    const f=pick([['كم يوماً في السنة الكبيسة؟',366,'السنة الكبيسة فيها 366 يوماً.'],['كم يوماً في الأسبوع؟',7,'الأسبوع 7 أيام.'],['كم شهراً في السنة؟',12,'السنة 12 شهراً.'],['كم يوماً في شهر فبراير من السنة الكبيسة؟',29,'فبراير في السنة الكبيسة 29 يوماً.']] as [string,number,string][]);
+    return mk(f[0],f[1],f[2],'تذكّر تقويم السنة.','التقويم','التقويم');
   }
   if(operation==='numbers'){
     const t=r(0,2);
@@ -42,12 +44,20 @@ function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|
     const n=r(10,999), m=n+r(1,9)*(rand(2)?1:-1);
     return mk(`أي العددين ${n} أو ${m} أكبر؟ اكتب العدد الأكبر.`,Math.max(n,m),`${Math.max(n,m)} أكبر من ${Math.min(n,m)}`,'قارن الخانات من اليسار.','المقارنة','المقارنة والترتيب');
   }
+  if(operation==='shapes'){
+    const t=r(0,3);
+    if(t===0){const sh:[string,number][]=[['المربع',4],['المستطيل غير المربع',2],['المثلث متساوي الأضلاع',3],['المثلث متساوي الساقين',1],['المثلث مختلف الأضلاع',0]];const [n,c]=pick(sh);return mk(`كم خط تماثل للشكل: ${n}؟`,c,`${n} له ${c} خط تماثل.`,'تخيّل طي الشكل إلى نصفين متطابقين.','خطوط التماثل','التماثل');}
+    if(t===1){const z=pick([['الزاوية القائمة',90],['الزاوية المستقيمة',180],['الدورة الكاملة',360]] as [string,number][]);return mk(`كم درجة في ${z[0]}؟`,z[1],`${z[0]} تساوي ${z[1]} درجة.`,'تذكّر قياسات الزوايا المعروفة.','الزوايا','الزوايا');}
+    if(t===2){const k=r(1,4);return mk(`إذا دار مؤشر ${k} ${k===1?'ربع لفة':'أرباع لفة'} مع عقارب الساعة، كم درجة دار؟`,k*90,`كل ربع لفة = 90 درجة، إذن ${k} × 90 = ${k*90}`,'ربع اللفة يساوي 90 درجة.','الاتجاه والحركة','الاتجاه والحركة');}
+    const x=r(0,9), y=r(0,9);return mk(`ما الإحداثي السيني للنقطة (${x}، ${y})؟`,x,`الإحداثي الأول (السيني) هو ${x}`,'الرقم الأول في الزوج هو الإحداثي السيني.','الإحداثيات','الإحداثيات');
+  }
   if(operation==='fractions'){
     const b=r(2,6+stage), k=r(2,4), a=r(1,b-1);
     return mk(`${a}/${b} = ${a*k}/؟ ما المقام المفقود؟`,b*k,`نضرب البسط والمقام في ${k}، فيصبح المقام ${b*k}`,'اضرب البسط والمقام في العدد نفسه.','الكسور المتكافئة','الكسور');
   }
   // data
-  const t=r(0,2);
+  const t=r(0,3);
+  if(t===3){const a=r(3,10+stage*4),c=r(1,a-1),b=r(c+1,c+10);return mk(`في مخطط فن لطلاب الصف: ${a} يحبون الكرة، ${b} يحبون السباحة، و${c} يحبون الاثنين معاً. كم طالباً يحب الكرة فقط؟`,a-c,`${a} − ${c} = ${a-c}`,'اطرح الذين يحبون الاثنين معاً من محبي الكرة.','مخطط فن','الجداول والرسوم البيانية');}
   if(t===0){const a=r(3,10+stage*5)*big,b=r(3,10+stage*5)*big;return mk(`في الجدول: عدد الكتب المستعارة يوم الأحد ${a} كتاباً، ويوم الاثنين ${b} كتاباً. كم كتاباً استُعير في اليومين؟`,a+b,`${a} + ${b} = ${a+b}`,'اجمع عدد اليومين.','قراءة الجداول','الجداول والرسوم البيانية');}
   if(t===1){const avg=r(3,8+stage*3),d1=r(1,avg-1),d2=r(1,avg-1);const x=avg+d1,y=avg-d2,c=avg-d1+d2;return mk(`ما متوسط الأعداد ${x} و${y} و${c}؟`,avg,`مجموعها ${x+y+c}، والمتوسط = ${x+y+c} ÷ 3 = ${avg}`,'اجمع الأعداد ثم اقسم على عددها.','حساب المتوسط','معالجة البيانات');}
   const a=r(2,6+stage*3),b=r(2,6+stage*3),c=r(2,6+stage*3);const mx=Math.max(a,b,c);
@@ -55,7 +65,7 @@ function makeTopicQuestion(operation: 'geometry'|'measurement'|'data'|'numbers'|
 }
 
 export function makeQuestion(operation: Operation, grade: Grade, level: number = 1): Question {
-  if(operation==='geometry'||operation==='measurement'||operation==='data'||operation==='numbers'||operation==='fractions') return makeTopicQuestion(operation,grade,level);
+  if(operation==='geometry'||operation==='measurement'||operation==='data'||operation==='numbers'||operation==='fractions'||operation==='shapes') return makeTopicQuestion(operation,grade,level);
   const stage=clampLevel(level), factor=grade===3||grade===4?1:10;
   const digitMax=[10,20,100,500,1000][stage-1]*factor;
   const integer=(min=1,max=digitMax)=>min+rand(Math.max(1,max-min+1));
@@ -119,4 +129,4 @@ export function recommendation(state:SkillState | undefined):string {
   return 'تقدم جميل؛ تلميح صغير قد يكشف الطريق.';
 }
 export const STAGE_LABELS:Record<Stage,string>={1:'أجسّدها',2:'أرسمها',3:'أخطط لها',4:'أحسبها ذهنياً',5:'أبتكر وأتحدى'};
-export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',geometry:'الهندسة',measurement:'القياس',data:'البيانات',numbers:'الأعداد',fractions:'الكسور',puzzle:'ألغاز الأعداد'};
+export const OP_LABELS:Record<Operation,string>={addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة',life:'مهمات الحياة',geometry:'الهندسة',measurement:'القياس',data:'البيانات',numbers:'الأعداد',fractions:'الكسور',shapes:'الأشكال والزوايا',puzzle:'ألغاز الأعداد'};

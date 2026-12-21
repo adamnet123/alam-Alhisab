@@ -1,6 +1,6 @@
 // Generated from the lesson index of the school books (titles only, no book text).
 // op: the existing question generator it maps to, or null = coming soon.
-export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|"geometry"|"measurement"|"data"|"numbers"|"fractions"|"puzzle"|null };
+export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|"geometry"|"measurement"|"data"|"numbers"|"fractions"|"puzzle"|"shapes"|null };
 export const CURRICULUM: CurriculumLesson[] = [
  {
   "grade": 3,
@@ -105,14 +105,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "التماثل",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
   "semester": 1,
   "domain": "الهندسة",
   "title": "الاتجاه والحركة",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
@@ -133,7 +133,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الزمن",
   "title": "التقويم",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 3,
@@ -154,7 +154,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الزمن",
   "title": "استخدام الإحداثيات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
@@ -196,7 +196,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "النقود",
   "title": "مخطط فن",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 3,
@@ -315,14 +315,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "إيجاد ورسم الزوايا القائمة",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
   "semester": 2,
   "domain": "الهندسة",
   "title": "خطوط التماثل",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
@@ -336,7 +336,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "الحركة والاستدارة",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 3,
@@ -504,7 +504,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "مخطط فن (1)",
-  "op": null
+  "op": "data"
  },
  {
   "grade": 4,
@@ -630,7 +630,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس",
   "title": "التقويم",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 4,
@@ -819,14 +819,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "الخطوط المتوازية والمتعامدة",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
   "semester": 1,
   "domain": "الهندسة",
   "title": "المثلثات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
@@ -840,14 +840,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "الإحداثيات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
   "semester": 1,
   "domain": "الهندسة",
   "title": "الانسحاب والانعكاس",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
@@ -1015,7 +1015,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (1)",
   "title": "استخدام التقويمات",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 5,
@@ -1092,28 +1092,28 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "الزوايا",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "الهندسة",
   "title": "المثلثات (2)",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "الهندسة",
   "title": "التماثل في المضلعات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
   "semester": 2,
   "domain": "الهندسة",
   "title": "التماثل في الأنماط",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
@@ -1127,7 +1127,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "الإحداثيات والتحويلات الهندسية",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 5,
@@ -1253,7 +1253,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "القياس",
   "title": "التقويمات",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1267,7 +1267,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "تمييز المضلعات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
@@ -1281,7 +1281,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الهندسة",
   "title": "الشبكات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
@@ -1463,7 +1463,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "القياس (2)",
   "title": "السنوات الكبيسة",
-  "op": null
+  "op": "measurement"
  },
  {
   "grade": 6,
@@ -1484,34 +1484,34 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الهندسة",
   "title": "المضلعات رباعية الأضلاع",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "الهندسة",
   "title": "متعدد الأوجه المنتظم",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "الهندسة",
   "title": "تصنيف الأشكال",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "الهندسة",
   "title": "تحويل المضلعات",
-  "op": null
+  "op": "shapes"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "الهندسة",
   "title": "رسم وقياس الزوايا",
-  "op": null
+  "op": "shapes"
  }
 ];
