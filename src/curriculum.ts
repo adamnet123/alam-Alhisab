@@ -511,7 +511,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "العدد العشري في حياتنا",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
@@ -525,7 +525,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "المجلد الثاني (من الأعداد والبيانات)",
   "title": "الأعداد الموجبة والسالبة",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
@@ -658,7 +658,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الكسور",
   "title": "الأعداد العشرية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 4,
@@ -903,7 +903,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "الأعداد الموجبة والأعداد السالبة",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
@@ -917,7 +917,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 1,
   "domain": "الأعداد (تكملة)",
   "title": "حقائق الأعداد العشرية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
@@ -1043,7 +1043,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد",
   "title": "التعامل مع الأعداد العشرية والكسور العشرية",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 5,
@@ -1064,7 +1064,7 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "الأعداد",
   "title": "الأعداد الكسرية غير الاعتيادية",
-  "op": null
+  "op": "fractions"
  },
  {
   "grade": 5,
