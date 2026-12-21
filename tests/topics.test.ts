@@ -36,7 +36,9 @@ describe('numbers and fractions', () => {
       const m = q.prompt.match(/في العدد (\d+)، ما قيمة الرقم (\d+)؟/);
       if (!m) continue;
       const [n, d] = m.slice(1);
-      expect(q.answer).toBe(Number(d) * (n.indexOf(d) === 0 ? 100 : n.indexOf(d) === 1 ? 10 : 1));
+      if (n.split(d).length - 1 !== 1) continue; // الرقم المتكرر يحتاج موقعاً محدداً
+      const pos = n.indexOf(d);
+      expect(q.answer).toBe(Number(d) * [100, 10, 1][pos]);
     }
   });
   it('equivalent fraction keeps the same value', () => {
