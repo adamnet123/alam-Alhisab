@@ -1,0 +1,1517 @@
+// Generated from the lesson index of the school books (titles only, no book text).
+// op: the existing question generator it maps to, or null = coming soon.
+export type CurriculumLesson = { grade: number; semester: number; domain: string; title: string; op: "addition"|"subtraction"|"multiplication"|"division"|"life"|null };
+export const CURRICULUM: CurriculumLesson[] = [
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "المئات والعشرات والآحاد",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "العد حتى 1000",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "القيمة المكانية",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "أقل من 10 وأكثر من 10",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "جمع مجموعة من الأعداد الصغيرة",
+  "op": "addition"
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الضعف والنصف (1)",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الأزواج العددية للعدد 100",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "العمليات الحسابية المتساوية (رمز المساواة)",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "مضاعفات الأعداد 2 و5 و10",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "مضاعفات مختارة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "أنماط المضاعفات",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الأشكال ثنائية الأبعاد",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "استكشاف الأشكال ثلاثية الأبعاد",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "شبكات الأشكال ثلاثية الأبعاد",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "التماثل",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الاتجاه والحركة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "الساعات الرقمية",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "الفترات الزمنية",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "التقويم",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "مرور الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "ألغاز الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الزمن",
+  "title": "استخدام الإحداثيات",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "حساب النقود",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "المزيد من حساب النقود (1)",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "المزيد من حساب النقود (2)",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "جمع وطرح النقود",
+  "op": "addition"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "مضاعفة النقود",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "النقود",
+  "title": "مخطط فن",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الإحصاء والتقدير",
+  "title": "التقدير",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الإحصاء والتقدير",
+  "title": "القياس",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الإحصاء والتقدير",
+  "title": "الإحصاء بواسطة علامات العد",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الإحصاء والتقدير",
+  "title": "التمثيل بالصورات والأعمدة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "المقارنة والترتيب والتقريب",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "الضرب × 10",
+  "op": "multiplication"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "العدد الكسري",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "تكافؤ الكسور ومقارنتها",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "الكسور والقسمة",
+  "op": "division"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "المزيد من الأضعاف والأنصاف",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "متمّمات الـ100",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "مختارات في الجمع والطرح",
+  "op": "addition"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "المجموع والفرق",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "الضرب بواسطة المضاعفات المفتوحة",
+  "op": "multiplication"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "القسمة بواسطة المضاعفات المفتوحة",
+  "op": "division"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الأعداد والعمليات",
+  "title": "باقي القسمة",
+  "op": "division"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "إيجاد ورسم الزوايا القائمة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "خطوط التماثل",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "تمييز الأشكال المتماثلة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "الحركة والاستدارة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "السعة",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "الطول",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "المزيد من قياس الطول",
+  "op": null
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "وحدات قياس الكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 3,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "استخدام الكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "قراءة الأعداد وكتابتها وتجزئتها",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "مقارنة الأعداد وترتيبها وتقريبها",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الضرب في 10 و100 والقسمة عليهما",
+  "op": "multiplication"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الجمع (1)",
+  "op": "addition"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الطرح (1)",
+  "op": "subtraction"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "التجزئة بهدف الجمع والطرح",
+  "op": "addition"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "تعلّم حقائق الضرب واستخدامها",
+  "op": "multiplication"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "استخدام المضاعفات",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "ضرب عدد مكوَّن من رقمين في رقم واحد",
+  "op": "multiplication"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "قسمة عدد مكوَّن من رقمين على رقم واحد",
+  "op": "division"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "قياس الكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "قراءة الوقت (1)",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "استخدام الجداول الزمنية",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "المساحة (1)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "المحيط (1)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "التمثيل بعلامات العدّ والأعمدة",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "التمثيل بالمصورات",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "مخطط كارول (1)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "مخطط فن (1)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "العدد العشري في حياتنا",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "الأعداد الفردية والزوجية",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "الأعداد الموجبة والسالبة",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "جمع وطرح مضاعفات العشرة",
+  "op": "addition"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "تدريبات ضرب إضافية",
+  "op": "multiplication"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "قسمة عدد مكوَّن من رقم على رقم واحد",
+  "op": "division"
+ },
+ {
+  "grade": 4,
+  "semester": 1,
+  "domain": "المجلد الثاني (من الأعداد والبيانات)",
+  "title": "الاختيار الاستراتيجي الأنسب للجمع والطرح",
+  "op": "addition"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الأنماط والأشكال",
+  "title": "أنماط فرايز",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الأنماط والأشكال",
+  "title": "أشكال ثنائية وثلاثية الأبعاد",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الأنماط والأشكال",
+  "title": "الأشكال والأنماط",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "السنتيمتر والمتر",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "الساعة والوقت",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "المساحة والمحيط (1)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "المساحة والمحيط (2)",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "قياس السعة",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "قياس الوزن",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "قياس الساعة الرملية والدقائق",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "القياس",
+  "title": "التقويم",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "الكسور",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "الكسور المتكافئة",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "مقارنة الكسور وجمعها",
+  "op": "addition"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "الأعداد العشرية",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "النسبة والتناسب (1)",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "النسبة والتناسب (2)",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "الكسور والقسمة",
+  "op": "division"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "الكسور",
+  "title": "الكسور العشرية في سياق النقود",
+  "op": "life"
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "الجداول البيانية",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "الرسوم البيانية",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "بطاقات النتائج",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "الكرة في الدولاب",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "الجداول البيانية والرسوم البيانية المخططة",
+  "op": null
+ },
+ {
+  "grade": 4,
+  "semester": 2,
+  "domain": "البيانات",
+  "title": "الرسوم البيانية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "القيمة المكانية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الترتيب والتقريب",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "المتتاليات (1)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الجمع والطرح (1)",
+  "op": "addition"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "جمع المزيد من الأعداد",
+  "op": "addition"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "حقائق الضرب والقسمة",
+  "op": "multiplication"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الطرق الكتابية للضرب",
+  "op": "multiplication"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "تدريبات ضرب إضافية",
+  "op": "multiplication"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "الطرق الكتابية للقسمة",
+  "op": "division"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "المضاعفات والأعداد المربعة",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "اختبارات قابلية القسمة",
+  "op": "division"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد",
+  "title": "العوامل",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الخطوط المتوازية والمتعامدة",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "المثلثات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "المكعب ومتوازي المستطيلات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الإحداثيات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الانسحاب والانعكاس",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "الكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "قراءة الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "الجداول الزمنية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "المساحة (1)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "المحيط (1)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "المتتاليات (2)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "العبارات العامة",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "الأعداد الموجبة والأعداد السالبة",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "النظام العشري",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "حقائق الأعداد العشرية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "استراتيجيات عمليات الضرب",
+  "op": "multiplication"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "المضاعفة والتنصيف",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "الطرح",
+  "op": "subtraction"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "الجمع",
+  "op": "addition"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "جمع وطرح المبالغ المالية",
+  "op": "addition"
+ },
+ {
+  "grade": 5,
+  "semester": 1,
+  "domain": "الأعداد (تكملة)",
+  "title": "الضرب والقسمة",
+  "op": "multiplication"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "الأسئلة والاستبيانات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "فحص البيانات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "الاحتمال",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "الرسم البياني الخطي",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "إيجاد المتوسط",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "قياس الخطوط ورسمها",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "قياس الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "استخدام التقويمات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "المساحة (2)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "المحيط (2)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "استخدام الاستراتيجيات الذهنية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "التعامل مع الأعداد العشرية والكسور العشرية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "النسب المئوية",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "الكسور المتكافئة والكسور العشرية والنسب المئوية",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "الأعداد الكسرية غير الاعتيادية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "الجمع والطرح (2)",
+  "op": "addition"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "الكسور والقسمة",
+  "op": "division"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الأعداد",
+  "title": "النسبة والتناسب",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "الزوايا",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "المثلثات (2)",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "التماثل في المضلعات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "التماثل في الأنماط",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "الأشكال ثلاثية الأبعاد والشبكات",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "الإحداثيات والتحويلات الهندسية",
+  "op": null
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "الحجم والسعة والكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "المزيد عن الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 5,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "المساحة والمحيط",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "القيمة المكانية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "ترتيب ومقارنة وتقريب الأعداد",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "المضاعفات والعوامل",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "الأعداد الفردية والأعداد الزوجية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "الأعداد الأولية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "الضرب والقسمة على 10 و100 و1000",
+  "op": "multiplication"
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "استراتيجيات ذهنية للضرب (1)",
+  "op": "multiplication"
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "استراتيجيات ذهنية للضرب (2)",
+  "op": "multiplication"
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "جمع الأعداد العشرية",
+  "op": "addition"
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "القسمة (1)",
+  "op": "division"
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "العدد",
+  "title": "المتتاليات العددية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "التعامل مع الطول",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "رسم الخطوط",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "الجداول الزمنية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "التقويمات",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "القياس",
+  "title": "المساحة والمحيط (1)",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "تمييز المضلعات",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "خصائص الأشكال ثلاثية الأبعاد ومقاطعها العرضية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 1,
+  "domain": "الهندسة",
+  "title": "الشبكات",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "قياس الكتلة والسعة (1)",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "قياس الكتلة والسعة (2)",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "تحويل الوقت",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "المناطق الزمنية (1)",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (1)",
+  "title": "حساب المساحة والمحيط",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "الجداول والرسومات البيانية الخطية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "المخططات الدائرية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "المقاييس الإحصائية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "استخدام الإحصاء",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "معالجة البيانات",
+  "title": "لغة الاحتمال",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "نظام الأعداد (2)",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "تاريخ الأعداد (2)",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الجمع والطرح (1)",
+  "op": "addition"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الضرب والقسمة",
+  "op": "multiplication"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الجمع والطرح (2)",
+  "op": "addition"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "قوانين الحساب",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الكسور والقسمة",
+  "op": "division"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الكسور",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الأعداد الكسرية والكسور غير الاعتيادية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "الكسور والكسور العشرية",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "النسب المئوية",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "العدد",
+  "title": "استخدام النسبة والتناسب",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "السعة والكتلة",
+  "op": "life"
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "المساحة",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "المناطق الزمنية (2)",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "السنوات الكبيسة",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "المستطيلات",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "القياس (2)",
+  "title": "الأشكال غير المنتظمة",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "المضلعات رباعية الأضلاع",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "متعدد الأوجه المنتظم",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "تصنيف الأشكال",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "تحويل المضلعات",
+  "op": null
+ },
+ {
+  "grade": 6,
+  "semester": 2,
+  "domain": "الهندسة",
+  "title": "رسم وقياس الزوايا",
+  "op": null
+ }
+];

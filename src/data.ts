@@ -1,5 +1,5 @@
 export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle';
-export type Grade = 4 | 5;
+export type Grade = 3 | 4 | 5 | 6;
 export type Stage = 1 | 2 | 3 | 4 | 5;
 export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number; trial?: {ok:boolean;ms:number}[]; misses?: number; slow?: boolean };
 /** اختبار المستوى: 10 أسئلة، ونجاح بـ9 إجابات صحيحة على الأقل */
@@ -14,7 +14,7 @@ const clampLevel = (level:number):Stage => Math.max(1,Math.min(5,Math.round(leve
 
 /** يولّد فضاء مسائل كبيراً من قوالب وحجوم متعددة؛ لا يعتمد على بنك ثابت محدود. */
 export function makeQuestion(operation: Operation, grade: Grade, level: number = 1): Question {
-  const stage=clampLevel(level), factor=grade===4?1:10;
+  const stage=clampLevel(level), factor=grade===3||grade===4?1:10;
   const digitMax=[10,20,100,500,1000][stage-1]*factor;
   const integer=(min=1,max=digitMax)=>min+rand(Math.max(1,max-min+1));
   const finish=(prompt:string,answer:number,explanation:string,hint:string,strategy:string,skill=operation):Question=>({prompt,answer,explanation,hint,strategy,skill:skill==='life'?'الحياة والرياضيات':skill==='puzzle'?'التفكير المنطقي':({addition:'الجمع',subtraction:'الطرح',multiplication:'الضرب',division:'القسمة'} as Record<string,string>)[skill]??skill,operation,level:stage});
