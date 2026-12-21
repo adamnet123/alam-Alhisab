@@ -1,7 +1,12 @@
 export type Operation = 'addition' | 'subtraction' | 'multiplication' | 'division' | 'life' | 'puzzle';
 export type Grade = 4 | 5;
 export type Stage = 1 | 2 | 3 | 4 | 5;
-export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number };
+export type SkillState = { attempts: number; correct: number; streak: number; level: Stage; hints: number; mastery: number; trial?: {ok:boolean;ms:number}[]; misses?: number; slow?: boolean };
+/** اختبار المستوى: 10 أسئلة، ونجاح بـ9 إجابات صحيحة على الأقل */
+export const TEST_SIZE = 10;
+export const PASS_CORRECT = 9;
+/** أقصى زمن متوسط (ملي ثانية) لكل مستوى؛ الزمن تلميح فقط ولا يمنع التقدم إلا مع البطء المستمر */
+const TIME_LIMIT: Record<Stage, number> = {1:8000,2:8000,3:10000,4:10000,5:12000};
 export type Question = { prompt: string; answer: number; explanation: string; hint: string; skill: string; operation: Operation; level: Stage; strategy: string };
 const rand = (n: number) => Math.floor(Math.random() * n);
 const pick = <T,>(items: T[]) => items[rand(items.length)];
@@ -41,19 +46,33 @@ export function makeQuestion(operation: Operation, grade: Grade, level: number =
   const r=pick(patterns)(); return finish(r.p,r.a,r.e,r.h,pick(['البحث عن النمط','عكس العمليات','حل مسألة متعددة الخطوات']));
 }
 
-/** يرفع مستوى المهارة بعد محاولتين صحيحتين متتاليتين، ويخفضه خطوة عند الخطأ. */
-export function updateSkillState(previous: SkillState | undefined, correct: boolean, usedHint = false): SkillState {
+/** يرفع المستوى بعد اختبار من 10 أسئلة ينجح فيه الطالب (9 صحيحة على الأقل)، ويخفضه خطوة بعد خطأين متتاليين. ms: زمن الإجابة. */
+export function updateSkillState(previous: SkillState | undefined, correct: boolean, usedHint = false, ms = 0): SkillState {
   const s=previous??{attempts:0,correct:0,streak:0,level:1 as Stage,hints:0,mastery:0};
   const streak=correct&&!usedHint?s.streak+1:0;
-  const level=correct&&!usedHint&&streak>=2?clampLevel(s.level+1):!correct?clampLevel(s.level-1):s.level;
   const attempts=s.attempts+1, correctCount=s.correct+(correct?1:0), hints=s.hints+(usedHint?1:0);
+  const misses=correct?0:(s.misses??0)+1;
+  const independent=correct&&!usedHint;
+  const slow=independent&&ms>TIME_LIMIT[s.level];
+
+  let level=s.level, trial=[...(s.trial??[]), {ok:independent, ms}];
+  if(misses>=2){
+    level=clampLevel(s.level-1); trial=[];
+  } else if(trial.length>=TEST_SIZE){
+    const okCount=trial.filter(x=>x.ok).length;
+    const avg=trial.reduce((sum,x)=>sum+x.ms,0)/trial.length;
+    if(okCount>=PASS_CORRECT&&avg<=TIME_LIMIT[s.level]) level=clampLevel(s.level+1);
+    trial=[];
+  }
+
   const accuracy=correctCount/attempts;
   const mastery=Math.round(Math.min(100,accuracy*75+Math.min(attempts,20)*1.25+level*3));
-  return {attempts,correct:correctCount,streak,level,hints,mastery};
+  return {attempts,correct:correctCount,streak,level,hints,mastery,trial,misses,slow};
 }
 export function recommendation(state:SkillState | undefined):string {
   if(!state||state.attempts<2)return 'نبدأ بخطوة سهلة ونكتشف طريقة تناسبك.';
-  if(state.streak>=2)return state.level>=4?'أحسنت! جرّب ذهنك ثم اشرح كيف فكّرت.':'نجحت مرتين؛ سنفتح الآن تحدياً أعمق قليلاً.';
+  if(state.slow)return 'أجبت بدقة؛ حاول الإجابة بسرعة أكبر قليلاً.';
+  if(state.streak>=2)return state.level>=4?'أحسنت! جرّب ذهنك ثم اشرح كيف فكّرت.':'نجحت مرتين؛ استمر حتى نكمل اختبار المستوى.';
   if(state.streak===0)return 'لنعد خطوة ونرسم الفكرة قبل الحل.';
   return 'تقدم جميل؛ تلميح صغير قد يكشف الطريق.';
 }
