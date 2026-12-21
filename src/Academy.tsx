@@ -9,7 +9,7 @@ export const AVATARS = [
   { id: 'rabbit', name: 'الأرنب المبدع' }, { id: 'raccoon', name: 'الراكون المستكشف' }, { id: 'cat_astronaut', name: 'القطة رائدة الفضاء' },
   { id: 'panda_teacher', name: 'الباندا المعلم' }, { id: 'fox_explorer', name: 'الثعلب المستكشف' },
 ];
-export const avatarSrc = (id: string) => `/avatars/${id}.png`;
+export const avatarSrc = (id: string) => `avatars/${id}.png`;
 
 // ===== الجزر الأربع (كل جزيرة اختبار من 10 أسئلة) =====
 type Island = { id: string; name: string; ops: Operation[]; color: string; icon: string };
