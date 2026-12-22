@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { Check, Crown, Medal, Mic, Play, Plus, RotateCcw, ShieldCheck, Timer, Trash2, Trophy, Volume2 } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Check, Crown, Medal, Mic, Play, Plus, RotateCcw, ShieldCheck, Square, Timer, Trash2, Trophy, Volume2 } from 'lucide-react';
 import { makeQuestion, OP_LABELS, type Grade, type Operation } from './data';
 import { parseNum, toArabicDigits } from './digits';
 
@@ -18,6 +18,9 @@ type Item = { prompt: string; answer: string; options: string[] };
 const SECTIONS: Operation[] = ['addition', 'subtraction', 'multiplication', 'division', 'life', 'puzzle'];
 const MAX_PLAYERS = 8;
 const BANK_KEY = 'sara-teacher-bank';
+const VOICE_KEY = 'sara-teacher-voice';
+const MAX_CLIPS = 5;
+const MAX_CLIP_SECONDS = 15;
 const PRESET_MESSAGES = ['أحسنتم يا طلابي', 'هل من مستعد؟ اضغطوا على زر نعم', 'أنتم متفوقون', 'بارك الله فيكم', 'إلى الأمام يا أبطال'];
 
 // ينطق النص بصوت الجهاز بالعربية (يعمل على الهاتف والحاسوب إن توفرت الخدمة)
@@ -28,6 +31,11 @@ function speak(text: string) {
   u.rate = 0.95;
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);
+}
+
+type Clip = { label: string; data: string };
+function loadClips(): Clip[] {
+  try { return JSON.parse(localStorage.getItem(VOICE_KEY) || '[]'); } catch { return []; }
 }
 
 function loadBank(): BankItem[] {
@@ -75,8 +83,57 @@ export default function LiveContest({ grade }: { grade: Grade }) {
   const [draftAnswer, setDraftAnswer] = useState('');
   const [draftWrong, setDraftWrong] = useState('');
   const [customMsg, setCustomMsg] = useState('');
+  // تسجيل صوت المعلمة الحقيقي
+  const [clips, setClips] = useState<Clip[]>(loadClips);
+  const [recording, setRecording] = useState(false);
+  const [voiceNotice, setVoiceNotice] = useState('');
+  const recRef = useRef<MediaRecorder | null>(null);
+  const stopTimer = useRef<number | null>(null);
 
   useEffect(() => { localStorage.setItem(BANK_KEY, JSON.stringify(bank)); }, [bank]);
+  useEffect(() => {
+    try { localStorage.setItem(VOICE_KEY, JSON.stringify(clips)); } catch { setVoiceNotice('مساحة التخزين ممتلئة، احذف تسجيلاً قديماً.'); }
+  }, [clips]);
+
+  function startRecording() {
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+      setVoiceNotice('التسجيل غير متوفر على هذا الجهاز أو المتصفح.');
+      return;
+    }
+    if (clips.length >= MAX_CLIPS) { setVoiceNotice(`يمكن حفظ ${MAX_CLIPS} تسجيلات فقط. احذف واحداً أولاً.`); return; }
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+      const chunks: Blob[] = [];
+      const rec = new MediaRecorder(stream);
+      recRef.current = rec;
+      rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        stream.getTracks().forEach(t => t.stop());
+        const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+        const reader = new FileReader();
+        reader.onloadend = () => {
+          const label = `تسجيل ${toArabicDigits(String(clips.length + 1))}`;
+          setClips(cs => [...cs, { label, data: String(reader.result) }]);
+          setVoiceNotice('تم حفظ التسجيل.');
+        };
+        reader.readAsDataURL(blob);
+        setRecording(false);
+      };
+      rec.start();
+      setRecording(true);
+      setVoiceNotice('جارٍ التسجيل… اضغط إيقاف عند الانتهاء (حتى 15 ثانية).');
+      stopTimer.current = window.setTimeout(() => rec.state !== 'inactive' && rec.stop(), MAX_CLIP_SECONDS * 1000);
+    }).catch(() => setVoiceNotice('لم يُسمح باستخدام الميكروفون.'));
+  }
+
+  function stopRecording() {
+    if (stopTimer.current) window.clearTimeout(stopTimer.current);
+    if (recRef.current && recRef.current.state !== 'inactive') recRef.current.stop();
+  }
+
+  function playClip(c: Clip) {
+    const a = new Audio(c.data);
+    void a.play();
+  }
 
   // العد التنازلي بالصوت قبل ظهور السؤال الأول
   useEffect(() => {
@@ -202,6 +259,22 @@ export default function LiveContest({ grade }: { grade: Grade }) {
           <div className="live-custom">
             <input value={customMsg} onChange={e => setCustomMsg(e.target.value)} placeholder="اكتب رسالة للطلاب" />
             <button className="primary-btn" disabled={!customMsg.trim()} onClick={() => speak(customMsg.trim())}><Volume2 size={14} /> تشغيل</button>
+          </div>
+
+          <h2>صوت المعلمة</h2>
+          <div className="live-voice">
+            {!recording ? (
+              <button className="primary-btn" onClick={startRecording}><Mic size={14} /> سجّل رسالة صوتية</button>
+            ) : (
+              <button className="primary-btn" onClick={stopRecording}><Square size={14} /> إيقاف التسجيل</button>
+            )}
+            {clips.map((c, i) => (
+              <div key={i} className="live-clip">
+                <button className="ghost" onClick={() => playClip(c)}><Volume2 size={14} /> تشغيل {c.label}</button>
+                <button className="ghost" aria-label="حذف التسجيل" onClick={() => setClips(clips.filter((_, k) => k !== i))}><Trash2 size={14} /></button>
+              </div>
+            ))}
+            {voiceNotice && <p className="live-notice">{voiceNotice}</p>}
           </div>
 
           <h2>بنك الأسئلة ({toArabicDigits(String(bank.length))})</h2>
