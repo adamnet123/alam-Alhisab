@@ -9,7 +9,7 @@
         </intent>
     </queries>
     <application
-        android:label="أكاديمية أبطال الرياضيات"
+        android:label="أكادمية سارة"
         android:icon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:allowBackup="true"
