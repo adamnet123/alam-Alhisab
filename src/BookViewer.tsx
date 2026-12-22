@@ -167,15 +167,26 @@ export default function BookViewer() {
     <section className="page-card book-viewer">
       <h1>كتب المنهج</h1>
       {!file && (
-        <label className="primary-btn book-open">
-          اختر ملف كتاب PDF من جهازك
-          <input type="file" accept="application/pdf" hidden onChange={async e => {
-            const f = e.target.files?.[0];
-            if (!f) return;
-            setError('');
-            setFile({ name: f.name, data: await f.arrayBuffer() });
-          }} />
-        </label>
+        <div className="book-shelf">
+          <p className="lead">اختر الصف ثم اختر الكتاب، ثم افتح ملف PDF الموجود على جهازك.</p>
+          {[3, 4, 5, 6].map(g => (
+            <div key={g} className="book-shelf-grade">
+              <h2>الصف {g === 3 ? 'الثالث' : g === 4 ? 'الرابع' : g === 5 ? 'الخامس' : 'السادس'}</h2>
+              <div className="book-shelf-cards">
+                <label className="book-card" style={{ background: '#eef4ff', border: '0.5px solid #b5d4f4', borderRadius: 12, padding: 12, cursor: 'pointer' }}>
+                  <b>الرياضيات</b>
+                  <small>كتاب الطالب</small>
+                  <input type="file" accept="application/pdf" hidden onChange={async e => {
+                    const f = e.target.files?.[0];
+                    if (!f) return;
+                    setError('');
+                    setFile({ name: `g${g}-math:${f.name}`, data: await f.arrayBuffer() });
+                  }} />
+                </label>
+              </div>
+            </div>
+          ))}
+        </div>
       )}
       {error && <div className="feedback wrong">{error}</div>}
 
