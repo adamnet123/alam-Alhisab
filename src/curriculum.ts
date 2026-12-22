@@ -1358,14 +1358,14 @@ export const CURRICULUM: CurriculumLesson[] = [
   "semester": 2,
   "domain": "العدد",
   "title": "نظام الأعداد (2)",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
   "semester": 2,
   "domain": "العدد",
   "title": "تاريخ الأعداد (2)",
-  "op": null
+  "op": "numbers"
  },
  {
   "grade": 6,
