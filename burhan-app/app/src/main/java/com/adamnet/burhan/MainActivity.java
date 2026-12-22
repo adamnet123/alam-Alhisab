@@ -51,7 +51,11 @@ public class MainActivity extends Activity {
         s.setDisplayZoomControls(false);
         webView.addJavascriptInterface(new SpeechBridge(), "AndroidSpeech");
         webView.setWebChromeClient(new WebChromeClient());
-        webView.loadUrl("file:///android_asset/index.html");
+        // يفتح النسخة الأونلاين دائماً عند توفر الإنترنت، فيصل أي تحديث فوراً؛ وإلا يفتح النسخة المدمجة.
+        android.net.ConnectivityManager cm = (android.net.ConnectivityManager) getSystemService(android.content.Context.CONNECTIVITY_SERVICE);
+        android.net.NetworkInfo ni = cm == null ? null : cm.getActiveNetworkInfo();
+        boolean online = ni != null && ni.isConnected();
+        webView.loadUrl(online ? "https://adamnet123.github.io/alam-alhisab/" : "file:///android_asset/index.html");
         setContentView(webView);
     }
 
