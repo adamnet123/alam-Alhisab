@@ -17,8 +17,4 @@ createRoot(document.getElementById('root')!).render(
 );
 installArabicDigits();
 
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => undefined);
-  });
-}
+// لا يسجّل التطبيق Service Worker حتى يصل كل تحديث فوراً من الإنترنت.
