@@ -1,0 +1,223 @@
+// عارض كتب المنهج (ملفات PDF يرفعها المستخدم من جهازه).
+// لا تُرفع الكتب إلى الموقع؛ تُفتح محلياً فقط. الرسم والملاحظات تُحفظ على جهاز الطالب.
+import { useEffect, useRef, useState } from 'react';
+import * as pdfjs from 'pdfjs-dist';
+const pdfWorker = new URL('pdfjs-dist/build/pdf.worker.min.mjs', import.meta.url).toString();
+import { Eraser, Highlighter, Pencil, Undo2, Trash2 } from 'lucide-react';
+
+pdfjs.GlobalWorkerOptions.workerSrc = pdfWorker;
+
+type Point = { x: number; y: number };
+type Stroke = { tool: 'pen' | 'highlight'; color: string; width: number; points: Point[] };
+type Note = { id: string; x: number; y: number; text: string };
+
+const INK_PREFIX = 'sara-book-ink:';
+const NOTE_PREFIX = 'sara-book-notes:';
+
+function loadPage<T>(key: string, fallback: T): T {
+  try { return JSON.parse(localStorage.getItem(key) || 'null') ?? fallback; } catch { return fallback; }
+}
+function savePage(key: string, value: unknown) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* مساحة الجهاز ممتلئة */ }
+}
+
+export default function BookViewer() {
+  const [file, setFile] = useState<{ name: string; data: ArrayBuffer } | null>(null);
+  const [doc, setDoc] = useState<pdfjs.PDFDocumentProxy | null>(null);
+  const [pageNo, setPageNo] = useState(1);
+  const [pageCount, setPageCount] = useState(0);
+  const [tool, setTool] = useState<'pen' | 'highlight' | 'eraser'>('pen');
+  const [strokes, setStrokes] = useState<Stroke[]>([]);
+  const [notes, setNotes] = useState<Note[]>([]);
+  const [noteText, setNoteText] = useState('');
+  const [error, setError] = useState('');
+
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const inkRef = useRef<HTMLCanvasElement>(null);
+  const drawing = useRef<Stroke | null>(null);
+  const bookKey = file ? `${file.name}:${pageNo}` : '';
+
+  // فتح الملف المختار
+  useEffect(() => {
+    if (!file) { setDoc(null); return; }
+    let cancelled = false;
+    pdfjs.getDocument({ data: file.data.slice(0) }).promise
+      .then(d => { if (!cancelled) { setDoc(d); setPageCount(d.numPages); setPageNo(1); } })
+      .catch(() => { if (!cancelled) setError('تعذّر فتح هذا الملف. تأكد أنه PDF صالح.'); });
+    return () => { cancelled = true; };
+  }, [file]);
+
+  // تحميل الرسم والملاحظات الخاصة بالصفحة الحالية
+  useEffect(() => {
+    if (!bookKey) return;
+    setStrokes(loadPage<Stroke[]>(INK_PREFIX + bookKey, []));
+    setNotes(loadPage<Note[]>(NOTE_PREFIX + bookKey, []));
+  }, [bookKey]);
+
+  // عرض الصفحة
+  useEffect(() => {
+    if (!doc || !canvasRef.current) return;
+    let cancelled = false;
+    (async () => {
+      const page = await doc.getPage(pageNo);
+      if (cancelled || !canvasRef.current) return;
+      const width = Math.min(900, canvasRef.current.parentElement?.clientWidth || 800);
+      const base = page.getViewport({ scale: 1 });
+      const viewport = page.getViewport({ scale: width / base.width });
+      const canvas = canvasRef.current;
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      if (inkRef.current) { inkRef.current.width = viewport.width; inkRef.current.height = viewport.height; }
+      await page.render({ canvasContext: canvas.getContext('2d')!, viewport }).promise;
+    })().catch(() => setError('تعذّر عرض هذه الصفحة.'));
+    return () => { cancelled = true; };
+  }, [doc, pageNo]);
+
+  // رسم الخطوط فوق الصفحة
+  useEffect(() => {
+    const ink = inkRef.current;
+    if (!ink) return;
+    const ctx = ink.getContext('2d')!;
+    ctx.clearRect(0, 0, ink.width, ink.height);
+    for (const s of strokes) {
+      ctx.save();
+      ctx.globalAlpha = s.tool === 'highlight' ? 0.35 : 1;
+      ctx.strokeStyle = s.color;
+      ctx.lineWidth = s.width;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      s.points.forEach((p, i) => (i ? ctx.lineTo(p.x * ink.width, p.y * ink.height) : ctx.moveTo(p.x * ink.width, p.y * ink.height)));
+      ctx.stroke();
+      ctx.restore();
+    }
+  }, [strokes, doc, pageNo]);
+
+  function pointOf(e: React.PointerEvent<HTMLCanvasElement>): Point {
+    const r = inkRef.current!.getBoundingClientRect();
+    return { x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.height };
+  }
+
+  // الممحاة تحذف الخطوط القريبة من نقطة اللمس
+  function eraseAt(p: Point) {
+    setStrokes(prev => {
+      const next = prev.filter(s => !s.points.some(q => Math.hypot(q.x - p.x, q.y - p.y) < 0.02));
+      if (next.length !== prev.length) savePage(INK_PREFIX + bookKey, next);
+      return next;
+    });
+  }
+
+  function onDown(e: React.PointerEvent<HTMLCanvasElement>) {
+    inkRef.current?.setPointerCapture(e.pointerId);
+    const p = pointOf(e);
+    if (tool === 'eraser') { eraseAt(p); drawing.current = null; return; }
+    drawing.current = tool === 'highlight'
+      ? { tool: 'highlight', color: '#facc15', width: 22, points: [p] }
+      : { tool: 'pen', color: '#1d4ed8', width: 3, points: [p] };
+  }
+
+  function onMove(e: React.PointerEvent<HTMLCanvasElement>) {
+    if (tool === 'eraser') { if (e.buttons === 1) eraseAt(pointOf(e)); return; }
+    if (!drawing.current) return;
+    drawing.current.points.push(pointOf(e));
+    setStrokes(prev => [...prev.filter(s => s !== drawing.current), drawing.current!]);
+  }
+
+  function onUp() {
+    if (!drawing.current) return;
+    const done = drawing.current;
+    drawing.current = null;
+    setStrokes(prev => {
+      const next = [...prev.filter(s => s !== done), done];
+      savePage(INK_PREFIX + bookKey, next);
+      return next;
+    });
+  }
+
+  function eraseAll() {
+    setStrokes([]);
+    savePage(INK_PREFIX + bookKey, []);
+  }
+
+  function undo() {
+    setStrokes(prev => {
+      const next = prev.slice(0, -1);
+      savePage(INK_PREFIX + bookKey, next);
+      return next;
+    });
+  }
+
+  function addNote() {
+    const text = noteText.trim();
+    if (!text) return;
+    const next = [...notes, { id: String(Date.now()), x: 0.05, y: 0.05 + notes.length * 0.06, text }];
+    setNotes(next);
+    savePage(NOTE_PREFIX + bookKey, next);
+    setNoteText('');
+  }
+
+  function removeNote(id: string) {
+    const next = notes.filter(n => n.id !== id);
+    setNotes(next);
+    savePage(NOTE_PREFIX + bookKey, next);
+  }
+
+  return (
+    <section className="page-card book-viewer">
+      <h1>كتب المنهج</h1>
+      {!file && (
+        <label className="primary-btn book-open">
+          اختر ملف كتاب PDF من جهازك
+          <input type="file" accept="application/pdf" hidden onChange={async e => {
+            const f = e.target.files?.[0];
+            if (!f) return;
+            setError('');
+            setFile({ name: f.name, data: await f.arrayBuffer() });
+          }} />
+        </label>
+      )}
+      {error && <div className="feedback wrong">{error}</div>}
+
+      {doc && (
+        <>
+          <div className="book-bar">
+            <button className="soft-btn" disabled={pageNo <= 1} onClick={() => setPageNo(p => p - 1)}>السابقة</button>
+            <span>صفحة {pageNo} من {pageCount}</span>
+            <button className="soft-btn" disabled={pageNo >= pageCount} onClick={() => setPageNo(p => p + 1)}>التالية</button>
+          </div>
+
+          <div className="book-tools">
+            <button className={tool === 'pen' ? 'selected' : ''} onClick={() => setTool('pen')}><Pencil size={16} /> قلم</button>
+            <button className={tool === 'highlight' ? 'selected' : ''} onClick={() => setTool('highlight')}><Highlighter size={16} /> تظليل</button>
+            <button className={tool === 'eraser' ? 'selected' : ''} onClick={() => setTool('eraser')}><Eraser size={16} /> ممحاة</button>
+            <button onClick={undo} disabled={!strokes.length}><Undo2 size={16} /> تراجع</button>
+            <button onClick={eraseAll} disabled={!strokes.length}><Trash2 size={16} /> امسح الصفحة</button>
+          </div>
+
+          <div className="book-stage" style={{ position: 'relative', maxWidth: 900 }}>
+            <canvas ref={canvasRef} style={{ width: '100%', display: 'block' }} />
+            <canvas
+              ref={inkRef}
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', touchAction: 'none', cursor: tool === 'eraser' ? 'not-allowed' : 'crosshair' }}
+              onPointerDown={onDown}
+              onPointerMove={onMove}
+              onPointerUp={onUp}
+              onPointerCancel={onUp}
+              onPointerLeave={onUp}
+            />
+            {notes.map(n => (
+              <div key={n.id} className="book-note" style={{ position: 'absolute', left: `${n.x * 100}%`, top: `${n.y * 100}%`, background: '#fef9c3', padding: '4px 8px', borderRadius: 8, maxWidth: '60%' }}>
+                {n.text} <button aria-label="حذف الملاحظة" onClick={() => removeNote(n.id)}>✕</button>
+              </div>
+            ))}
+          </div>
+
+          <div className="book-note-form">
+            <input value={noteText} onChange={e => setNoteText(e.target.value)} placeholder="اكتب ملاحظتك على هذه الصفحة" aria-label="نص الملاحظة" />
+            <button className="primary-btn" onClick={addNote}>أضف ملاحظة</button>
+          </div>
+        </>
+      )}
+    </section>
+  );
+}

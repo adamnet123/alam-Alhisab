@@ -45,3 +45,11 @@ img, svg { max-width: 100%; }
 .enc-text { font-size: 26px; font-weight: 800; margin-top: 8px; }
 @keyframes enc-in { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .enc-pop { animation: none; } }
+
+/* كتب المنهج: تخطيط مرن على الهاتف */
+.book-viewer .book-bar,
+.book-viewer .book-tools,
+.book-viewer .book-note-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+.book-viewer .book-tools button.selected { outline: 2px solid var(--fill-accent, #378add); }
+.book-viewer .book-note-form input { flex: 1 1 180px; min-width: 0; padding: 8px 10px; }
+.book-viewer .book-open { display: inline-block; margin: 12px 0; cursor: pointer; }
