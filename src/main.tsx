@@ -1,6 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
+import { installLatinDigits } from './digits';
 if (localStorage.getItem('burhan-theme') === 'dark') document.body.classList.add('dark');
 import '@fontsource/tajawal/400.css';
 import '@fontsource/tajawal/500.css';
@@ -12,6 +13,7 @@ import './unified.css';
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode><App /></React.StrictMode>,
 );
+installLatinDigits();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
