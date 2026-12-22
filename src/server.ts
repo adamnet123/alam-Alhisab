@@ -39,3 +39,31 @@ export function teacherContestResults(teacherId: string, accessCode: string, con
     p_contest_id: contestId,
   });
 }
+
+/** تسجيل المعلمة الأولى مرة واحدة برمز سري تختاره في التطبيق */
+export function registerTeacher(name: string, code: string) {
+  return rpc<string>('register_teacher', { p_name: name, p_code: code });
+}
+
+/** إنشاء فصل جديد وإرجاع رمز المجموعة */
+export function createClass(teacherId: string, code: string, grade: number) {
+  return rpc<string>('create_class', { p_teacher_id: teacherId, p_code: code, p_grade: grade });
+}
+
+/** بدء منافسة لفصل تملكه المعلمة */
+export function startContest(
+  teacherId: string, code: string, classId: string, section: string,
+  mode: 'choice' | 'written', count: number, minutes: number,
+) {
+  return rpc<string>('start_contest', {
+    p_teacher_id: teacherId, p_code: code, p_class_id: classId,
+    p_section: section, p_mode: mode, p_count: count, p_minutes: minutes,
+  });
+}
+
+/** آخر منافسة في فصل الطالب، أو لا شيء */
+export async function getLatestContest(studentId: string) {
+  const rows = await rpc<{ contest_id: string; section: string; answer_mode: string; question_count: number; minutes: number; starts_at: string }[]>(
+    'get_latest_contest', { p_student_id: studentId });
+  return rows[0] ?? null;
+}
