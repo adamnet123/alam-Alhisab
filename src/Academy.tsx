@@ -31,9 +31,9 @@ const BADGES: Record<string, [string, string]> = {
   div: ['🏅', 'أتقن القسمة'], life: ['🏅', 'أتقن المسائل'], perfect: ['💎', 'اختبار كامل بلا أخطاء'], coins100: ['💰', 'جمعت 100 عملة'],
 };
 
-type Store = { coins: number; earned: number; owned: number[]; badges: string[]; passed: string[]; hist: Record<string, boolean[]>; right: number; wrong: number };
+type Store = { coins: number; earned: number; owned: number[]; badges: string[]; passed: string[]; hist: Record<string, boolean[]>; right: number; wrong: number; islandStats: Record<string, { right: number; wrong: number }> };
 const KEY = 'burhan-academy';
-const EMPTY: Store = { coins: 0, earned: 0, owned: [], badges: [], passed: [], hist: {}, right: 0, wrong: 0 };
+const EMPTY: Store = { coins: 0, earned: 0, owned: [], badges: [], passed: [], hist: {}, right: 0, wrong: 0, islandStats: {} };
 const TEACHER_PIN = '1234';
 const rnd = (a: number, b: number) => a + Math.floor(Math.random() * (b - a + 1));
 const ar = (s: string | number) => String(s).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
@@ -93,7 +93,8 @@ export default function Academy({ grade, avatarId, onAvatar }: { grade: Grade; a
     const island = ISLANDS[active];
     setStore(s => {
       const list = [...(s.hist[island.id] ?? []), ok];
-      const next: Store = { ...s, right: s.right + (ok ? 1 : 0), wrong: s.wrong + (ok ? 0 : 1), hist: { ...s.hist } };
+      const prevIs = s.islandStats?.[island.id] ?? { right: 0, wrong: 0 };
+      const next: Store = { ...s, right: s.right + (ok ? 1 : 0), wrong: s.wrong + (ok ? 0 : 1), hist: { ...s.hist }, islandStats: { ...(s.islandStats ?? {}), [island.id]: { right: prevIs.right + (ok ? 1 : 0), wrong: prevIs.wrong + (ok ? 0 : 1) } } };
       if (ok) {
         next.coins += 10; next.earned += 10;
         if (!next.badges.includes('first')) next.badges = [...next.badges, 'first'];
@@ -283,6 +284,24 @@ export default function Academy({ grade, avatarId, onAvatar }: { grade: Grade; a
                   <td>{ar(store.earned)}</td><td>{ar(store.owned.length)} من {ar(STICKERS.length)}</td><td>{ar(store.badges.length)}</td>
                 </tr></tbody>
               </table>
+              <h3 style={{ marginTop: 18 }}>📊 دقة الإجابات لكل جزيرة</h3>
+              <svg viewBox="0 0 400 220" role="img" aria-label="رسم بياني لدقة الإجابات في كل جزيرة" style={{ width: '100%', maxWidth: 520 }}>
+                {ISLANDS.map((i, k) => {
+                  const st = store.islandStats?.[i.id] ?? { right: 0, wrong: 0 };
+                  const tot = st.right + st.wrong;
+                  const pct = tot ? Math.round((st.right * 100) / tot) : 0;
+                  const h = (pct / 100) * 160;
+                  const x = 40 + k * 90;
+                  return (
+                    <g key={i.id}>
+                      <rect x={x} y={190 - h} width={50} height={Math.max(h, 2)} rx={10} fill={i.color} />
+                      <text x={x + 25} y={190 - h - 6} textAnchor="middle" fontSize="16" fill="#1e1b4b" fontWeight="700">{ar(pct)}%</text>
+                      <text x={x + 25} y={212} textAnchor="middle" fontSize="14" fill="#475569">{i.icon}</text>
+                    </g>
+                  );
+                })}
+                <line x1="20" y1="190" x2="390" y2="190" stroke="#cbd5e1" />
+              </svg>
               <p className="lead">البيانات محفوظة على هذا الجهاز فقط.</p>
               <button className="primary-btn" onClick={exportCSV}>📥 تصدير CSV</button>
             </>
