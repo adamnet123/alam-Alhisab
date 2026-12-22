@@ -163,6 +163,10 @@ export default function Academy({ grade, avatarId, onAvatar }: { grade: Grade; a
     <section className="page-card">
       <div className="eyebrow">🏆 أكاديمية أبطال الرياضيات</div>
       <h1>رحلة الأبطال</h1>
+      <div className="academy-progress" role="progressbar" aria-label="تقدم الجزر" aria-valuemin={0} aria-valuemax={ISLANDS.length} aria-valuenow={store.passed.length}>
+        <div style={{ width: `${(store.passed.length / ISLANDS.length) * 100}%` }} />
+        <span>{ar(store.passed.length)} / {ar(ISLANDS.length)} جزر مُتقنة</span>
+      </div>
       <div className="bar-row">
         <span>🪙 {ar(store.coins)}</span>
         <span>🏅 {ar(store.badges.length)} شارات</span>
