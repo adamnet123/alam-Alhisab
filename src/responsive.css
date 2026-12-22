@@ -53,3 +53,4 @@ img, svg { max-width: 100%; }
 .book-viewer .book-tools button.selected { outline: 2px solid var(--fill-accent, #378add); }
 .book-viewer .book-note-form input { flex: 1 1 180px; min-width: 0; padding: 8px 10px; }
 .book-viewer .book-open { display: inline-block; margin: 12px 0; cursor: pointer; }
+.book-viewer .book-jump { display: inline-flex; gap: 6px; } .book-viewer .book-jump input { width: 110px; padding: 6px 8px; }

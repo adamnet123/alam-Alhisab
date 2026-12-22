@@ -31,6 +31,7 @@ export default function BookViewer() {
   const [notes, setNotes] = useState<Note[]>([]);
   const [noteText, setNoteText] = useState('');
   const [error, setError] = useState('');
+  const [jumpTo, setJumpTo] = useState('');
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const inkRef = useRef<HTMLCanvasElement>(null);
@@ -183,6 +184,14 @@ export default function BookViewer() {
           <div className="book-bar">
             <button className="soft-btn" disabled={pageNo <= 1} onClick={() => setPageNo(p => p - 1)}>السابقة</button>
             <span>صفحة {pageNo} من {pageCount}</span>
+            <form className="book-jump" onSubmit={e => {
+              e.preventDefault();
+              const n = Number(jumpTo.replace(/[^0-9]/g, ''));
+              if (n >= 1 && n <= pageCount) { setPageNo(n); setJumpTo(''); }
+            }}>
+              <input inputMode="numeric" value={jumpTo} onChange={e => setJumpTo(e.target.value)} placeholder="رقم الصفحة" aria-label="رقم الصفحة" />
+              <button className="soft-btn" type="submit">اذهب</button>
+            </form>
             <button className="soft-btn" disabled={pageNo >= pageCount} onClick={() => setPageNo(p => p + 1)}>التالية</button>
           </div>
 
