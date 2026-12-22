@@ -112,9 +112,33 @@ test('المنافسة المباشرة: استعداد ثم عد تنازلي �
 test('أدوات المعلم: إضافة سؤال إلى البنك', async ({ page }) => {
   await openApp(page);
   await page.locator('button:visible', { hasText: 'منافسة مباشرة' }).first().click();
-  await page.locator('.live-tabs button').nth(1).click();
+  await page.locator('.live-tabs button').nth(2).click();
   await page.locator('.live-teacher input').nth(1).fill('٧ + ٨ = ؟');
   await page.locator('.live-teacher input').nth(2).fill('١٥');
   await page.locator('.live-teacher button.primary-btn', { hasText: 'أضف' }).click();
   await expect(page.locator('.live-bank li')).toHaveCount(1);
+});
+
+test('الواجبات: يرسل المعلم سؤالاً من البنك فيجيب الطالب ويظهر ✔', async ({ page }) => {
+  await openApp(page);
+  await page.locator('button:visible', { hasText: 'منافسة مباشرة' }).first().click();
+  await page.locator('.live-tabs button').nth(2).click();
+  await page.locator('.live-teacher input').nth(1).fill('٣ + ٤ = ؟');
+  await page.locator('.live-teacher input').nth(2).fill('٧');
+  await page.locator('.live-teacher button.primary-btn', { hasText: 'أضف' }).click();
+  await page.locator('.live-teacher select').first().selectOption('0');
+  await page.locator('.live-teacher button.primary-btn', { hasText: 'أرسل الواجب' }).click();
+  await page.locator('.live-tabs button').nth(1).click();
+  await page.locator('.live-homework input').nth(0).fill('نجمة');
+  await page.locator('.live-homework input').nth(1).fill('7');
+  await page.locator('.live-homework button.primary-btn').click();
+  await expect(page.locator('.enc-pop')).toBeVisible();
+});
+
+test('رسالة المصمم ورموز التشجيع تعمل', async ({ page }) => {
+  await openApp(page);
+  await page.locator('button:visible', { hasText: 'منافسة مباشرة' }).first().click();
+  await page.locator('.live-tabs button').nth(2).click();
+  await page.locator('.live-presets button', { hasText: 'التطبيق ممتاز' }).first().click();
+  await expect(page.locator('.enc-pop')).toBeVisible();
 });

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { Check, Crown, Medal, Mic, Play, Plus, RotateCcw, ShieldCheck, Square, Timer, Trash2, Trophy, Volume2 } from 'lucide-react';
+import { Check, Crown, Medal, Mic, Play, Plus, RotateCcw, Send, ShieldCheck, Square, Timer, Trash2, Trophy, Volume2 } from 'lucide-react';
+import EncouragementOverlay from './EncouragementOverlay';
+import { awardRound, DESIGNER_PRESETS, DESIGNER_THANKS, KEYS, loadJson, saveJson, sendDesignerNote, type Badges, type DesignerNote, type Homework, type HomeworkAnswer } from './classroom';
 import { makeQuestion, OP_LABELS, type Grade, type Operation } from './data';
 import { parseNum, toArabicDigits } from './digits';
 
@@ -8,7 +10,7 @@ import { parseNum, toArabicDigits } from './digits';
 // الربط بين الأجهزة يأتي لاحقاً مع الخادم.
 
 type Phase = 'setup' | 'ready' | 'count' | 'play' | 'results';
-type Tab = 'contest' | 'teacher';
+type Tab = 'contest' | 'homework' | 'teacher';
 type Mode = 'choice' | 'written';
 type Source = 'generated' | 'bank';
 type BankItem = { prompt: string; answer: string; choices: string[] };
@@ -83,6 +85,17 @@ export default function LiveContest({ grade }: { grade: Grade }) {
   const [draftAnswer, setDraftAnswer] = useState('');
   const [draftWrong, setDraftWrong] = useState('');
   const [customMsg, setCustomMsg] = useState('');
+  // التشجيع المرئي، والواجبات، ورسائل المصمم، والشارات
+  const [popup, setPopup] = useState<{ emoji: string; text: string } | null>(null);
+  const [homeworks, setHomeworks] = useState<Homework[]>(() => loadJson(KEYS.homework, []));
+  const [hwAnswers, setHwAnswers] = useState<HomeworkAnswer[]>(() => loadJson(KEYS.homeworkAnswers, []));
+  const [designerNotes, setDesignerNotes] = useState<DesignerNote[]>(() => loadJson(KEYS.designer, []));
+  const [hwPick, setHwPick] = useState('');
+  const [hwName, setHwName] = useState('');
+  const [hwValue, setHwValue] = useState('');
+  const [hwNotice, setHwNotice] = useState('');
+  const [badges, setBadges] = useState<Badges>(() => loadJson(KEYS.badges, {}));
+  const awarded = useRef(false);
   // تسجيل صوت المعلمة الحقيقي
   const [clips, setClips] = useState<Clip[]>(loadClips);
   const [recording, setRecording] = useState(false);
@@ -91,6 +104,55 @@ export default function LiveContest({ grade }: { grade: Grade }) {
   const stopTimer = useRef<number | null>(null);
 
   useEffect(() => { localStorage.setItem(BANK_KEY, JSON.stringify(bank)); }, [bank]);
+  useEffect(() => { saveJson(KEYS.homework, homeworks); }, [homeworks]);
+  useEffect(() => { saveJson(KEYS.homeworkAnswers, hwAnswers); }, [hwAnswers]);
+  useEffect(() => { saveJson(KEYS.designer, designerNotes); }, [designerNotes]);
+
+  // بعد انتهاء المنافسة: تُمنح النقاط والدروع والكؤوس تلقائياً، ويظهر التشجيع للفائز
+  useEffect(() => {
+    if (phase === 'results' && !awarded.current && rows.length) {
+      awarded.current = true;
+      setBadges(awardRound(rows.map(r => ({ name: r.name, score: r.score, correct: r.correct }))));
+      const top = [...rows].sort((a, b) => b.score - a.score)[0];
+      if (top && top.score > 0) flash('🏆', `${top.name}: أنت متميز!`);
+    }
+    if (phase !== 'results') awarded.current = false;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
+
+  function flash(emoji: string, text: string) {
+    setPopup({ emoji, text });
+  }
+  function sayAndFlash(text: string, emoji = '💬') {
+    flash(emoji, text);
+    speak(text);
+  }
+
+  function sendHomework() {
+    const item = bank[Number(hwPick)];
+    if (!item) { setHwNotice('اختر سؤالاً من البنك أولاً.'); return; }
+    const hw: Homework = { id: String(Date.now()), prompt: item.prompt, answer: item.answer, choices: item.choices, at: Date.now() };
+    setHomeworks([hw, ...homeworks].slice(0, 50));
+    setHwNotice('تم إرسال الواجب إلى الطلاب.');
+    sayAndFlash('لديكم واجب جديد', '📚');
+  }
+
+  function submitHomework(hw: Homework) {
+    const name = hwName.trim();
+    if (!name) { setHwNotice('اكتب اسمك المستعار أولاً.'); return; }
+    if (!hwValue.trim()) { setHwNotice('اكتب الجواب أولاً.'); return; }
+    const correct = sameAnswer(hwValue, hw.answer);
+    setHwAnswers([{ homeworkId: hw.id, name, value: hwValue.trim(), correct, at: Date.now() }, ...hwAnswers]);
+    setHwValue('');
+    setHwNotice('');
+    flash(correct ? '✅' : '💪', correct ? 'أحسنت! إجابة صحيحة' : 'حاول مرة أخرى في المرة القادمة');
+  }
+
+  function sendNote(preset: string, from: 'student' | 'teacher') {
+    sendDesignerNote({ preset, from, at: Date.now() });
+    setDesignerNotes(loadJson<DesignerNote[]>(KEYS.designer, []));
+    flash('💌', 'تم إرسال رسالتك إلى المصمم');
+  }
   useEffect(() => {
     try { localStorage.setItem(VOICE_KEY, JSON.stringify(clips)); } catch { setVoiceNotice('مساحة التخزين ممتلئة، احذف تسجيلاً قديماً.'); }
   }, [clips]);
@@ -241,8 +303,11 @@ export default function LiveContest({ grade }: { grade: Grade }) {
       <div className="eyebrow"><Trophy size={15} /> منافسة مباشرة</div>
       <h1>تحدّي الدقيقة: من يحل أكثر؟</h1>
 
+      {popup && <EncouragementOverlay emoji={popup.emoji} text={popup.text} onDone={() => setPopup(null)} />}
+
       <div className="tabs live-tabs">
         <button className={tab === 'contest' ? 'gold' : 'ghost'} onClick={() => setTab('contest')}><Trophy size={14} /> المنافسة</button>
+        <button className={tab === 'homework' ? 'gold' : 'ghost'} onClick={() => setTab('homework')}><Send size={14} /> الواجبات</button>
         <button className={tab === 'teacher' ? 'gold' : 'ghost'} onClick={() => setTab('teacher')}><Mic size={14} /> أدوات المعلم</button>
       </div>
 
@@ -253,12 +318,29 @@ export default function LiveContest({ grade }: { grade: Grade }) {
           <h2>رسائل صوتية للطلاب</h2>
           <div className="live-presets">
             {PRESET_MESSAGES.map(m => (
-              <button key={m} className="ghost" onClick={() => speak(m)}><Volume2 size={14} /> {m}</button>
+              <button key={m} className="ghost" onClick={() => sayAndFlash(m, '👏')}><Volume2 size={14} /> {m}</button>
             ))}
           </div>
           <div className="live-custom">
             <input value={customMsg} onChange={e => setCustomMsg(e.target.value)} placeholder="اكتب رسالة للطلاب" />
             <button className="primary-btn" disabled={!customMsg.trim()} onClick={() => speak(customMsg.trim())}><Volume2 size={14} /> تشغيل</button>
+          </div>
+
+          <h2>رموز تشجيعية للطلاب</h2>
+          <div className="live-presets">
+            {[['⭐', 'ممتاز، أنت رائع'], ['🏆', 'طالب متميز'], ['👍', 'جيد جداً'], ['🔥', 'إلى الأمام'], ['🙌', 'أحسنتم جميعاً']].map(([e, t]) => (
+              <button key={t} className="ghost" onClick={() => sayAndFlash(t, e)}>{e} {t}</button>
+            ))}
+          </div>
+
+          <h2>رسالة للمصمم</h2>
+          <div className="live-presets">
+            {DESIGNER_PRESETS.map(p => (
+              <button key={p} className="ghost" onClick={() => sendNote(p, 'teacher')}><Send size={14} /> {p}</button>
+            ))}
+            {DESIGNER_THANKS.map(t => (
+              <button key={t} className="ghost" onClick={() => sendNote(t, 'teacher')}>{t} شكر</button>
+            ))}
           </div>
 
           <h2>صوت المعلمة</h2>
@@ -276,6 +358,36 @@ export default function LiveContest({ grade }: { grade: Grade }) {
             ))}
             {voiceNotice && <p className="live-notice">{voiceNotice}</p>}
           </div>
+
+          <h2>أرسل واجباً</h2>
+          <div className="live-custom">
+            <select value={hwPick} onChange={e => setHwPick(e.target.value)}>
+              <option value="">اختر سؤالاً من البنك</option>
+              {bank.map((b, i) => <option key={i} value={i}>{b.prompt}</option>)}
+            </select>
+            <button className="primary-btn" onClick={sendHomework}><Send size={14} /> أرسل الواجب</button>
+          </div>
+          {hwNotice && <p className="live-notice">{hwNotice}</p>}
+
+          <h2>نتائج الواجبات</h2>
+          {homeworks.length === 0 && <p className="live-notice">لم يُرسل أي واجب بعد.</p>}
+          {homeworks.map(hw => (
+            <div key={hw.id} className="live-hw-result">
+              <b>{hw.prompt} ← {hw.answer}</b>
+              <ul>
+                {hwAnswers.filter(a => a.homeworkId === hw.id).map((a, i) => (
+                  <li key={i}>{a.name}: {a.value} {a.correct ? '✔' : '✘'}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+
+          <h2>الشارات والكؤوس</h2>
+          <ul className="live-bank">
+            {Object.entries(badges).map(([name, b]) => (
+              <li key={name}><span>{name}: {toArabicDigits(String(b.points))} نقطة · {toArabicDigits(String(b.shields))} درع · {toArabicDigits(String(b.cups))} كأس</span></li>
+            ))}
+          </ul>
 
           <h2>بنك الأسئلة ({toArabicDigits(String(bank.length))})</h2>
           <label>نص السؤال
@@ -299,6 +411,32 @@ export default function LiveContest({ grade }: { grade: Grade }) {
             </ul>
           )}
           {notice && <p className="live-notice">{notice}</p>}
+        </div>
+      )}
+
+      {tab === 'homework' && (
+        <div className="live-homework">
+          <h2>الواجبات</h2>
+          {homeworks.length === 0 && <p className="live-notice">لا توجد واجبات حالياً.</p>}
+          {homeworks.map(hw => (
+            <div key={hw.id} className="live-hw-card">
+              <div className="live-question">{hw.prompt}</div>
+              <input value={hwName} onChange={e => setHwName(e.target.value)} placeholder="اسمك المستعار" />
+              <input value={hwValue} onChange={e => setHwValue(e.target.value)} placeholder="اكتب الجواب" />
+              <button className="primary-btn" onClick={() => submitHomework(hw)}><Send size={14} /> أرسل الإجابة للمعلمة</button>
+            </div>
+          ))}
+          {hwNotice && <p className="live-notice">{hwNotice}</p>}
+
+          <h2>رسالة للمصمم</h2>
+          <div className="live-presets">
+            {DESIGNER_PRESETS.map(p => (
+              <button key={p} className="ghost" onClick={() => sendNote(p, 'student')}><Send size={14} /> {p}</button>
+            ))}
+            {DESIGNER_THANKS.map(t => (
+              <button key={t} className="ghost" onClick={() => sendNote(t, 'student')}>{t} شكر</button>
+            ))}
+          </div>
         </div>
       )}
 
