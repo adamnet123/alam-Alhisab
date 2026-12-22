@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import * as pdfjs from 'pdfjs-dist';
 const pdfWorker = new URL('pdfjs-dist/build/pdf.worker.min.mjs', import.meta.url).toString();
-import { Eraser, Highlighter, Pencil, Undo2, Trash2 } from 'lucide-react';
+import { Calculator, Eraser, Highlighter, Pencil, Undo2, Trash2 } from 'lucide-react';
 
 pdfjs.GlobalWorkerOptions.workerSrc = pdfWorker;
 
@@ -174,6 +174,7 @@ export default function BookViewer() {
               <h2>الصف {g === 3 ? 'الثالث' : g === 4 ? 'الرابع' : g === 5 ? 'الخامس' : 'السادس'}</h2>
               <div className="book-shelf-cards">
                 <label className="book-card" style={{ background: '#eef4ff', border: '0.5px solid #b5d4f4', borderRadius: 12, padding: 12, cursor: 'pointer' }}>
+                  <Calculator size={28} aria-hidden="true" color="#185fa5" />
                   <b>الرياضيات</b>
                   <small>كتاب الطالب</small>
                   <input type="file" accept="application/pdf" hidden onChange={async e => {
