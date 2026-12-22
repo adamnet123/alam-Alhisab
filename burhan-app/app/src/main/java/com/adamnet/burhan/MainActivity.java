@@ -55,7 +55,7 @@ public class MainActivity extends Activity {
         android.net.ConnectivityManager cm = (android.net.ConnectivityManager) getSystemService(android.content.Context.CONNECTIVITY_SERVICE);
         android.net.NetworkInfo ni = cm == null ? null : cm.getActiveNetworkInfo();
         boolean online = ni != null && ni.isConnected();
-        webView.loadUrl(online ? "https://adamnet123.github.io/alam-alhisab/" : "file:///android_asset/index.html");
+        webView.loadUrl(online ? "https://adamnet123.github.io/alam-Alhisab/" : "file:///android_asset/index.html");
         setContentView(webView);
     }
 
