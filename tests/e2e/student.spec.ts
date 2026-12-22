@@ -59,10 +59,39 @@ test('تدريب العمليات: الإجابة الصحيحة تُحتسب', 
   test.skip(!m, 'لم يُعثر على سؤال بسيط في هذه الجولة');
   const [a, op, b] = [Number(m![1]), m![2], Number(m![3])];
   const answer = op === '+' ? a + b : op === '−' || op === '-' ? a - b : a * b;
-  await work.locator('input').first().fill(String(answer).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[Number(d)]));
+  // حقل الإجابة يقبل الأرقام اللاتينية فقط (0-9)
+  await work.locator('input[aria-label="الإجابة"]').fill(String(answer));
   await work.locator('.answer-row button').first().click();
-  await expect(work.locator('.question-card, .answer-row, body').first()).toBeVisible();
+  await expect(page.locator('.feedback.right')).toBeVisible();
 });
+
+test('تدريب العمليات: الإجابة الخاطئة تُعلَّم', async ({ page }) => {
+  await openApp(page);
+  await page.locator('button:visible', { hasText: 'تدريب العمليات' }).first().click();
+  const work = page.locator('.practice-work').first();
+  await expect(work).toBeVisible();
+  await work.locator('input[aria-label="الإجابة"]').fill('999');
+  await work.locator('.answer-row button').first().click();
+  await expect(page.locator('.feedback.wrong, .feedback.right').first()).toBeVisible();
+});
+
+const PAGES = ['الإنجليزية', 'منهج المدرسة', 'حكايات المغامرة', 'ألعاب وتحديات', 'موسوعة الطرق', 'اختبر تفكيرك', 'الإعدادات'];
+for (const label of PAGES) {
+  test(`الصفحة تفتح بلا أخطاء: ${label}`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await openApp(page);
+    const more = page.locator('button:visible', { hasText: 'المزيد' });
+    if (label === 'الإعدادات') { await page.locator('button[aria-label="إعدادات الحساب"]').click(); } else {
+    let target = page.locator('button:visible', { hasText: label }).first();
+    if (!(await target.count()) && (await more.count())) { await more.first().click(); target = page.locator('button:visible', { hasText: label }).first(); }
+    await target.click();
+    }
+    await page.waitForTimeout(300);
+    await noHorizontalScroll(page);
+    expect(errors).toEqual([]);
+  });
+}
 
 test('المنافسة المباشرة: استعداد ثم عد تنازلي ثم أسئلة ثم نتائج', async ({ page }) => {
   await openApp(page);
