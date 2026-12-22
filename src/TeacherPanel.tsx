@@ -1,10 +1,12 @@
 // لوحة المعلم: محمية برقم سري بسيط، تعرض نتائج الطالب على هذا الجهاز وتصدّرها CSV
 import { useState } from 'react';
+import { MISTAKE_TITLES, type MistakeKey } from './errorAnalysis';
 
 const TEACHER_PIN = '1234'; // قفل بسيط داخل المتصفح، وليس حماية قوية
 const SKILL_LABELS: Record<string, string> = { addition: 'الجمع', subtraction: 'الطرح', multiplication: 'الضرب', division: 'القسمة', life: 'المسائل الحياتية', puzzle: 'التفكير المنطقي' };
 
 export type TeacherData = {
+  mistakes?: Partial<Record<string, number>>;
   grade: number; solved: number; correct: number; xp: number; timeMs?: number; mode?: string;
   skills: Record<string, { mastery?: number; attempts?: number; level?: number } | undefined>;
 };
@@ -64,6 +66,11 @@ export default function TeacherPanel({ nick, data }: { nick: string; data: Teach
       <ul>
         {Object.keys(SKILL_LABELS).map(k => <li key={k}>{SKILL_LABELS[k]}: {data.skills[k]?.mastery ?? 0}%</li>)}
       </ul>
+      <h3>أكثر الأخطاء تكراراً</h3>
+      {(() => {
+        const entries = Object.entries(data.mistakes ?? {}).filter(([, n]) => (n ?? 0) > 0).sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0)).slice(0, 3);
+        return entries.length ? <ol>{entries.map(([k, n]) => <li key={k}>{MISTAKE_TITLES[k as MistakeKey] ?? k}: {n} مرة</li>)}</ol> : <p>لا توجد أخطاء مسجّلة بعد.</p>;
+      })()}
 
       <button className="primary-btn" onClick={exportCsv}>📥 تصدير سجل الدرجات (CSV)</button>
     </section>

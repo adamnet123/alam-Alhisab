@@ -179,3 +179,9 @@ body.dark .question-card{background:#161233}
 .topbar .crumb{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .top-actions{flex-shrink:0}
 html,body{overflow-x:hidden}
+
+/* ===== تشخيص الخطأ ===== */
+.diagnosis{max-width:520px;margin:12px auto 0;background:#fff7ed;border:2px solid #fdba74;border-radius:16px;padding:12px 14px;color:#7c2d12;font-size:16px;line-height:1.8}
+.diagnosis b{display:block;margin-bottom:4px}
+.diagnosis p{margin:0}
+body.dark .diagnosis{background:#3b2a1a;color:#fed7aa;border-color:#9a3412}
