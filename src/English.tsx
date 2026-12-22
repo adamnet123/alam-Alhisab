@@ -1,17 +1,33 @@
+import { parseNum } from './digits';
 import { useMemo, useState } from 'react';
 import { speak, listen, speechSupport } from './english/speech';
 import { evaluate, type Evaluation } from './english/scoring';
 import { DOMAINS, personalize, type Domain } from './english/content';
+import { BANK_DOMAINS } from './english/bank';
+import { BOOK_UNITS } from './english/data/book-structure';
+
+// كل وحدة من المنهج تُربط بمجال التدريب الأقرب لموضوعها (بدون نسخ أي نص من الكتب).
+const UNIT_DOMAIN: Record<string, string> = {
+  "It's a happy day!": 'b-s-time', "Let's dress up!": 'b-w-clothes', 'Hobbies': 'b-w-verbs',
+  'Fun on the farm': 'b-w-animals', 'Out in the forest': 'b-w-nature', 'New school': 'b-w-school',
+  'Picnic time!': 'b-w-food', 'Along the wadi': 'b-w-nature', 'Talent show': 'b-w-verbs',
+  'Then and now': 'b-s-time', "Let's explore!": 'b-w-nature', 'Off to the shops': 'b-w-food',
+  'Happy homes': 'b-w-home', 'Favourite clothes': 'b-w-clothes', 'Adventures': 'b-w-transport',
+};
 import './english/english.css';
 
 const FRIENDS_KEY = 'burhan-english-friends';
 const MAX_FRIENDS = 8;
 
+const NAME_KEY = 'burhan-english-name';
+const LATIN_NAME = /^[A-Za-z][A-Za-z .'-]{0,19}$/;
+
+/** يكتب الاسم بحرف كبير في أوله، لتبدو الجمل الإنجليزية صحيحة. */
+export function cap(s: string): string {
+  return s.trim().replace(/\b[a-z]/g, c => c.toUpperCase());
+}
 function readName(): string {
-  try {
-    const s = JSON.parse(localStorage.getItem('burhan-academy') || '{}');
-    return (s.name as string) || 'صديقي';
-  } catch { return 'صديقي'; }
+  return localStorage.getItem(NAME_KEY) || '';
 }
 function readFriends(): string[] {
   try { return JSON.parse(localStorage.getItem(FRIENDS_KEY) || '[]'); } catch { return []; }
@@ -153,7 +169,7 @@ function MathView({ name, friend }: { name: string; friend: string }) {
         <div key={k} className="en-problem">
           <p>{personalize(`${'{name}'} has ${p.a} ${p.item}. ${'{friend}'} gives ${'{name}'} ${p.b} more. How many ${p.item} does ${'{name}'} have now?`, name, friend)}</p>
           <input inputMode="numeric" placeholder="الجواب" value={answers[k]} onChange={e => setAnswers(a => a.map((x, j) => (j === k ? e.target.value.replace(/[٠-٩]/g, d => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))) : x)))} />
-          {answers[k] !== '' && (Number(answers[k]) === p.answer
+          {answers[k] !== '' && (parseNum(answers[k]) === p.answer
             ? <span className="mark-ok">✅ correct!</span>
             : <span className="mark-bad">جرّب مرة أخرى</span>)}
         </div>
@@ -163,16 +179,25 @@ function MathView({ name, friend }: { name: string; friend: string }) {
 }
 
 export default function English() {
-  const name = readName();
+  const [name] = useState(readName);
   const [friends, setFriends] = useState<string[]>(readFriends);
   const [newFriend, setNewFriend] = useState('');
+  const [myName, setMyName] = useState(name);
+  const [nameErr, setNameErr] = useState('');
+  const saveName = () => {
+    const v = cap(myName);
+    if (!LATIN_NAME.test(v)) { setNameErr('اكتب اسمك بالحروف الإنجليزية فقط، مثل: Ahmed'); return; }
+    localStorage.setItem(NAME_KEY, v); setMyName(v); setNameErr(""); window.location.reload();
+  };
   const [domainId, setDomainId] = useState<string | null>(null);
-  const [tab, setTab] = useState<'domains' | 'math'>('domains');
-  const friend = friends[0] || 'صديقي';
+  const [tab, setTab] = useState<'domains' | 'math' | 'book'>('domains');
+  const friend = friends[0] || 'Friend';
 
   const addFriend = () => {
-    const v = newFriend.trim();
-    if (!v || friends.includes(v) || friends.length >= MAX_FRIENDS) return;
+    const v = cap(newFriend);
+    if (!LATIN_NAME.test(v)) { setNameErr('اكتب اسم الصديق بالحروف الإنجليزية، مثل: Sara'); return; }
+    setNameErr('');
+    if (friends.includes(v) || friends.length >= MAX_FRIENDS) return;
     const next = [...friends, v];
     setFriends(next); localStorage.setItem(FRIENDS_KEY, JSON.stringify(next)); setNewFriend('');
   };
@@ -181,13 +206,24 @@ export default function English() {
     setFriends(next); localStorage.setItem(FRIENDS_KEY, JSON.stringify(next));
   };
 
-  const domain = DOMAINS.find(d => d.id === domainId);
+  const domain = [...DOMAINS, ...BANK_DOMAINS].find(d => d.id === domainId);
 
   return (
     <div className="en-page">
       <div className="card en-card">
+        <h3>🙋 اسمك بالإنجليزية</h3>
+        <div className="en-row">
+          <input value={myName} onChange={e => setMyName(e.target.value)} placeholder="مثال: Ahmed" maxLength={20} />
+          <button className="btn" onClick={saveName}>حفظ</button>
+        </div>
+        {name && <p className="muted">سيُنادى بالاسم: <b>{name}</b></p>}
+        {!name && <p className="muted">اكتب اسمك لتدخل في الجمل والحوارات.</p>}
+        {nameErr && <p className="mark-bad">{nameErr}</p>}
+      </div>
+      <div className="card en-card">
         <h3>👫 أصدقاؤك</h3>
-        <p className="muted">أضف أسماء أصدقائك لتدخل في الجمل والحوارات (حتى {MAX_FRIENDS}).</p>
+        <p className="muted">أضف أسماء أصدقائك بالإنجليزية لتدخل في الجمل والحوارات (حتى {MAX_FRIENDS}).</p>
+        {nameErr && <p className="mark-bad">{nameErr}</p>}
         <div className="en-row">
           <input value={newFriend} onChange={e => setNewFriend(e.target.value)} placeholder="اسم الصديق" maxLength={20} />
           <button className="btn" onClick={addFriend}>إضافة</button>
@@ -202,20 +238,35 @@ export default function English() {
           <div className="en-row">
             <button className={`btn ${tab === 'domains' ? '' : 'secondary'}`} onClick={() => setTab('domains')}>المجالات</button>
             <button className={`btn ${tab === 'math' ? '' : 'secondary'}`} onClick={() => setTab('math')}>الحساب بالإنجليزية</button>
+            <button className={`btn ${tab === 'book' ? '' : 'secondary'}`} onClick={() => setTab('book')}>وحدات المنهج</button>
           </div>
           {tab === 'domains' && (
             <div className="en-grid">
-              {DOMAINS.map(d => (
+              {[...DOMAINS, ...BANK_DOMAINS].map(d => (
                 <button key={d.id} className="card en-tile" onClick={() => setDomainId(d.id)}>
                   <span className="en-icon">{d.icon}</span>{d.title}
                 </button>
               ))}
             </div>
           )}
-          {tab === 'math' && <MathView name={name} friend={friend} />}
+          {tab === 'book' && (
+            <div className="en-book">
+              {[3, 4, 5, 6].map(g => (
+                <div className="card en-card" key={g}>
+                  <h3>الصف {g}</h3>
+                  {BOOK_UNITS.filter(u => u.grade === g).map(u => (
+                    <button key={u.title} className="btn secondary en-unit" onClick={() => UNIT_DOMAIN[u.title] && setDomainId(UNIT_DOMAIN[u.title])}>
+                      {u.titleAr} · {u.topic}
+                    </button>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+          {tab === 'math' && (name ? <MathView name={name} friend={friend} /> : <div className="card en-card"><p>اكتب اسمك بالإنجليزية أولاً لتظهر المسائل.</p></div>)}
         </>
       )}
-      {domain && <DomainView key={domain.id} domain={domain} name={name} friend={friend} onBack={() => setDomainId(null)} />}
+      {domain && (name ? <DomainView key={domain.id} domain={domain} name={name} friend={friend} onBack={() => setDomainId(null)} /> : <div className="card en-card"><p>اكتب اسمك بالإنجليزية أولاً.</p><button className="btn secondary" onClick={() => setDomainId(null)}>رجوع</button></div>)}
     </div>
   );
 }

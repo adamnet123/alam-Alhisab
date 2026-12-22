@@ -1,21 +1,32 @@
-// عرض الأرقام بالأرقام الغربية (0-9) في كل الشاشات، وقبول الأرقام الهندية عند الكتابة.
+// عرض الأرقام بالأرقام العربية الهندية (٠-٩) في كل الشاشات، وقبول الأرقام الغربية والهندية عند الكتابة.
 const ARABIC_INDIC = '٠١٢٣٤٥٦٧٨٩';
 const ARABIC_DIGIT_RE = /[٠-٩]/g;
+const LATIN_DIGIT_RE = /[0-9]/g;
 
+/** يحوّل أي أرقام إلى الأرقام العربية الهندية للعرض. */
+export function toArabicDigits(s: string): string {
+  return s.replace(LATIN_DIGIT_RE, d => ARABIC_INDIC[Number(d)]);
+}
+
+/** يحوّل الأرقام الهندية إلى غربية، لاستخدامها في الحساب والمقارنة فقط. */
 export function toLatinDigits(s: string): string {
   return s.replace(ARABIC_DIGIT_RE, d => String(ARABIC_INDIC.indexOf(d)));
+}
+
+/** يقرأ رقماً مكتوباً بأي نوع من الأرقام. */
+export function parseNum(s: string): number {
+  return Number(toLatinDigits(s.trim()));
 }
 
 function fixNode(node: Node) {
   if (node.nodeType === Node.TEXT_NODE) {
     const t = node.nodeValue ?? '';
-    const n = toLatinDigits(t);
+    const n = toArabicDigits(t);
     if (n !== t) node.nodeValue = n;
   } else if (node instanceof Element) {
     for (const attr of ['placeholder', 'aria-label', 'title', 'alt']) {
       const v = node.getAttribute(attr);
-      if (v && ARABIC_DIGIT_RE.test(v)) node.setAttribute(attr, toLatinDigits(v));
-      ARABIC_DIGIT_RE.lastIndex = 0;
+      if (v) { const n = toArabicDigits(v); if (n !== v) node.setAttribute(attr, n); }
     }
   }
 }
@@ -29,7 +40,7 @@ function fixTree(root: Node) {
   }
 }
 
-export function installLatinDigits() {
+export function installArabicDigits() {
   fixTree(document.body);
   const observer = new MutationObserver(records => {
     for (const r of records) {
@@ -39,13 +50,4 @@ export function installLatinDigits() {
     }
   });
   observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['placeholder', 'aria-label', 'title', 'alt'] });
-  // الكتابة بلوحة مفاتيح عربية: تُحوَّل الأرقام قبل أن يقرأها التطبيق
-  window.addEventListener('input', e => {
-    const t = e.target as HTMLInputElement | null;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA') && ARABIC_DIGIT_RE.test(t.value)) {
-      ARABIC_DIGIT_RE.lastIndex = 0;
-      t.value = toLatinDigits(t.value);
-    }
-    ARABIC_DIGIT_RE.lastIndex = 0;
-  }, true);
 }

@@ -1,3 +1,4 @@
+import { parseNum } from './digits';
 import { useEffect, useState } from 'react';
 import { makeQuestion, type Grade, type Operation, type Question } from './data';
 import './academy.css';
@@ -126,7 +127,7 @@ export default function Academy({ grade, avatarId, onAvatar }: { grade: Grade; a
   }
   function submitTyped() {
     if (!q || typed.trim() === '') return;
-    finish(Number(typed) === q.answer, q.answer);
+    finish(parseNum(typed) === q.answer, q.answer);
   }
 
   function buy(i: number) {

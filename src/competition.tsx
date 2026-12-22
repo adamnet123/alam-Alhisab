@@ -1,3 +1,4 @@
+import { parseNum } from './digits';
 import { useState } from 'react';
 import { Award, Check, Crown, RotateCcw, ShieldCheck, Sparkles, Trophy, Users } from 'lucide-react';
 import { makeQuestion, OP_LABELS, type Grade, type Operation, type Question } from './data';
@@ -6,7 +7,7 @@ const subjects:Operation[]=['addition','subtraction','multiplication','division'
 export default function ClassroomGame({grade}:{grade:Grade}){
  const [mode,setMode]=useState<'setup'|'play'|'results'>('setup');const [names,setNames]=useState('فريق النجوم\nفريق الكواكب');const [players,setPlayers]=useState<Player[]>([]);const [turn,setTurn]=useState(0);const [round,setRound]=useState(1);const [rounds,setRounds]=useState(5);const [operation,setOperation]=useState<Operation>('addition');const [question,setQuestion]=useState<Question|null>(null);const [answer,setAnswer]=useState('');const [notice,setNotice]=useState('');const [last,setLast]=useState<'right'|'wrong'|''>('');
  const begin=()=>{const roster=names.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,8);if(roster.length<2){setNotice('أدخل اسمَي فريقين على الأقل (أسماء مستعارة فقط).');return;}setPlayers(roster.map(name=>({name,score:0,correct:0,turns:0})));setTurn(0);setRound(1);setQuestion(makeQuestion(operation,grade,1));setAnswer('');setNotice('');setLast('');setMode('play');};
- const submit=()=>{if(!question||!answer.trim()||last)return;const ok=Number(answer)===question.answer;setLast(ok?'right':'wrong');setNotice(ok?'إجابة صحيحة! يحصل الفريق على 10 نقاط.':'محاولة جميلة، لا نقاط لهذه الجولة؛ نعرض التفسير لنتعلم معاً.');setPlayers(old=>old.map((p,i)=>i===turn?{...p,score:p.score+(ok?10:0),correct:p.correct+(ok?1:0),turns:p.turns+1}:p));};
+ const submit=()=>{if(!question||!answer.trim()||last)return;const ok=parseNum(answer)===question.answer;setLast(ok?'right':'wrong');setNotice(ok?'إجابة صحيحة! يحصل الفريق على 10 نقاط.':'محاولة جميلة، لا نقاط لهذه الجولة؛ نعرض التفسير لنتعلم معاً.');setPlayers(old=>old.map((p,i)=>i===turn?{...p,score:p.score+(ok?10:0),correct:p.correct+(ok?1:0),turns:p.turns+1}:p));};
  const next=()=>{if(round>=rounds){setMode('results');return;}const nextTurn=(turn+1)%players.length;setTurn(nextTurn);setRound(round+1);setQuestion(makeQuestion(operation,grade,1+(round%3)));setAnswer('');setNotice('');setLast('');};
  const reset=()=>{setMode('setup');setQuestion(null);setNotice('');setLast('');};
  return <section className="page-card classroom-game"><div className="eyebrow"><Users size={15}/> ساحة بُرهان · لعب محلي على جهاز واحد</div><h1>تحدّي الفرق: أصدقاء الأعداد</h1><p className="lead">يتناوب الأصدقاء على الجهاز في غرفة واحدة. نلعب بأسماء مستعارة؛ بلا حسابات أو رسائل أو اتصال بالإنترنت.</p>

@@ -25,3 +25,7 @@
 .en-done{text-align:center;font-size:18px}
 body.dark .en-tile,body.dark .en-card{background:#211c4a;color:#e5e7eb}
 body.dark .en-chip{background:#312e81;color:#e0e7ff}
+.en-page button{font-family:inherit;font-size:16px;border-radius:14px;padding:10px 16px;border:0;cursor:pointer;background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;font-weight:700}
+.en-page button.secondary{background:#ede9fe;color:#4c1d95}
+.en-page h3{font-size:20px;margin:0;color:#1e1b4b}
+.en-chip button{background:transparent;color:#6d28d9;padding:0}

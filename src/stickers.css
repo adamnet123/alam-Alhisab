@@ -1,0 +1,34 @@
+/* ملصقات الأكاديمية: حركة هادئة دائمة، وقفزة عند النقر */
+.sticker-btn{position:relative;border:0;background:transparent;padding:0;cursor:pointer;display:inline-block;animation:sticker-float 4s ease-in-out infinite;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.sticker-btn img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 6px 10px rgba(24,43,77,.18));pointer-events:none}
+.sticker-btn:hover{transform:scale(1.06) rotate(-3deg)}
+.sticker-btn.pop{animation:sticker-pop .6s cubic-bezier(.3,1.6,.5,1)}
+.sticker-btn:focus-visible{outline:3px solid #7c3aed;outline-offset:4px;border-radius:16px}
+.cheer{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:#fff;color:#4c1d95;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;box-shadow:0 6px 16px rgba(76,29,149,.25);white-space:nowrap;animation:cheer-up 1.4s ease-out forwards;pointer-events:none}
+@keyframes sticker-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes sticker-pop{0%{transform:scale(1) rotate(0)}35%{transform:scale(1.22) rotate(-8deg)}70%{transform:scale(.95) rotate(4deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes cheer-up{0%{opacity:0;transform:translate(-50%,8px)}15%{opacity:1;transform:translate(-50%,-6px)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-24px)}}
+.home-stickers{position:relative;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 8px;margin:2px 0 8px;padding:0 4px}
+.home-sticker-slot{position:relative;z-index:2;flex:0 0 auto}
+@media (max-width:560px){.home-sticker-slot .sticker-btn{width:60px!important;height:60px!important}.home-sticker-slot .sticker-btn img{width:100%;height:100%}}
+.page-card{position:relative}
+.header-sticker{position:absolute !important;top:10px;inset-inline-end:14px;z-index:3}
+.reaction-sticker{display:block;margin:6px auto 10px}
+@media (prefers-reduced-motion: reduce){.sticker-btn,.sticker-btn.pop{animation:none}}
+.profile-sticker{background:transparent !important;box-shadow:none !important;display:flex;justify-content:center;align-items:center}
+.brand-logo{background:transparent !important;padding:0;overflow:hidden}
+.brand-logo img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}
+/* صورة الطالب في الشريط العلوي: دائرة ثابتة تظهر الشخصية كاملة وتتفاعل عند اللمس */
+.topbar .avatar{width:58px !important;height:58px !important;min-width:58px;flex:0 0 58px;padding:0 !important;border-radius:50% !important;background:#fff !important;border:3px solid #fff;box-shadow:0 6px 14px rgba(24,43,77,.25);display:flex;align-items:center;justify-content:center;overflow:visible;cursor:pointer;animation:sticker-float 4s ease-in-out infinite;transition:transform .2s ease;-webkit-tap-highlight-color:transparent}
+.topbar .avatar:hover{transform:scale(1.08) rotate(-4deg)}
+.topbar .avatar:active{transform:scale(.9)}
+.topbar .avatar:focus-visible{outline:3px solid #7c3aed;outline-offset:3px}
+.topbar .avatar .avatar-img{width:100% !important;height:100% !important;border-radius:50%;object-fit:contain;background:#ede9fe;padding:3px;display:block}
+@media (prefers-reduced-motion: reduce){.topbar .avatar{animation:none}}
+/* إصلاح الانزياح الأفقي في صفحة التدريب على الهاتف: الشبكات تأخذ عرض الشاشة فقط */
+.lower-grid{grid-template-columns:minmax(0,1fr) !important;margin:0 !important;width:100%}
+.lower-grid>*{min-width:0 !important;width:100% !important;margin-inline:0 !important;transform:none !important}
+.practice-panel{margin:0 !important}
+.op-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.op-card{min-width:0}
+.content{overflow-x:hidden}
