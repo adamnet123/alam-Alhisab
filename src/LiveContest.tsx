@@ -1,20 +1,40 @@
 import { useEffect, useState } from 'react';
-import { Check, Crown, Medal, Play, RotateCcw, ShieldCheck, Timer, Trophy } from 'lucide-react';
-import { makeQuestion, OP_LABELS, type Grade, type Operation, type Question } from './data';
+import { Check, Crown, Medal, Mic, Play, Plus, RotateCcw, ShieldCheck, Timer, Trash2, Trophy, Volume2 } from 'lucide-react';
+import { makeQuestion, OP_LABELS, type Grade, type Operation } from './data';
 import { parseNum, toArabicDigits } from './digits';
 
-// منافسة مباشرة (نموذج محلي على جهاز واحد): استعداد، ثم عدّ تنازلي، ثم أسئلة بمؤقت، ثم النتائج.
-// الأسماء مستعارة فقط. الربط بين الأجهزة يأتي لاحقاً مع الخادم.
+// منافسة مباشرة (نموذج محلي على جهاز واحد): استعداد، ثم عدّ تنازلي بصوت، ثم أسئلة بمؤقت، ثم النتائج.
+// وأدوات المعلم: بنك أسئلة يكتبه المعلم، ورسائل صوتية جاهزة. الأسماء مستعارة فقط.
+// الربط بين الأجهزة يأتي لاحقاً مع الخادم.
 
 type Phase = 'setup' | 'ready' | 'count' | 'play' | 'results';
+type Tab = 'contest' | 'teacher';
 type Mode = 'choice' | 'written';
+type Source = 'generated' | 'bank';
+type BankItem = { prompt: string; answer: string; choices: string[] };
 type Row = { name: string; ready: boolean; score: number; correct: number; answers: Record<number, string> };
-type Item = { q: Question; options: number[] };
+type Item = { prompt: string; answer: string; options: string[] };
 
 const SECTIONS: Operation[] = ['addition', 'subtraction', 'multiplication', 'division', 'life', 'puzzle'];
 const MAX_PLAYERS = 8;
+const BANK_KEY = 'sara-teacher-bank';
+const PRESET_MESSAGES = ['أحسنتم يا طلابي', 'هل من مستعد؟ اضغطوا على زر نعم', 'أنتم متفوقون', 'بارك الله فيكم', 'إلى الأمام يا أبطال'];
 
-function buildOptions(answer: number): number[] {
+// ينطق النص بصوت الجهاز بالعربية (يعمل على الهاتف والحاسوب إن توفرت الخدمة)
+function speak(text: string) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'ar-SA';
+  u.rate = 0.95;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+}
+
+function loadBank(): BankItem[] {
+  try { return JSON.parse(localStorage.getItem(BANK_KEY) || '[]'); } catch { return []; }
+}
+
+function buildOptions(answer: number): string[] {
   const set = new Set<number>([answer]);
   const spread = Math.max(3, Math.round(Math.abs(answer) * 0.15));
   let guard = 0;
@@ -22,16 +42,25 @@ function buildOptions(answer: number): number[] {
     const v = answer + (Math.floor(Math.random() * (2 * spread + 1)) - spread);
     if (v >= 0 && v !== answer) set.add(v);
   }
-  return [...set].sort(() => Math.random() - 0.5);
+  return [...set].sort(() => Math.random() - 0.5).map(String);
 }
 
 const mmss = (s: number) => `${toArabicDigits(String(Math.floor(s / 60)).padStart(2, '0'))}:${toArabicDigits(String(s % 60).padStart(2, '0'))}`;
 
+function sameAnswer(given: string | undefined, answer: string): boolean {
+  if (given === undefined || given.trim() === '') return false;
+  const a = parseNum(answer), g = parseNum(given);
+  if (!Number.isNaN(a) && !Number.isNaN(g)) return a === g;
+  return given.trim() === answer.trim();
+}
+
 export default function LiveContest({ grade }: { grade: Grade }) {
+  const [tab, setTab] = useState<Tab>('contest');
   const [phase, setPhase] = useState<Phase>('setup');
   const [namesText, setNamesText] = useState('نجمة\nكوكب\nقمر');
   const [section, setSection] = useState<Operation>('addition');
   const [mode, setMode] = useState<Mode>('choice');
+  const [source, setSource] = useState<Source>('generated');
   const [count, setCount] = useState(5);
   const [minutes, setMinutes] = useState(5);
   const [rows, setRows] = useState<Row[]>([]);
@@ -40,11 +69,20 @@ export default function LiveContest({ grade }: { grade: Grade }) {
   const [countdown, setCountdown] = useState(3);
   const [left, setLeft] = useState(0);
   const [notice, setNotice] = useState('');
+  // أدوات المعلم
+  const [bank, setBank] = useState<BankItem[]>(loadBank);
+  const [draftPrompt, setDraftPrompt] = useState('');
+  const [draftAnswer, setDraftAnswer] = useState('');
+  const [draftWrong, setDraftWrong] = useState('');
+  const [customMsg, setCustomMsg] = useState('');
 
-  // العد التنازلي قبل ظهور السؤال الأول
+  useEffect(() => { localStorage.setItem(BANK_KEY, JSON.stringify(bank)); }, [bank]);
+
+  // العد التنازلي بالصوت قبل ظهور السؤال الأول
   useEffect(() => {
     if (phase !== 'count') return;
-    if (countdown === 0) { setPhase('play'); setLeft(minutes * 60); return; }
+    if (countdown === 0) { speak('ابدأوا'); setPhase('play'); setLeft(minutes * 60); return; }
+    speak(String(countdown));
     const t = setTimeout(() => setCountdown(c => c - 1), 1000);
     return () => clearTimeout(t);
   }, [phase, countdown, minutes]);
@@ -61,16 +99,27 @@ export default function LiveContest({ grade }: { grade: Grade }) {
   function begin() {
     const roster = [...new Set(namesText.split('\n').map(x => x.trim()).filter(Boolean))].slice(0, MAX_PLAYERS);
     if (roster.length < 2) { setNotice('أدخل اسمين مستعارين على الأقل.'); return; }
-    const made: Item[] = [];
-    for (let i = 0; i < count; i++) {
-      const q = makeQuestion(section, grade, 1 + (i % 3));
-      made.push({ q, options: buildOptions(q.answer) });
+    let made: Item[] = [];
+    if (source === 'bank') {
+      if (bank.length === 0) { setNotice('بنك الأسئلة فارغ. أضف أسئلة من أدوات المعلم أولاً.'); return; }
+      const picked = [...bank].sort(() => Math.random() - 0.5).slice(0, count);
+      made = picked.map(b => ({
+        prompt: b.prompt,
+        answer: b.answer,
+        options: mode === 'choice' ? (b.choices.length ? b.choices : [b.answer]).sort(() => Math.random() - 0.5) : [],
+      }));
+    } else {
+      for (let i = 0; i < count; i++) {
+        const q = makeQuestion(section, grade, 1 + (i % 3));
+        made.push({ prompt: q.prompt, answer: String(q.answer), options: mode === 'choice' ? buildOptions(q.answer) : [] });
+      }
     }
     setItems(made);
     setRows(roster.map(name => ({ name, ready: false, score: 0, correct: 0, answers: {} })));
     setQi(0);
     setNotice('');
     setPhase('ready');
+    speak(PRESET_MESSAGES[1]);
   }
 
   function toggleReady(i: number) {
@@ -88,10 +137,9 @@ export default function LiveContest({ grade }: { grade: Grade }) {
 
   // يحسب نقاط السؤال الحالي لكل طالب
   function scoreCurrent(list: Row[]): Row[] {
-    const answer = items[qi].q.answer;
+    const answer = items[qi]?.answer ?? '';
     return list.map(r => {
-      const a = r.answers[qi];
-      const ok = a !== undefined && a.trim() !== '' && parseNum(a) === answer;
+      const ok = sameAnswer(r.answers[qi], answer);
       return { ...r, score: r.score + (ok ? 10 : 0), correct: r.correct + (ok ? 1 : 0) };
     });
   }
@@ -116,6 +164,17 @@ export default function LiveContest({ grade }: { grade: Grade }) {
     setNotice('');
   }
 
+  function addToBank() {
+    const prompt = draftPrompt.trim();
+    const answer = draftAnswer.trim();
+    if (!prompt || !answer) { setNotice('اكتب نص السؤال والجواب الصحيح.'); return; }
+    const wrong = draftWrong.split(',').map(x => x.trim()).filter(Boolean);
+    const choices = [...new Set([answer, ...wrong])].slice(0, 4);
+    setBank([...bank, { prompt, answer, choices }]);
+    setDraftPrompt(''); setDraftAnswer(''); setDraftWrong('');
+    setNotice('تمت إضافة السؤال إلى بنك الأسئلة.');
+  }
+
   const ranking = [...rows].sort((a, b) => b.score - a.score);
   const allReady = rows.length > 0 && rows.every(r => r.ready);
   const item = items[qi];
@@ -125,17 +184,70 @@ export default function LiveContest({ grade }: { grade: Grade }) {
       <div className="eyebrow"><Trophy size={15} /> منافسة مباشرة</div>
       <h1>تحدّي الدقيقة: من يحل أكثر؟</h1>
 
-      {phase === 'setup' && (
+      <div className="tabs live-tabs">
+        <button className={tab === 'contest' ? 'gold' : 'ghost'} onClick={() => setTab('contest')}><Trophy size={14} /> المنافسة</button>
+        <button className={tab === 'teacher' ? 'gold' : 'ghost'} onClick={() => setTab('teacher')}><Mic size={14} /> أدوات المعلم</button>
+      </div>
+
+      {tab === 'teacher' && (
+        <div className="live-teacher">
+          <div className="privacy-callout"><ShieldCheck size={18} /><span>الرسائل الصوتية هنا تُنطق بصوت الجهاز (بالعربية). صوت المعلمة الحقيقي يُسجَّل لاحقاً.</span></div>
+
+          <h2>رسائل صوتية للطلاب</h2>
+          <div className="live-presets">
+            {PRESET_MESSAGES.map(m => (
+              <button key={m} className="ghost" onClick={() => speak(m)}><Volume2 size={14} /> {m}</button>
+            ))}
+          </div>
+          <div className="live-custom">
+            <input value={customMsg} onChange={e => setCustomMsg(e.target.value)} placeholder="اكتب رسالة للطلاب" />
+            <button className="primary-btn" disabled={!customMsg.trim()} onClick={() => speak(customMsg.trim())}><Volume2 size={14} /> تشغيل</button>
+          </div>
+
+          <h2>بنك الأسئلة ({toArabicDigits(String(bank.length))})</h2>
+          <label>نص السؤال
+            <input value={draftPrompt} onChange={e => setDraftPrompt(e.target.value)} placeholder="مثال: ٧ + ٨ = ؟" />
+          </label>
+          <label>الجواب الصحيح
+            <input value={draftAnswer} onChange={e => setDraftAnswer(e.target.value)} placeholder="مثال: ١٥" />
+          </label>
+          <label>أخطاء للاختيار من متعدد (اختياري، مفصولة بفاصلة)
+            <input value={draftWrong} onChange={e => setDraftWrong(e.target.value)} placeholder="مثال: ١٤، ١٦، ١٣" />
+          </label>
+          <button className="primary-btn" onClick={addToBank}><Plus size={14} /> أضف إلى البنك</button>
+          {bank.length > 0 && (
+            <ul className="live-bank">
+              {bank.map((b, i) => (
+                <li key={i}>
+                  <span>{b.prompt} ← <b>{b.answer}</b></span>
+                  <button className="ghost" aria-label="حذف السؤال" onClick={() => setBank(bank.filter((_, k) => k !== i))}><Trash2 size={14} /></button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {notice && <p className="live-notice">{notice}</p>}
+        </div>
+      )}
+
+      {tab === 'contest' && phase === 'setup' && (
         <div className="live-setup">
           <div className="privacy-callout"><ShieldCheck size={18} /><span>الأسماء مستعارة فقط، والمنافسة تشجّع على المحاولة والمثابرة.</span></div>
           <label>أسماء الطلاب (اسم في كل سطر، حتى {toArabicDigits(String(MAX_PLAYERS))})
             <textarea value={namesText} onChange={e => setNamesText(e.target.value)} rows={5} />
           </label>
-          <label>القسم الذي يتنافسون عليه
-            <select value={section} onChange={e => setSection(e.target.value as Operation)}>
-              {SECTIONS.map(s => <option key={s} value={s}>{OP_LABELS[s]}</option>)}
+          <label>مصدر الأسئلة
+            <select value={source} onChange={e => setSource(e.target.value as Source)}>
+              <option value="generated">أسئلة التطبيق</option>
+              <option value="bank">بنك أسئلة المعلم</option>
             </select>
           </label>
+          {source === 'generated' && (
+            <label>القسم الذي يتنافسون عليه
+              <select value={section} onChange={e => setSection(e.target.value as Operation)}>
+                {SECTIONS.map(s => <option key={s} value={s}>{OP_LABELS[s]}</option>)}
+              </select>
+            </label>
+          )}
           <label>نوع الإجابة
             <select value={mode} onChange={e => setMode(e.target.value as Mode)}>
               <option value="choice">اختيار من متعدد</option>
@@ -153,7 +265,7 @@ export default function LiveContest({ grade }: { grade: Grade }) {
         </div>
       )}
 
-      {phase === 'ready' && (
+      {tab === 'contest' && phase === 'ready' && (
         <div className="live-ready">
           <p>اطلبوا من كل طالب أن يحضر ورقة وقلماً، ثم يضغط زر "نعم" عند استعداده.</p>
           <div className="live-players">
@@ -170,19 +282,19 @@ export default function LiveContest({ grade }: { grade: Grade }) {
         </div>
       )}
 
-      {phase === 'count' && (
+      {tab === 'contest' && phase === 'count' && (
         <div className="live-countdown">
           <div className="live-big">{countdown === 0 ? 'ابدأ!' : toArabicDigits(String(countdown))}</div>
         </div>
       )}
 
-      {phase === 'play' && item && (
+      {tab === 'contest' && phase === 'play' && item && (
         <div className="live-play">
           <div className="live-top">
             <span><Timer size={16} /> الوقت المتبقي: <b>{mmss(left)}</b></span>
             <span>السؤال {toArabicDigits(String(qi + 1))} من {toArabicDigits(String(items.length))}</span>
           </div>
-          <div className="live-question">{item.q.prompt}</div>
+          <div className="live-question">{item.prompt}</div>
           <div className="live-answers">
             {rows.map((r, i) => (
               <div key={r.name} className="live-answer-row">
@@ -192,19 +304,15 @@ export default function LiveContest({ grade }: { grade: Grade }) {
                     {item.options.map(o => (
                       <button
                         key={o}
-                        className={r.answers[qi] === String(o) ? 'live-opt sel' : 'live-opt'}
-                        onClick={() => setAnswer(i, String(o))}
+                        className={r.answers[qi] === o ? 'live-opt sel' : 'live-opt'}
+                        onClick={() => setAnswer(i, o)}
                       >
-                        {toArabicDigits(String(o))}
+                        {toArabicDigits(o)}
                       </button>
                     ))}
                   </div>
                 ) : (
-                  <input
-                    value={r.answers[qi] ?? ''}
-                    onChange={e => setAnswer(i, e.target.value)}
-                    placeholder="اكتب الجواب"
-                  />
+                  <input value={r.answers[qi] ?? ''} onChange={e => setAnswer(i, e.target.value)} placeholder="اكتب الجواب" />
                 )}
               </div>
             ))}
@@ -215,7 +323,7 @@ export default function LiveContest({ grade }: { grade: Grade }) {
         </div>
       )}
 
-      {phase === 'results' && (
+      {tab === 'contest' && phase === 'results' && (
         <div className="live-results">
           <span className="winner-cup"><Crown size={28} /></span>
           <h2>أحسنتم يا أصدقاء الأعداد!</h2>
