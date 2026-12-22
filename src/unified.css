@@ -126,3 +126,11 @@ body.dark .theme-toggle{background:#312e81;color:#fff}
 body.dark .section-heading h2,body.dark .progress-caption b,body.dark .gate-card>b,body.dark .op-card b,body.dark .game-card>b,body.dark .library-list b,body.dark .streak b,body.dark .family-card b,body.dark .idea-row b{color:#fff}
 body.dark .streak{background:#211c4a;border-color:#3730a3}
 body.dark .streak small,body.dark .gate-card>small,body.dark .op-card small,body.dark .game-card small,body.dark .family-card p,body.dark .idea-row p{color:#c7d2fe}
+/* ===== قائمة "المزيد" على الهاتف: كل الصفحات متاحة ===== */
+.more-sheet{position:fixed;left:0;right:0;bottom:74px;max-height:70vh;overflow:auto;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -10px 30px #1e1b4b40;padding:14px;z-index:30;display:grid;gap:8px}
+.more-head{display:flex;justify-content:space-between;align-items:center;font-size:18px;padding:4px 6px 10px}
+.more-head button{border:0;background:#f1f5f9;border-radius:10px;width:36px;height:36px;font-size:16px}
+.more-sheet>button{display:flex;align-items:center;gap:12px;border:1px solid #e2e8f0;background:#fff;border-radius:14px;padding:12px;font-size:16px;text-align:right;font-family:inherit;color:var(--ink)}
+.more-sheet>button.selected{background:#ede9fe;border-color:#a78bfa;color:#5b21b6;font-weight:700}
+body.dark .more-sheet{background:#211c4a;color:#e5e7eb}
+body.dark .more-sheet>button{background:#161233;color:#e5e7eb;border-color:#3730a3}
