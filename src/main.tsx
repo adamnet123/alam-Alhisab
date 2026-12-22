@@ -18,7 +18,8 @@ function fitScale() {
   const w = window.innerWidth, h = window.innerHeight;
   const byWidth = w < 600 ? 0.88 : w < 1024 ? 1 : w < 1440 ? 1.15 : w < 1920 ? 1.3 : w < 2560 ? 1.6 : 2;
   const byHeight = h < 500 ? 0.9 : h < 800 ? 1 : byWidth;
-  document.documentElement.style.setProperty('--ui-scale', String(Math.min(byWidth, byHeight)));
+  const user = Number(localStorage.getItem('sara-ui-size') || '1') || 1;
+  document.documentElement.style.setProperty('--ui-scale', String(Math.min(byWidth, byHeight) * user));
 }
 fitScale();
 window.addEventListener('resize', fitScale);
