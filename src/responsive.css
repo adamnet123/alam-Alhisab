@@ -1,0 +1,16 @@
+/* التكيّف مع كل الشاشات: الواجهة كلها تُكبَّر بنفس النسبة (الخطوط، الأزرار، الأيقونات، الشعار، الصور)،
+   والمقياس --ui-scale يحسبه main.tsx من حجم الشاشة. */
+#root {
+  zoom: var(--ui-scale, 1);
+  min-height: calc(100vh / var(--ui-scale, 1));
+}
+img, svg { max-width: 100%; }
+
+/* على الهاتف تُخفى كلمات الأزرار الصغيرة وتبقى الأيقونات، حتى لا يخرج شريط الأعلى عن الشاشة */
+@media (max-width: 760px) {
+  .btn-label { display: none; }
+  .top-actions { gap: 6px; }
+}
+@media (max-width: 760px) {
+  .topbar .avatar { width: 44px !important; height: 44px !important; min-width: 44px; flex-basis: 44px; }
+}
