@@ -1,0 +1,98 @@
+/* ===== التصميم الموحّد: عالم الحساب + أكاديمية الأبطال ===== */
+:root{
+  --ink:#1e1b4b; --violet:#6d28d9; --blue:#2563eb; --sky:#0ea5e9; --gold:#f59e0b; --mint:#10b981; --rose:#f43f5e;
+  --card:#ffffff; --soft:#f5f3ff; --muted:#64748b; --line:#e2e8f0;
+  font-family:'Tajawal','Noto Sans Arabic',Tahoma,sans-serif;
+  color:var(--ink);
+}
+body{
+  font-family:'Tajawal','Noto Sans Arabic',Tahoma,sans-serif;
+  background:linear-gradient(165deg,#2e1a7a 0%,#2563eb 55%,#0ea5e9 100%);
+  background-attachment:fixed;
+  font-size:16px; line-height:1.7;
+}
+/* أحجام قراءة مناسبة للأطفال (لا تقل عن 14 بكسل) */
+.nav-link{font-size:15px;font-weight:500}
+.brand b{font-size:18px}.brand small{font-size:13px}
+.side-label{font-size:13px}
+.grade-pill,.xp-pill{font-size:15px}
+.crumb{font-size:14px}
+.eyebrow{font-size:15px}
+.lead{font-size:16px;line-height:1.9}
+.welcome-row h1,.page-card h1{font-size:30px}
+.hero h2{font-size:28px}
+.hero-copy>p{font-size:15px}
+.mission-tag,.hero-note,.orbit-label{font-size:14px}
+.streak b{font-size:15px}.streak small{font-size:13px}
+.section-heading h2{font-size:21px}
+.section-heading .eyebrow{font-size:14px}
+.text-btn{font-size:15px}
+.gate-number{font-size:14px}
+.gate-card>b{font-size:17px}.gate-card>small{font-size:14px}
+.op-card b{font-size:16px}.op-card small{font-size:14px}
+.game-card>b{font-size:17px}.game-card small{font-size:15px}.game-card i{font-size:15px}
+.library-list b{font-size:16px}.library-list small{display:block;font-size:14px}
+.stat-pills span{font-size:14px}
+.soft-btn{font-size:15px}
+.primary-btn{font-size:17px;background:linear-gradient(135deg,#7c3aed,#2563eb);border-radius:14px}
+.primary-btn:hover{background:linear-gradient(135deg,#6d28d9,#1d4ed8)}
+.settings-form label{font-size:15px}
+.family-card b{font-size:17px}.family-card p{font-size:15px}
+.idea-row b{font-size:17px}.idea-row p{font-size:15px}
+.progress-caption b{font-size:16px}.progress-caption small{font-size:14px}
+.feedback{font-size:16px}.hint-box{font-size:16px}
+.method-chip{font-size:15px}.badge-row span{font-size:15px}
+.stat-card small{font-size:14px}.stat-card b{font-size:26px}
+.question-meta span{font-size:14px}
+.quiet-note{font-size:15px}.privacy{font-size:14px}
+.tiny-burhan b{font-size:15px}.tiny-burhan p{font-size:14px}
+.answer-row input{font-size:22px}
+.story-banner b,.family-card b{font-size:17px}
+.story-banner p,.lab-card p,.assessment p{font-size:15px}
+/* الألوان والبطاقات */
+.hero{background:linear-gradient(120deg,#3b1f8f 0%,#5b21b6 50%,#1d4ed8 100%)}
+.page-card,.practice-panel,.progress-panel,.daily-modal,.gate-card,.game-card{border-radius:22px}
+.page-card{box-shadow:0 18px 40px #1e1b4b33}
+.sidebar{background:rgba(255,255,255,.97)}
+.topbar{background:transparent;border-bottom:1px solid #ffffff26}
+.crumb{color:#e0e7ff}.crumb b{color:#ffffff}
+.grade-pill,.xp-pill{background:#ffffffee;border-color:#ffffff}
+.content{color:var(--ink)}
+.nav-link.active{background:linear-gradient(90deg,#ede9fe,#dbeafe);color:#5b21b6}
+.nav-link.active svg{color:#7c3aed}
+.gate-card{border-color:#e9d5ff}
+.lead,.section-heading .eyebrow,.eyebrow{color:#5b21b6}
+.maker-credit{color:#e0e7ff}
+/* الشريط السفلي للهاتف */
+@media (max-width:760px){
+  .sidebar{display:none}
+  .content{padding:16px 14px 110px}
+  .topbar{padding:0 16px;height:auto;min-height:60px}
+  .mobile-nav{height:74px;background:#ffffff;box-shadow:0 -8px 24px #1e1b4b22}
+  .mobile-nav button{font-size:14px;min-width:60px;color:#64748b}
+  .mobile-nav button svg{width:22px;height:22px}
+  .mobile-nav button.selected{color:#6d28d9;font-weight:700}
+  .mobile-nav button.selected svg{color:#6d28d9}
+  .hero{height:auto;min-height:200px;flex-direction:column}
+  .hero-copy{width:100%}
+  .space-art{display:none}
+  .gates{grid-template-columns:1fr 1fr}
+  .lower-grid{grid-template-columns:1fr}
+  .game-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+/* أكاديمية الأبطال بنفس الهوية */
+.academy-island{box-shadow:0 10px 22px #1e1b4b33}
+.academy-island small{font-size:15px}
+.academy-card b{font-size:15px}
+.academy-test{font-size:16px;background:#f5f3ff;color:#4c1d95}
+.academy-choices button{border-color:#c4b5fd;color:var(--ink)}
+.avatar-pick small{font-size:14px}
+.avatar{background:#ede9fe;color:#5b21b6;font-size:16px}
+
+/* المحتوى في لوحة بيضاء فوق الخلفية المتدرجة لضمان وضوح النصوص */
+.content{background:#f8f7ff;border-radius:28px;margin:14px auto 0;box-shadow:0 20px 50px #1e1b4b30;max-width:1160px}
+.topbar{color:#fff}
+@media (max-width:760px){
+  .content{margin:10px 10px 0;padding:18px 14px 110px;border-radius:24px}
+}
