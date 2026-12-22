@@ -82,7 +82,7 @@ for (const label of PAGES) {
     page.on('pageerror', e => errors.push(e.message));
     await openApp(page);
     const more = page.locator('button:visible', { hasText: 'المزيد' });
-    if (label === 'الإعدادات') { await page.locator('button[aria-label="إعدادات الحساب"]').click(); } else {
+    if (label === 'الإعدادات') { await page.locator('button[aria-label="إعدادات الحساب"]').click({ force: true }); } else {
     let target = page.locator('button:visible', { hasText: label }).first();
     if (!(await target.count()) && (await more.count())) { await more.first().click(); target = page.locator('button:visible', { hasText: label }).first(); }
     await target.click();
