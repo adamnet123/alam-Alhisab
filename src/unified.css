@@ -185,3 +185,6 @@ html,body{overflow-x:hidden}
 .diagnosis b{display:block;margin-bottom:4px}
 .diagnosis p{margin:0}
 body.dark .diagnosis{background:#3b2a1a;color:#fed7aa;border-color:#9a3412}
+
+/* ===== منع قص بطاقة الهيرو الزخرفية خارج الشاشة ===== */
+.hero-curve{overflow:hidden}
