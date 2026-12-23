@@ -132,6 +132,86 @@
   }
  },
  {
+  "id": "g4e-u1-l2",
+  "title": "Story and listening: a new school",
+  "titleAr": "قصة وتركيز الاستماع: مدرسة جديدة",
+  "bookPage": 17,
+  "unit": "New school",
+  "semester": 1,
+  "goal": "أن تفهم قصة قصيرة عن يوم في مدرسة جديدة، وتجيب عن أسئلتها بكلمات بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "انتبه لهذه الكلمات قبل القراءة.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "new",
+       "جديد"
+      ],
+      [
+       "classroom",
+       "الفصل الدراسي"
+      ],
+      [
+       "friend",
+       "صديق"
+      ],
+      [
+       "playground",
+       "الساحة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: اقرأ الجملة وتتبع الأحداث",
+    "text": "نقول: I have a new friend. أي: لدي صديق جديد. ثم نسأل: Where is the playground? أي: أين الساحة؟"
+   },
+   {
+    "title": "ثالثاً: أجب بجملة كاملة",
+    "text": "السؤال: Where is she? الجواب: She is in the classroom. أي: هي في الفصل الدراسي."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى new؟",
+    "solution": "جديد."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى classroom؟",
+    "answer": "الفصل الدراسي"
+   },
+   {
+    "question": "ترجم: صديق",
+    "answer": "friend"
+   },
+   {
+    "question": "أين الساحة؟ (playground / library)",
+    "answer": "playground"
+   },
+   {
+    "question": "اكمل: I have a ___ friend. (new / old)",
+    "answer": "new"
+   },
+   {
+    "question": "اكمل: She is in the ___. (classroom / sea)",
+    "answer": "classroom"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
   "id": "g4e-u1-l3",
   "title": "Grammar: days and times with on and at",
   "titleAr": "القواعد: الأيام والأوقات مع on و at",
@@ -573,6 +653,82 @@
   }
  },
  {
+  "id": "g4e-u1-l8",
+  "title": "Skills: talking and writing about school activities",
+  "titleAr": "المهارات: الحديث والكتابة عن الأنشطة المدرسية",
+  "bookPage": 23,
+  "unit": "New school",
+  "semester": 1,
+  "goal": "أن تتحدث وتكتب عن نشاطك المفضل في المدرسة باستعمال I like وbecause.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "نقول: My favourite lesson is English. أي: درسي المفضل هو الإنجليزية."
+   },
+   {
+    "title": "ثانياً: السبب",
+    "text": "نستعمل because لنذكر السبب: I like it because we play games. أي: أحبه لأننا نلعب ألعاباً."
+   },
+   {
+    "title": "ثالثاً: ترتيب الكتابة",
+    "text": "ابدأ بالجملة الأولى، ثم السبب، ثم جملة ثالثة عن نشاط آخر، واختم بنقطة في آخر كل جملة.",
+    "table": {
+     "headers": [
+      "الخطوة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "الجملة الأولى",
+       "My favourite lesson is Maths."
+      ],
+      [
+       "السبب",
+       "I like it because I like numbers."
+      ],
+      [
+       "نشاط آخر",
+       "I also like Science."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "اكتب جملة عن درسك المفضل.",
+    "solution": "My favourite lesson is ... (اسم الدرس)."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I like it ___ we play games. (because / and)",
+    "answer": "because"
+   },
+   {
+    "question": "ما المعنى: because؟",
+    "answer": "لأن"
+   },
+   {
+    "question": "اكمل: My favourite ___ is English. (lesson / lessons)",
+    "answer": "lesson"
+   },
+   {
+    "question": "ترجم: أنا أحب الرياضيات",
+    "answer": "I like Maths."
+   },
+   {
+    "question": "ما الحرف الذي نبدأ به الجملة؟ (capital / small)",
+    "answer": "capital"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
   "id": "g4e-u1-l9",
   "title": "Phonics: the y sound",
   "titleAr": "الأصوات: صوت y",
@@ -888,6 +1044,86 @@
    {
     "question": "اكمل: a box ___ cereal",
     "answer": "of"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u2-l2",
+  "title": "Story and listening: a picnic",
+  "titleAr": "قصة وتركيز الاستماع: نزهة",
+  "bookPage": 39,
+  "unit": "Picnic time!",
+  "semester": 1,
+  "goal": "أن تفهم قصة قصيرة عن نزهة عائلية، وتجيب عن أسئلة عن الطعام والمكان.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "هذه كلمات تحتاجها في النزهة.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "picnic",
+       "نزهة"
+      ],
+      [
+       "basket",
+       "سلة"
+      ],
+      [
+       "sandwich",
+       "ساندويتش"
+      ],
+      [
+       "park",
+       "حديقة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جمل من القصة",
+    "text": "نقول: We have a picnic in the park. أي: لدينا نزهة في الحديقة. وWe have a big basket. أي: لدينا سلة كبيرة."
+   },
+   {
+    "title": "ثالثاً: أجب بكلمة",
+    "text": "السؤال: What is in the basket? الجواب: There are sandwiches. أي: هناك ساندويتشات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى picnic؟",
+    "solution": "نزهة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى basket؟",
+    "answer": "سلة"
+   },
+   {
+    "question": "ترجم: حديقة",
+    "answer": "park"
+   },
+   {
+    "question": "اكمل: We have a ___ in the park. (picnic / shop)",
+    "answer": "picnic"
+   },
+   {
+    "question": "اكمل: There ___ sandwiches. (is / are)",
+    "answer": "are"
+   },
+   {
+    "question": "ما معنى sandwich؟",
+    "answer": "ساندويتش"
    }
   ],
   "mastery": {
@@ -1329,6 +1565,78 @@
   }
  },
  {
+  "id": "g4e-u2-l8",
+  "title": "Skills: talking and writing about a favourite recipe",
+  "titleAr": "المهارات: الحديث والكتابة عن وصفة مفضلة",
+  "bookPage": 45,
+  "unit": "Picnic time!",
+  "semester": 1,
+  "goal": "أن تسأل وتجيب عن وصفتك المفضلة، وتكتب عنها جملاً بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: What's your favourite food? أي: ما طعامك المفضل؟ والجواب: My favourite food is rice. أي: طعامي المفضل هو الأرز."
+   },
+   {
+    "title": "ثانياً: المكونات",
+    "text": "نستعمل with للحديث عن المكونات: I make it with eggs and bread. أي: أصنعه بالبيض والخبز."
+   },
+   {
+    "title": "ثالثاً: ترتيب الكتابة",
+    "text": "اكتب: My favourite recipe is ... ثم اذكر المكونات في جملة واحدة.",
+    "table": {
+     "headers": [
+      "الخطوة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "الاسم",
+       "My favourite recipe is pasta."
+      ],
+      [
+       "المكونات",
+       "I make it with eggs."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لنسأل عن الطعام المفضل؟",
+    "solution": "What's your favourite food?"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: What's your favourite ___? (food / school)",
+    "answer": "food"
+   },
+   {
+    "question": "ترجم: وصفة",
+    "answer": "recipe"
+   },
+   {
+    "question": "اكمل: I make it ___ eggs. (with / by)",
+    "answer": "with"
+   },
+   {
+    "question": "ما معنى favourite؟",
+    "answer": "المفضل"
+   },
+   {
+    "question": "اكمل: My favourite food ___ rice. (is / are)",
+    "answer": "is"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
   "id": "g4e-u2-l9",
   "title": "Phonics: oa, o-e and ow",
   "titleAr": "الأصوات: oa وo-e وow",
@@ -1620,6 +1928,86 @@
    {
     "question": "ترجم: وادٍ",
     "answer": "wadi"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l2",
+  "title": "Story and listening: at the wadi",
+  "titleAr": "قصة وتركيز الاستماع: عند الوادي",
+  "bookPage": 61,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تفهم قصة قصيرة عن رحلة إلى الوادي، وتطلب المساعدة بجمل بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "هذه كلمات تحتاجها عند الوادي.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "wadi",
+       "وادٍ"
+      ],
+      [
+       "rock",
+       "صخرة"
+      ],
+      [
+       "help",
+       "مساعدة"
+      ],
+      [
+       "careful",
+       "حذر"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: اطلب المساعدة",
+    "text": "نقول: Can you help me? أي: هل يمكنك مساعدتي؟"
+   },
+   {
+    "title": "ثالثاً: تحذير",
+    "text": "نقول: Be careful! أي: كن حذراً! ونكررها بصيغة الجمع: Be careful, please."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى careful؟",
+    "solution": "حذر."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى rock؟",
+    "answer": "صخرة"
+   },
+   {
+    "question": "ترجم: مساعدة",
+    "answer": "help"
+   },
+   {
+    "question": "اكمل: Can you ___ me? (help / go)",
+    "answer": "help"
+   },
+   {
+    "question": "ما معنى wadi؟",
+    "answer": "وادٍ"
+   },
+   {
+    "question": "اكمل: Be ___! (careful / carefully-ing)",
+    "answer": "careful"
    }
   ],
   "mastery": {
@@ -2050,6 +2438,82 @@
   }
  },
  {
+  "id": "g4e-u3-l8",
+  "title": "Skills: talking and writing about a place",
+  "titleAr": "المهارات: الحديث والكتابة عن مكان",
+  "bookPage": 71,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تسأل وتجيب عن مكان زرته، وتكتب عنه جملاً بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: Where did you go? أي: أين ذهبت؟ والجواب: I went to the wadi. أي: ذهبت إلى الوادي."
+   },
+   {
+    "title": "ثانياً: الوصف",
+    "text": "نقول: It is beautiful. أي: إنه جميل. ونستعمل قائمة من الكلمات الوصفية: big، small، cold، hot."
+   },
+   {
+    "title": "ثالثاً: ترتيب الكتابة",
+    "text": "اكتب ثلاث جمل: المكان، ماذا رأيت، وما رأيك.",
+    "table": {
+     "headers": [
+      "الخطوة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "المكان",
+       "I went to the wadi."
+      ],
+      [
+       "الوصف",
+       "It is big and beautiful."
+      ],
+      [
+       "الرأي",
+       "I like it."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا تقول لتصف مكاناً بأنه جميل؟",
+    "solution": "It is beautiful."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: Where did you ___? (go / goes)",
+    "answer": "go"
+   },
+   {
+    "question": "ما معنى beautiful؟",
+    "answer": "جميل"
+   },
+   {
+    "question": "اكمل: I went ___ the wadi. (to / in)",
+    "answer": "to"
+   },
+   {
+    "question": "ترجم: كبير",
+    "answer": "big"
+   },
+   {
+    "question": "ما معنى cold؟",
+    "answer": "بارد"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
   "id": "g4e-u3-l9",
   "title": "Phonics: ei and eigh",
   "titleAr": "الأصوات: ei وeigh",
@@ -2337,6 +2801,86 @@
    {
     "question": "ما معنى vet؟",
     "answer": "طبيب بيطري"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l2",
+  "title": "Story and listening: calling for help",
+  "titleAr": "قصة وتركيز الاستماع: طلب المساعدة",
+  "bookPage": 87,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تفهم قصة قصيرة عن شخص يحتاج مساعدة، وتجيب عن أسئلة عن الوظائف.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "هذه كلمات تحتاجها في القصة.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "doctor",
+       "طبيب"
+      ],
+      [
+       "ambulance",
+       "سيارة إسعاف"
+      ],
+      [
+       "police",
+       "شرطة"
+      ],
+      [
+       "accident",
+       "حادث"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جمل من القصة",
+    "text": "نقول: The doctor is helping. أي: الطبيب يساعد. ونقول: Call the police! أي: اتصل بالشرطة!"
+   },
+   {
+    "title": "ثالثاً: أجب بجملة كاملة",
+    "text": "السؤال: Who is helping? الجواب: The doctor is helping. أي: الطبيب هو الذي يساعد."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى ambulance؟",
+    "solution": "سيارة إسعاف."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى doctor؟",
+    "answer": "طبيب"
+   },
+   {
+    "question": "ترجم: حادث",
+    "answer": "accident"
+   },
+   {
+    "question": "اكمل: Call the ___! (police / bus)",
+    "answer": "police"
+   },
+   {
+    "question": "اكمل: The doctor ___ helping. (is / are)",
+    "answer": "is"
+   },
+   {
+    "question": "ما معنى police؟",
+    "answer": "شرطة"
    }
   ],
   "mastery": {
@@ -2715,6 +3259,82 @@
    {
     "question": "ماذا نكتب في كتاب الوظائف؟ (about a job / about a car)",
     "answer": "about a job"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l8",
+  "title": "Skills: asking and answering about jobs",
+  "titleAr": "المهارات: السؤال والجواب عن الوظائف",
+  "bookPage": 93,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تسأل زملاءك عن وظائف آبائهم، وتسجل الإجابات في جدول.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: What does your father do? أي: ماذا يعمل والدك؟ والجواب: He is a farmer. أي: هو مزارع."
+   },
+   {
+    "title": "ثانياً: الجدول",
+    "text": "سجل الإجابات في جدول بسيط.",
+    "table": {
+     "headers": [
+      "الاسم",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "Sara",
+       "teacher"
+      ],
+      [
+       "Ali",
+       "engineer"
+      ],
+      [
+       "Mona",
+       "doctor"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: جملة كاملة",
+    "text": "نقول: Sara's mother is a teacher. أي: والدة سارة معلمة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا تسأل عن وظيفة والدك؟",
+    "solution": "What does your father do?"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: What does your father ___? (do / does)",
+    "answer": "do"
+   },
+   {
+    "question": "اكمل: He ___ a farmer. (is / are)",
+    "answer": "is"
+   },
+   {
+    "question": "ترجم: معلّم",
+    "answer": "teacher"
+   },
+   {
+    "question": "ما المهنة التي تعالج المرضى؟ (doctor / driver)",
+    "answer": "doctor"
+   },
+   {
+    "question": "اكمل: My mother ___ a teacher. (is / are)",
+    "answer": "is"
    }
   ],
   "mastery": {
