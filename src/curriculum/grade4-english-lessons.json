@@ -1511,5 +1511,722 @@
    "outOf": 5,
    "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
+ },
+ {
+  "id": "g4e-u3-l1",
+  "title": "Vocabulary: landscapes",
+  "titleAr": "المفردات: التضاريس والمناظر الطبيعية",
+  "bookPage": 63,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تسمّي أنواع المناظر الطبيعية بالإنجليزية، وتميّز بين الصحراء والغابة والجبل والوادي.",
+  "steps": [
+   {
+    "title": "أولاً: المناظر الطبيعية",
+    "text": "هذه كلمات تصف الطبيعة من حولنا. انطقها بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "desert",
+       "صحراء"
+      ],
+      [
+       "river",
+       "نهر"
+      ],
+      [
+       "mountain",
+       "جبل"
+      ],
+      [
+       "lake",
+       "بحيرة"
+      ],
+      [
+       "waterfall",
+       "شلال"
+      ],
+      [
+       "oasis",
+       "واحة"
+      ],
+      [
+       "wadi",
+       "وادٍ"
+      ],
+      [
+       "city",
+       "مدينة"
+      ],
+      [
+       "town",
+       "بلدة"
+      ],
+      [
+       "forest",
+       "غابة"
+      ],
+      [
+       "hill",
+       "تل"
+      ],
+      [
+       "island",
+       "جزيرة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: الفرق بين الكلمات المتشابهة",
+    "text": "الجبل mountain أعلى وأكبر من التل hill. والبلدة town أصغر من المدينة city. والوادي wadi مجرى ماء يكون جافاً معظم السنة وتجري فيه المياه بعد المطر."
+   },
+   {
+    "title": "ثالثاً: تدرّب على الوصف",
+    "text": "مثال: There is a wadi near our town. أي: يوجد وادٍ قرب بلدتنا."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى oasis؟",
+    "solution": "واحة، وهي مكان أخضر في الصحراء فيه ماء."
+   },
+   {
+    "question": "أين نجد الشلال: lake أم waterfall؟",
+    "solution": "waterfall، لأنه شلال ماء يسقط من مكان مرتفع."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى desert؟",
+    "answer": "صحراء"
+   },
+   {
+    "question": "ما معنى island؟",
+    "answer": "جزيرة"
+   },
+   {
+    "question": "أي كلمة تعني 'تل'؟ (hill / lake)",
+    "answer": "hill"
+   },
+   {
+    "question": "أي مكان مليء بالأشجار؟ (forest / desert)",
+    "answer": "forest"
+   },
+   {
+    "question": "ترجم: وادٍ",
+    "answer": "wadi"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l3",
+  "title": "Grammar: comparatives and superlatives (short adjectives)",
+  "titleAr": "القواعد: المقارنة والتفضيل مع الصفات القصيرة",
+  "bookPage": 66,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تقارن بين شيئين بـ -er وthan، وتصف الأعلى أو الأكبر بين أكثر من شيئين بـ the -est.",
+  "steps": [
+   {
+    "title": "أولاً: المقارنة بين شيئين",
+    "text": "نضيف er للصفة القصيرة ثم نقول than. مثال: The lake is deeper than the river. أي: البحيرة أعمق من النهر.",
+    "table": {
+     "headers": [
+      "الصفة",
+      "المقارنة",
+      "التفضيل"
+     ],
+     "rows": [
+      [
+       "tall",
+       "taller",
+       "the tallest"
+      ],
+      [
+       "high",
+       "higher",
+       "the highest"
+      ],
+      [
+       "long",
+       "longer",
+       "the longest"
+      ],
+      [
+       "deep",
+       "deeper",
+       "the deepest"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: الصفة التي تنتهي بحرف واحد بعد حرف متحرك",
+    "text": "إذا انتهت الصفة بحرف متحرك بين حرفين ساكنين، نكرر آخر حرف قبل er أو est. مثال: big تصبح bigger وthe biggest."
+   },
+   {
+    "title": "ثالثاً: التفضيل",
+    "text": "نقول the قبل الصفة المنتهية بـ est. مثال: Jabal Shams is the highest mountain in our country."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما المقارنة من deep؟",
+    "solution": "deeper، والتفضيل the deepest."
+   },
+   {
+    "question": "ما تفضيل big؟",
+    "solution": "the biggest، لأننا نكرر g."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: The lake is ___ (deep) than the river.",
+    "answer": "deeper"
+   },
+   {
+    "question": "اكمل: The mountain is the ___ (high) in the country.",
+    "answer": "highest"
+   },
+   {
+    "question": "ما المقارنة من big؟",
+    "answer": "bigger"
+   },
+   {
+    "question": "صحّح: This road is more long.",
+    "answer": "This road is longer."
+   },
+   {
+    "question": "ما تفضيل long؟ (the longest / the most long)",
+    "answer": "the longest"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l4",
+  "title": "Vocabulary and grammar: adjectives of nature",
+  "titleAr": "المفردات والقواعد: صفات الطبيعة",
+  "bookPage": 67,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تستعمل صفات مثل deep وdry وhigh وlong وlow وwide، وتكوّن مقارنتها.",
+  "steps": [
+   {
+    "title": "أولاً: الصفات",
+    "text": "هذه صفات نستعملها لوصف الأماكن.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "deep",
+       "عميق"
+      ],
+      [
+       "dry",
+       "جاف"
+      ],
+      [
+       "high",
+       "مرتفع"
+      ],
+      [
+       "long",
+       "طويل"
+      ],
+      [
+       "low",
+       "منخفض"
+      ],
+      [
+       "wide",
+       "عريض / واسع"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: المقارنة",
+    "text": "إذا انتهت الصفة بـ y مثل dry، نغيّر y إلى i ثم نضيف er: drier. ومثل wide تضيف r فقط: wider."
+   },
+   {
+    "title": "ثالثاً: جملة وصف",
+    "text": "مثال: The desert is drier than the forest. أي: الصحراء أكثر جفافاً من الغابة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما مقارنة dry؟",
+    "solution": "drier، لأن y تصبح i ثم er."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ترجم: منخفض",
+    "answer": "low"
+   },
+   {
+    "question": "ما مقارنة wide؟",
+    "answer": "wider"
+   },
+   {
+    "question": "ما عكس high؟",
+    "answer": "low"
+   },
+   {
+    "question": "اكمل: The desert is ___ (dry) than the forest.",
+    "answer": "drier"
+   },
+   {
+    "question": "ترجم: عميق",
+    "answer": "deep"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l5",
+  "title": "Culture: nature reserves in Oman",
+  "titleAr": "ثقافة: المحميات الطبيعية في عُمان",
+  "bookPage": 68,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تقرأ عن المحميات الطبيعية في عُمان، وتفهم فائدتها، وتكتب ورقة إرشادية قصيرة عن محمية.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "المحمية الطبيعية مكان يحمي الحيوانات والنباتات من الخطر، ويسمح للناس بزيارتها بحذر. الفكرة الرئيسية أن نحمي الطبيعة لنحافظ على الحياة."
+   },
+   {
+    "title": "ثانياً: كلمات مفتاحية",
+    "text": "انتبه لهذه الكلمات.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "reserve",
+       "محمية"
+      ],
+      [
+       "protect",
+       "يحمي"
+      ],
+      [
+       "animal",
+       "حيوان"
+      ],
+      [
+       "plant",
+       "نبات"
+      ],
+      [
+       "danger",
+       "خطر"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: اكتب ورقة إرشادية",
+    "text": "اكتب جملتين عن محمية تحب زيارتها. مثال: A nature reserve protects animals and plants. Please do not touch the animals."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى protect؟",
+    "solution": "يحمي، أي يبعد الخطر عن الشيء."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى reserve؟",
+    "answer": "محمية"
+   },
+   {
+    "question": "ما معنى danger؟",
+    "answer": "خطر"
+   },
+   {
+    "question": "ترجم: نبات",
+    "answer": "plant"
+   },
+   {
+    "question": "أي كلمة تعني 'يحمي'؟ (protect / predict)",
+    "answer": "protect"
+   },
+   {
+    "question": "ما الشيء الذي تحميه المحمية؟ (animals and plants / cars)",
+    "answer": "animals and plants"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l6",
+  "title": "English in action: asking the way",
+  "titleAr": "الإنجليزية في العمل: السؤال عن الطريق",
+  "bookPage": 69,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تسأل عن الطريق بأدب، وتفهم التعليمات مثل go straight وturn left، وتصف مكاناً قريباً.",
+  "steps": [
+   {
+    "title": "أولاً: كيف نسأل؟",
+    "text": "نقول: Excuse me, where is the library? أي: عفواً، أين المكتبة؟"
+   },
+   {
+    "title": "ثانياً: التعليمات",
+    "text": "Go straight أي امشِ مستقيماً، وTurn left أي استدر يساراً، وTurn right أي استدر يميناً.",
+    "table": {
+     "headers": [
+      "التعبير",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "go straight",
+       "امشِ مستقيماً"
+      ],
+      [
+       "turn left",
+       "استدر يساراً"
+      ],
+      [
+       "turn right",
+       "استدر يميناً"
+      ],
+      [
+       "next to",
+       "بجانب"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: Excuse me, where is the library? B: Go straight and turn left. It is next to the school."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ترجم: استدر يميناً",
+    "solution": "Turn right."
+   },
+   {
+    "question": "ماذا نقول لنسأل عن المكان؟",
+    "solution": "Excuse me, where is ...?"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: Go ___ and turn left. (straight / strait)",
+    "answer": "straight"
+   },
+   {
+    "question": "ما معنى next to؟",
+    "answer": "بجانب"
+   },
+   {
+    "question": "اكمل: Excuse me, ___ is the library? (where / when)",
+    "answer": "where"
+   },
+   {
+    "question": "ترجم: استدر يميناً",
+    "answer": "Turn right."
+   },
+   {
+    "question": "ماذا تعني turn left؟",
+    "answer": "استدر يساراً"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l7",
+  "title": "Skills: reading a story and writing a fact file",
+  "titleAr": "المهارات: قراءة قصة وكتابة بطاقة معلومات",
+  "bookPage": 70,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تقرأ قصة قصيرة وتفهم أحداثها، وتكتب بطاقة معلومات (fact file) عن مكان طبيعي.",
+  "steps": [
+   {
+    "title": "أولاً: القصة",
+    "text": "القصة لها شخصيات ومكان وأحداث. اقرأها مرة لتفهم الفكرة، ثم أجب: من؟ أين؟ ماذا حدث؟"
+   },
+   {
+    "title": "ثانياً: بطاقة المعلومات",
+    "text": "بطاقة المعلومات قائمة قصيرة من الحقائق عن شيء معين، مثل الاسم والمكان والارتفاع.",
+    "table": {
+     "headers": [
+      "البند",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "Name",
+       "Jabal Shams"
+      ],
+      [
+       "Place",
+       "Oman"
+      ],
+      [
+       "Height",
+       "high"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: اكتب",
+    "text": "اختر مكاناً طبيعياً تعرفه واكتب ثلاث معلومات عنه في قائمة قصيرة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الذي تحتويه بطاقة المعلومات؟",
+    "solution": "قائمة قصيرة من الحقائق، مثل الاسم والمكان."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما هي بطاقة المعلومات؟ (a list of facts / a letter)",
+    "answer": "a list of facts"
+   },
+   {
+    "question": "في القصة ماذا نسأل أولاً؟ (who / what time)",
+    "answer": "who"
+   },
+   {
+    "question": "أي بند يخبرنا عن الارتفاع؟ (Height / Name)",
+    "answer": "Height"
+   },
+   {
+    "question": "ترجم: وادٍ",
+    "answer": "wadi"
+   },
+   {
+    "question": "أي جملة صحيحة؟ (a) Jabal Shams is high. (b) Jabal Shams high is.",
+    "answer": "a"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l9",
+  "title": "Phonics: ei and eigh",
+  "titleAr": "الأصوات: ei وeigh",
+  "bookPage": 72,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تميّز الصوت المكتوب بـ eigh وei، وتجد كلمات لها الصوت نفسه.",
+  "steps": [
+   {
+    "title": "أولاً: eigh",
+    "text": "في كلمات مثل eight وsleigh تنطق eigh بصوت 'اي' ممدودة."
+   },
+   {
+    "title": "ثانياً: ei",
+    "text": "في كلمات مثل rein تنطق ei بصوت 'اي' أيضاً، وتشبه rain.",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "الصوت"
+     ],
+     "rows": [
+      [
+       "eight",
+       "اي"
+      ],
+      [
+       "sleigh",
+       "اي"
+      ],
+      [
+       "rein",
+       "اي"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "أي كلمة تشبه eight؟",
+    "solution": "weight، لأن الصوت نفسه في آخرها."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة تشبه eight؟ (weight / hat)",
+    "answer": "weight"
+   },
+   {
+    "question": "أي كلمة تشبه rain؟ (rein / rope)",
+    "answer": "rein"
+   },
+   {
+    "question": "أي كلمة تكتب بـ eigh؟ (eight / eat)",
+    "answer": "eight"
+   },
+   {
+    "question": "أي كلمة تنطق بصوت 'اي'؟ (sleigh / sleep)",
+    "answer": "sleigh"
+   },
+   {
+    "question": "أي كلمة تشبه sleigh؟ (weigh / slide)",
+    "answer": "weigh"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l10",
+  "title": "Review: Along the wadi",
+  "titleAr": "مراجعة: على طول الوادي",
+  "bookPage": 73,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تراجع المناظر الطبيعية والمقارنة والصفات وتعليمات الطريق.",
+  "steps": [
+   {
+    "title": "أولاً: راجع المفردات",
+    "text": "تذكر desert وoasis وwadi وwaterfall."
+   },
+   {
+    "title": "ثانياً: راجع القواعد",
+    "text": "المقارنة بـ er وthan، والتفضيل بـ the est. مثال: the highest."
+   },
+   {
+    "title": "ثالثاً: راجع الطريق",
+    "text": "go straight وturn left وnext to."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ما مقارنة high؟",
+    "solution": "higher"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: The lake is ___ (deep) than the river.",
+    "answer": "deeper"
+   },
+   {
+    "question": "ما معنى oasis؟",
+    "answer": "واحة"
+   },
+   {
+    "question": "ترجم: استدر يساراً",
+    "answer": "Turn left."
+   },
+   {
+    "question": "ما تفضيل big؟",
+    "answer": "the biggest"
+   },
+   {
+    "question": "أي مكان مليء بالماء ويسقط منه؟ (waterfall / desert)",
+    "answer": "waterfall"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u3-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة على طول الوادي",
+  "bookPage": 74,
+  "unit": "Along the wadi",
+  "semester": 1,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة الثالثة.",
+  "steps": [
+   {
+    "title": "أولاً: قبل الاختبار",
+    "text": "راجع المفردات والقواعد، ثم اقرأ كل سؤال مرتين."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "في المقارنة، تذكّر than مع المقارنة، وthe مع التفضيل."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الصحيح: (a) higher than (b) the higher than",
+    "solution": "a"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اختر الصحيح: (a) higher than (b) the higher than",
+    "answer": "a"
+   },
+   {
+    "question": "اكمل: This mountain is the ___ (tall) in the area.",
+    "answer": "tallest"
+   },
+   {
+    "question": "أي مكان ماؤه مالح؟ (lake / desert) — أكمل: a ___ is a place with water in the desert.",
+    "answer": "oasis"
+   },
+   {
+    "question": "ترجم: جزيرة",
+    "answer": "island"
+   },
+   {
+    "question": "اكمل: Go straight and turn ___. (right / rights)",
+    "answer": "right"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
  }
 ]
