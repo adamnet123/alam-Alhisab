@@ -42,14 +42,57 @@ function isCorrect(given: string, expected: string): boolean {
   return options.some(o => o === g);
 }
 
-// نطق النص الإنجليزي بصوت المتصفح (بدون إعداد خارجي)
-function speakEnglish(text: string) {
+// ===== النطق بالإنجليزية (صوت المتصفح، بدون إعداد خارجي) =====
+// يختار أفضل صوت إنجليزي متاح: بريطاني أو أمريكي، ويفضّل الأصوات الطبيعية
+function pickVoice(): SpeechSynthesisVoice | undefined {
+  const voices = window.speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith('en'));
+  const score = (v: SpeechSynthesisVoice) => {
+    let sc = 0;
+    if (v.lang.toLowerCase() === 'en-gb') sc += 4;
+    else if (v.lang.toLowerCase() === 'en-us') sc += 3;
+    if (/natural|neural|google|samantha|daniel|serena|hazel/i.test(v.name)) sc += 3;
+    if (v.localService === false) sc += 1;
+    return sc;
+  };
+  return voices.sort((a, b) => score(b) - score(a))[0];
+}
+
+// يأخذ الجزء الإنجليزي فقط من النص المختلط (يحذف العربية وعبارة "أي:")
+function englishParts(text: string): string[] {
+  return text
+    .split(/(?<=[.!?])\s+|\s*أي\s*[:：]?\s*/)
+    .map(p => p.replace(/[\u0600-\u06FF\u0660-\u0669:：؟،]+/g, '').replace(/\s+/g, ' ').trim())
+    .filter(p => /[A-Za-z]/.test(p));
+}
+
+// يقرأ قائمة عبارات بالترتيب، بصوت واضح وبسرعة مناسبة للطفل
+function speakList(items: string[], slow = false) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'en-GB';
-  u.rate = 0.9;
-  window.speechSynthesis.speak(u);
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  const voice = pickVoice();
+  for (const text of items) {
+    if (!text) continue;
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = voice?.lang || 'en-GB';
+    if (voice) u.voice = voice;
+    u.rate = slow ? 0.75 : 0.9;
+    u.pitch = 1;
+    synth.speak(u);
+  }
+}
+
+function Speak({ text, list, label = 'استمع' }: { text?: string; list?: string[]; label?: string }) {
+  const items = list ? list.flatMap(t => englishParts(t)) : englishParts(text || '');
+  if (items.length === 0) return null;
+  return (
+    <button
+      className="soft-btn"
+      title={label}
+      onClick={() => speakList(items, !!list)}
+      style={{ marginInlineStart: 8, padding: '2px 8px', fontSize: 13 }}
+    >🔊 {label}</button>
+  );
 }
 
 export default function EnglishLessons() {
@@ -116,7 +159,7 @@ function StoryCard({ story }: { story: { title: string; text: string; meaning: s
       <div className="eyebrow">قصة قصيرة</div>
       <h2 style={{ fontSize: 18 }}>{story.title}</h2>
       <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9 }}>{story.text}</p>
-      <button className="soft-btn" onClick={() => speakEnglish(story.text)}>🔊 استمع</button>{' '}
+      <Speak text={story.text} label="استمع إلى القصة" />{' '}
       <button className="soft-btn" onClick={() => setShowMeaning(!showMeaning)}>{showMeaning ? 'إخفاء المعنى' : 'معنى القصة بالعربية'}</button>
       {showMeaning && <p style={{ marginTop: 10 }}>{story.meaning}</p>}
     </div>
@@ -129,7 +172,7 @@ function WritingCard({ writing }: { writing: { prompt: string; model: string } }
     <div className="question-card">
       <div className="eyebrow">مهمة كتابة</div>
       <p>{writing.prompt}</p>
-      <button className="soft-btn" onClick={() => speakEnglish(writing.model)}>🔊 استمع</button>{' '}
+      <Speak text={writing.model} label="استمع إلى النموذج" />{' '}
       <button className="soft-btn" onClick={() => setShowModel(!showModel)}>{showModel ? 'إخفاء النموذج' : 'عرض نموذج للمقارنة'}</button>
       {showModel && <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9, marginTop: 10 }}>{writing.model}</p>}
     </div>
@@ -174,12 +217,14 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
           <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(steps.length)}</div>
           <h2 style={{ fontSize: 18 }}>{step.title}</h2>
           <p>{step.text}</p>
+          <Speak text={step.text} label="استمع إلى الشرح" />
           {step.table && (
             <table className="lesson-table">
               <thead><tr>{step.table.headers.map(h => <th key={h}>{h}</th>)}</tr></thead>
               <tbody>{step.table.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
             </table>
           )}
+          {step.table && <Speak list={step.table.rows.map(r => r[0])} label="استمع إلى الكلمات" />}
           <div className="help-row">
             <button className="soft-btn" disabled={stepIdx === 0} onClick={() => setStepIdx(stepIdx - 1)}>السابق</button>
             {stepIdx < steps.length - 1
@@ -192,8 +237,8 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
           <button className="soft-btn" onClick={() => setShowExamples(!showExamples)}>{showExamples ? 'إخفاء الأمثلة' : 'أمثلة محلولة'}</button>
           {showExamples && lesson.examples.map((e, i) => (
             <div key={i} style={{ marginTop: 10 }}>
-              <p><b>مثال {toAr(i + 1)}:</b> {e.question}</p>
-              <p><b>الحل:</b> {e.solution}</p>
+              <p><b>مثال {toAr(i + 1)}:</b> {e.question} <Speak text={e.question} /></p>
+              <p><b>الحل:</b> {e.solution} <Speak text={e.solution} /></p>
             </div>
           ))}
         </div>
@@ -208,7 +253,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
       <p className="lead">أجب عن كل سؤال، ثم اضغط "تحقق". تحتاج إلى {toAr(lesson.mastery.passCount)} إجابات صحيحة من {toAr(lesson.mastery.outOf)} لتتقن الدرس.</p>
       {lesson.practice.map((p, i) => (
         <div key={i} className="question-card" style={{ marginBottom: 10 }}>
-          <p><b>{toAr(i + 1)}.</b> {p.question}</p>
+          <p><b>{toAr(i + 1)}.</b> {p.question} <Speak text={p.question} /></p>
           <input
             dir="ltr"
             value={answers[i]}
