@@ -2547,7 +2547,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "Hiking in the Wadi",
+   "text": "Khalid and his father go hiking in the wadi. They see high mountains and big rocks. The water is blue and clear. Khalid says, \"This landscape is beautiful!\"",
+   "meaning": "يذهب خالد ووالده للمشي في الوادي. يريان جبالاً عالية وصخوراً كبيرة. الماء أزرق وصافٍ. يقول خالد: هذه المناظر الطبيعية جميلة!"
+  }
  },
  {
   "id": "g4e-u3-l2",
@@ -2648,7 +2653,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "Can You Help Me?",
+   "text": "Huda is near the wadi. Her bag falls on a rock. \"Can you help me?\" she asks a boy. \"Be careful!\" he says. Together they pick up the bag.",
+   "meaning": "هدى قرب الوادي. تسقط حقيبتها على صخرة. تسأل فتى: هل يمكنك مساعدتي؟ يقول لها: كوني حذرة! ويلتقطان الحقيبة معاً."
+  }
  },
  {
   "id": "g4e-u3-l3",
@@ -2758,7 +2768,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "The Biggest Tree",
+   "text": "Ali's tree is tall. His sister's tree is taller. The tree by the wadi is the tallest of all. Ali says, \"Nature is more amazing than anything!\"",
+   "meaning": "شجرة علي طويلة. وشجرة أخته أطول. والشجرة قرب الوادي هي الأطول من الجميع. يقول علي: الطبيعة أروع من أي شيء!"
+  }
  },
  {
   "id": "g4e-u3-l4",
@@ -2867,7 +2882,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "Nature Words",
+   "text": "Layla writes about nature. \"The sea is blue. The mountain is high. The desert is hot. The sky is clear.\" She uses adjectives to describe the places she loves.",
+   "meaning": "تكتب ليلى عن الطبيعة. البحر أزرق، والجبل عالٍ، والصحراء حارة، والسماء صافية. تستعمل الصفات لتصف الأماكن التي تحبها."
+  }
  },
  {
   "id": "g4e-u3-l5",
@@ -2972,7 +2992,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "A Nature Reserve",
+   "text": "A nature reserve protects animals and plants. In Oman, there are many reserves. People must be careful there. They should not take plants away. Visitors learn a lot.",
+   "meaning": "تحمي المحمية الطبيعية الحيوانات والنباتات. في عُمان محميات كثيرة. يجب أن يكون الناس حذرين هناك، ولا يأخذوا النباتات. ويتعلم الزوار كثيراً."
+  }
  },
  {
   "id": "g4e-u3-l6",
@@ -3077,7 +3102,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "Where Is the Park?",
+   "text": "A tourist asks, \"Excuse me, where is the park?\" The man says, \"Go straight, then turn left. It is next to the bridge.\" The tourist thanks him and walks there.",
+   "meaning": "يسأل سائح: معذرة، أين الحديقة؟ يقول الرجل: اذهب مستقيماً ثم انعطف يساراً. إنها بجانب الجسر. يشكره السائح ويمشي إليها."
+  }
  },
  {
   "id": "g4e-u3-l7",
@@ -3174,7 +3204,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "A Trip to the Wadi",
+   "text": "First, we drove to the wadi. Then, we walked along the water. Finally, we saw a small waterfall. It was a fun story for our fact file!",
+   "meaning": "أولاً ذهبنا بالسيارة إلى الوادي. ثم مشينا بجانب الماء. وأخيراً رأينا شلالاً صغيراً. كانت قصة ممتعة لملف المعلومات الخاص بنا!"
+  }
  },
  {
   "id": "g4e-u3-l8",
@@ -3271,7 +3306,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "My Trip",
+   "text": "Last week I went to the wadi. It was big and beautiful. I liked it because the water was cool. I also saw a lot of birds.",
+   "meaning": "الأسبوع الماضي ذهبت إلى الوادي. كان كبيراً وجميلاً. أحببته لأن الماء كان بارداً. ورأيت أيضاً كثيراً من الطيور."
+  }
  },
  {
   "id": "g4e-u3-l9",
@@ -3364,7 +3404,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Rain and Weight",
+   "text": "Ahmed sees rain on the wadi. \"The rain is falling,\" he says. He weighs his bag and says, \"It weighs eight kilos!\" His friend laughs and says, \"Eight is a great number!\"",
+   "meaning": "يرى أحمد المطر على الوادي. يقول: المطر يتساقط. ويزن حقيبته ويقول: وزنها ثمانية كيلوغرامات! يضحك صديقه ويقول: ثمانية عدد رائع!"
+  }
  },
  {
   "id": "g4e-u3-l10",
@@ -3441,7 +3486,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Wadi Review",
+   "text": "Sara is at the wadi. The mountain is big, but the mountain over there is bigger. She can swim well. She can't climb the big rock. She says, \"Let's go home!\"",
+   "meaning": "سارة في الوادي. الجبل كبير، لكن الجبل هناك أكبر. تستطيع أن تسبح جيداً، ولا تستطيع أن تتسلق الصخرة الكبيرة. تقول: لنذهب إلى البيت!"
+  }
  },
  {
   "id": "g4e-u3-l11",
@@ -3514,7 +3564,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Wadi Test",
+   "text": "Omar reads the wadi test. He checks each answer. He knows that bigger means more than big. He says, \"I am ready for the test!\"",
+   "meaning": "يقرأ عمر اختبار الوادي. يراجع كل إجابة. يعرف أن bigger تعني أكبر. ويقول: أنا مستعد للاختبار!"
+  }
  },
  {
   "id": "g4e-u4-l1",
@@ -3651,7 +3706,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "Jobs Around Us",
+   "text": "Mona visits a hospital with her mother. She sees a doctor and a nurse. Her uncle is a farmer and her aunt is a teacher. Mona says, \"Every job is important!\"",
+   "meaning": "تزور منى المستشفى مع أمها. ترى طبيباً وممرضة. عمها مزارع وعمتها معلمة. تقول منى: كل وظيفة مهمة!"
+  }
  },
  {
   "id": "g4e-u4-l2",
@@ -3752,7 +3812,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "Help! An Accident",
+   "text": "There is an accident near the school. A boy is hurt. His friend calls the ambulance and says, \"Please help!\" The doctor arrives quickly. The boy feels better.",
+   "meaning": "هناك حادث قرب المدرسة. يتأذى فتى. يتصل صديقه بالإسعاف ويقول: أرجوكم ساعدونا! يصل الطبيب بسرعة، ويشعر الفتى بتحسن."
+  }
  },
  {
   "id": "g4e-u4-l3",
@@ -3849,7 +3914,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "What Are They Doing?",
+   "text": "Look at the picture. The chef is cooking dinner. The mechanic is fixing a car. The firefighter is standing by the truck. They are all working now.",
+   "meaning": "انظر إلى الصورة. الطاهي يطبخ العشاء. الميكانيكي يصلح سيارة. رجل الإطفاء يقف بجانب الشاحنة. كلهم يعملون الآن."
+  }
  },
  {
   "id": "g4e-u4-l4",
@@ -3960,7 +4030,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "My Uncle's Job",
+   "text": "My uncle is a bus driver. He drives every morning. He starts work early and stops at noon. He treats his passengers well. I think he is a great driver!",
+   "meaning": "عمي سائق حافلة. يقود كل صباح. يبدأ العمل مبكراً ويتوقف عند الظهر. يعامل ركابه بلطف. أعتقد أنه سائق رائع!"
+  }
  },
  {
   "id": "g4e-u4-l5",
@@ -4061,7 +4136,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "Unusual Jobs",
+   "text": "A beekeeper works with bees. A chef cooks food for many people. Some jobs are unusual, but they are very useful. Everyone should respect every job.",
+   "meaning": "يعمل صانع العسل مع النحل. ويطبخ الطاهي الطعام لكثير من الناس. بعض الوظائف غير معتادة، لكنها مفيدة جداً. وعلى الجميع أن يحترموا كل عمل."
+  }
  },
  {
   "id": "g4e-u4-l6",
@@ -4158,7 +4238,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "Calling for Help",
+   "text": "Yasir calls the emergency number. \"I need an ambulance, please!\" he says. \"My father is sick.\" The operator says, \"Stay calm. Help is coming.\"",
+   "meaning": "يتصل ياسر بالرقم الطارئ. يقول: أحتاج إلى سيارة إسعاف من فضلك! أبي مريض. يقول المسؤول: ابق هادئاً، المساعدة في الطريق."
+  }
  },
  {
   "id": "g4e-u4-l7",
@@ -4235,7 +4320,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "My Father's Job",
+   "text": "My father is a farmer. He works on a farm every day. He gets up early to feed the animals. I think his job is very useful. I am proud of him.",
+   "meaning": "أبي مزارع. يعمل في المزرعة كل يوم. يستيقظ مبكراً ليطعم الحيوانات. أعتقد أن وظيفته مفيدة جداً. أنا فخور به."
+  }
  },
  {
   "id": "g4e-u4-l8",
@@ -4332,7 +4422,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "Asking About Jobs",
+   "text": "Sara asks her classmates, \"What does your father do?\" Ali says, \"He is an engineer.\" Mona says, \"My mother is a doctor.\" Sara writes the answers in a table.",
+   "meaning": "تسأل سارة زملاءها: ماذا يعمل والدك؟ يقول علي: إنه مهندس. وتقول منى: أمي طبيبة. تكتب سارة الإجابات في جدول."
+  }
  },
  {
   "id": "g4e-u4-l9",
@@ -4425,7 +4520,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "The Sound of Ew",
+   "text": "Dina has a new blue hat. She chews gum and blows a bubble. Her brother screws the lid on a jar. \"Ew!\" he says. \"That gum is too sticky!\"",
+   "meaning": "لدى دينا قبعة زرقاء جديدة. تمضغ العلكة وتنفخ فقاعة. يربط أخوها الغطاء على الجرة. يقول: إيوو! هذه العلكة لزجة جداً!"
+  }
  },
  {
   "id": "g4e-u4-l10",
@@ -4502,7 +4602,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Jobs Review",
+   "text": "Ahmed's uncle is a chef. He cooks food every day. Ahmed's aunt is a doctor. She treats patients. Ahmed says, \"They are both very helpful!\"",
+   "meaning": "عم أحمد طاهٍ. يطبخ الطعام كل يوم. وعمته طبيبة تعالج المرضى. يقول أحمد: كلاهما مفيد جداً!"
+  }
  },
  {
   "id": "g4e-u4-l11",
@@ -4575,7 +4680,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Jobs Test",
+   "text": "Noora studies for the jobs test. She reads each question twice. She knows that she is driving, not drive. She says, \"I am ready!\"",
+   "meaning": "تدرس نورة لاختبار الوظائف. تقرأ كل سؤال مرتين. تعرف أنها تقود، لا drive. تقول: أنا مستعدة!"
+  }
  },
  {
   "id": "g4e-u5-l1",
