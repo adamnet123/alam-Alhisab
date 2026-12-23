@@ -1,16 +1,16 @@
 [
  {
-  "id": "g4e-u1-l1",
-  "title": "Vocabulary: school subjects and places",
-  "titleAr": "المفردات: مواد المدرسة وأماكنها",
-  "bookPage": 15,
-  "unit": "New school",
+  "id": "g4e-u2-l1",
+  "title": "Vocabulary: food, drinks and containers",
+  "titleAr": "المفردات: الطعام والمشروبات والأوعية",
+  "bookPage": 37,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تنطق أسماء مواد المدرسة وأماكنها بالإنجليزية، وتفهم معناها بالعربية، وتستعملها في جملة بسيطة.",
+  "goal": "أن تسمّي الطعام والمشروبات بالإنجليزية، وتستعمل كلمات الأوعية مثل a bottle of وa glass of.",
   "steps": [
    {
-    "title": "أولاً: مواد المدرسة",
-    "text": "هذه كلمات نستعملها لنتكلم عن الدروس. استمع إلى الكلمة وكررها بصوت عالٍ، ولاحظ أن الاختصار P.E. يعني التربية البدنية.",
+    "title": "أولاً: الطعام والمشروبات",
+    "text": "هذه كلمات نستعملها في النزهة وفي المطبخ. انطقها بصوت عالٍ.",
     "table": {
      "headers": [
       "English",
@@ -18,332 +18,327 @@
      ],
      "rows": [
       [
-       "Maths",
-       "الرياضيات"
+       "fruit",
+       "فاكهة"
       ],
       [
-       "Science",
-       "العلوم"
+       "vegetables",
+       "خضروات"
       ],
       [
-       "Arabic",
-       "اللغة العربية"
+       "sandwiches",
+       "ساندويتشات"
       ],
       [
-       "Islamic Studies",
-       "التربية الإسلامية"
+       "cereal",
+       "حبوب الإفطار"
       ],
       [
-       "English",
-       "اللغة الإنجليزية"
+       "noodles",
+       "نودلز"
       ],
       [
-       "Social Studies",
-       "الدراسات الاجتماعية"
+       "milkshake",
+       "مشروب الحليب المخفوق"
       ],
       [
-       "P.E.",
-       "التربية البدنية"
+       "crisps",
+       "رقائق البطاطا"
       ],
       [
-       "ICT",
-       "تقنية المعلومات"
+       "cupcakes",
+       "كب كيك"
       ],
       [
-       "Art",
-       "الفن"
+       "salad",
+       "سلطة"
+      ],
+      [
+       "lemonade",
+       "عصير الليمون"
       ]
      ]
     }
    },
    {
-    "title": "ثانياً: أماكن في المدرسة",
-    "text": "هذه أماكن نجدها داخل المدرسة، وكل مكان له اسم خاص بالإنجليزية.",
+    "title": "ثانياً: الأوعية والكميات",
+    "text": "نقول a glass of milk أي كوب من الحليب، و a bottle of water أي زجاجة ماء. وتذكّر أن of تأتي بعد الوعاء دائماً.",
     "table": {
      "headers": [
-      "English",
-      "العربية"
+      "الوعاء",
+      "مثال"
      ],
      "rows": [
       [
-       "science lab",
-       "مختبر العلوم"
+       "a can of",
+       "a can of lemonade"
       ],
       [
-       "headteacher",
-       "مدير المدرسة"
+       "a bowl of",
+       "a bowl of soup"
       ],
       [
-       "school nurse",
-       "ممرضة المدرسة"
+       "a box of",
+       "a box of cereal"
+      ],
+      [
+       "a bag of",
+       "a bag of fruit"
       ]
      ]
     }
    },
    {
-    "title": "ثالثاً: كيف نسأل عن المادة؟",
-    "text": "نسأل بالجملة: What subject do you have now? أي: ما المادة التي عندك الآن؟ وللإجابة نقول: I have Science now. أي: عندي العلوم الآن."
+    "title": "ثالثاً: تمييز المشروب من الطعام",
+    "text": "المشروبات هي التي نشربها، مثل tea وcoffee وlemonade. أما cupcakes وcrisps فهي طعام نأكله."
    },
    {
-    "title": "رابعاً: تدرّب على الكلمات",
-    "text": "اقرأ الكلمات بصوت عالٍ، ثم أغلق الكتاب واكتب كل كلمة بالعربية من ذاكرتك. ثم راجع نفسك."
+    "title": "رابعاً: تدرّب",
+    "text": "اقرأ كل عبارة بصوت عالٍ، ثم قل ما الذي في العلبة أو الكوب."
    }
   ],
   "examples": [
    {
-    "question": "ما معنى Art؟",
-    "solution": "Art تعني الفن، وهي المادة التي نرسم فيها ونلوّن."
+    "question": "ما معنى a bowl of؟",
+    "solution": "تعني وعاءً من، مثل a bowl of soup أي وعاء من الحساء."
    },
    {
-    "question": "ما المادة التي تُستعمل فيها الأرقام والحساب؟",
-    "solution": "هي Maths، أي الرياضيات."
+    "question": "ما الذي نشربه: cereal أم tea؟",
+    "solution": "tea، لأنه مشروب."
    },
    {
-    "question": "أين نذهب إذا احتجنا إلى إسعاف؟",
-    "solution": "نذهب إلى school nurse، أي ممرضة المدرسة."
+    "question": "كيف نقول 'كوب من الحليب'؟",
+    "solution": "a glass of milk"
    }
   ],
   "practice": [
    {
-    "question": "ما معنى Art بالعربية؟",
-    "answer": "الفن"
+    "question": "ما معنى milkshake؟",
+    "answer": "مشروب الحليب المخفوق"
    },
    {
-    "question": "كيف نقول 'التربية البدنية' بالإنجليزية؟",
-    "answer": "P.E."
+    "question": "ما معنى bowl؟",
+    "answer": "وعاء"
    },
    {
-    "question": "ما الكلمة الإنجليزية لـ 'مختبر العلوم'؟",
-    "answer": "science lab"
+    "question": "أي كلمة مشروب؟ (cereal / tea / cupcake)",
+    "answer": "tea"
    },
    {
-    "question": "أي كلمة لا تنتمي للمواد: Maths، Art، Tuesday؟",
-    "answer": "Tuesday"
+    "question": "اكمل: a glass ___ milk",
+    "answer": "of"
    },
    {
-    "question": "من الشخص الذي يساعد الطلاب عندما يمرضون؟",
-    "answer": "school nurse"
+    "question": "اكمل: a box ___ cereal",
+    "answer": "of"
    }
   ],
   "mastery": {
    "passCount": 4,
    "outOf": 5,
-   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
  },
  {
-  "id": "g4e-u1-l3",
-  "title": "Grammar: days and times with on and at",
-  "titleAr": "القواعد: الأيام والأوقات مع on و at",
-  "bookPage": 18,
-  "unit": "New school",
+  "id": "g4e-u2-l3",
+  "title": "Grammar: there is, there are, and some, any, a little, a few",
+  "titleAr": "القواعد: there is وthere are وsome وany وa little وa few",
+  "bookPage": 40,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تستعمل on مع الأيام، وat مع الساعات، وتكتب جملة عن جدول حصصك.",
+  "goal": "أن تستعمل there is وthere are مع الأشياء المعدودة وغير المعدودة، وتكتب الجملة المنفية والسؤال.",
   "steps": [
    {
-    "title": "أولاً: on مع الأيام",
-    "text": "نستعمل on قبل اليوم. مثال: on Monday أي يوم الاثنين. وإذا كان الكلام عن كل أسبوع نضيف s إلى اليوم: on Mondays أي كل يوم اثنين.",
+    "title": "أولاً: there is وthere are",
+    "text": "نستعمل there is مع المفرد وغير المعدود، و there are مع الجمع. مثال: There is a cupcake. There are two apples.",
     "table": {
      "headers": [
-      "الجملة",
+      "الاستعمال",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "مفرد أو غير معدود",
+       "There is some milk."
+      ],
+      [
+       "جمع",
+       "There are three bananas."
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: النفي والسؤال",
+    "text": "في النفي نستعمل isn't أو aren't مع any. مثال: There aren't any cupcakes. وفي السؤال نبدأ بـ Is أو Are: Are there any sandwiches?"
+   },
+   {
+    "title": "ثالثاً: الكميات",
+    "text": "a little مع غير المعدود، وa few مع الجمع. مثال: a little water وa few eggs."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الفرق بين a little وa few؟",
+    "solution": "a little مع غير المعدود مثل water، وa few مع الجمع مثل eggs."
+   },
+   {
+    "question": "صحّح: There is three eggs.",
+    "solution": "There are three eggs."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: There ___ a cupcake on the plate.",
+    "answer": "is"
+   },
+   {
+    "question": "اكمل: There ___ two apples in the bag.",
+    "answer": "are"
+   },
+   {
+    "question": "اكمل: There aren't ___ cupcakes.",
+    "answer": "any"
+   },
+   {
+    "question": "صحّح: There is three eggs.",
+    "answer": "There are three eggs."
+   },
+   {
+    "question": "اكمل: There is ___ water in the bottle. (a little / a few)",
+    "answer": "a little"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u2-l4",
+  "title": "Vocabulary and grammar: shapes and positions",
+  "titleAr": "المفردات والقواعد: الأشكال والمواقع",
+  "bookPage": 41,
+  "unit": "Picnic time!",
+  "semester": 1,
+  "goal": "أن تصف الأشكال بالإنجليزية، وتستعمل كلمات الموقع مثل above وbelow وtop وbottom وup وdown.",
+  "steps": [
+   {
+    "title": "أولاً: الأشكال",
+    "text": "صف الشكل بكلمات مثل round وsquare وtriangular وrectangular.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "round",
+       "دائري"
+      ],
+      [
+       "square",
+       "مربع"
+      ],
+      [
+       "triangular",
+       "مثلث الشكل"
+      ],
+      [
+       "rectangular",
+       "مستطيل الشكل"
+      ],
+      [
+       "large",
+       "كبير"
+      ],
+      [
+       "small",
+       "صغير"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: الموقع",
+    "text": "above أي فوق، وbelow أي تحت، وtop أعلى الشيء، وbottom أسفله. وup للصعود وdown للنزول.",
+    "table": {
+     "headers": [
+      "الكلمة",
       "المعنى"
      ],
      "rows": [
       [
-       "We have Art on Wednesday.",
-       "عندنا الفن يوم الأربعاء."
+       "above",
+       "فوق"
       ],
       [
-       "We have Science on Sundays.",
-       "عندنا العلوم كل يوم أحد."
+       "below",
+       "تحت"
+      ],
+      [
+       "top",
+       "الأعلى"
+      ],
+      [
+       "bottom",
+       "الأسفل"
       ]
      ]
     }
    },
    {
-    "title": "ثانياً: at مع الوقت",
-    "text": "نستعمل at قبل الساعة. مثال: at eight o'clock أي الساعة الثامنة. وربع الساعة نقول quarter past، ونصفها half past.",
-    "table": {
-     "headers": [
-      "الوقت",
-      "الكتابة بالإنجليزية"
-     ],
-     "rows": [
-      [
-       "8:00",
-       "at eight o'clock"
-      ],
-      [
-       "9:15",
-       "at quarter past nine"
-      ],
-      [
-       "10:30",
-       "at half past ten"
-      ]
-     ]
-    }
-   },
-   {
-    "title": "ثالثاً: ركّب الجملة",
-    "text": "الترتيب هو: الفاعل + have + المادة + on + اليوم + at + الوقت. مثال: We have Maths on Tuesdays at quarter past eleven."
-   },
-   {
-    "title": "رابعاً: تنبيه",
-    "text": "لا نقول on eight ولا at Sunday. on للأيام، و at للساعات."
+    "title": "ثالثاً: جملة وصف",
+    "text": "مثال: The plate is round and it is on the top shelf."
    }
   ],
   "examples": [
    {
-    "question": "اكمل: We have ICT ___ Mondays.",
-    "solution": "on، لأن قبل الأيام نستعمل on."
-   },
-   {
-    "question": "اكمل: The bell rings ___ half past seven.",
-    "solution": "at، لأن قبل الوقت نستعمل at."
-   },
-   {
-    "question": "كوّن جملة عن حصة الفن يوم الخميس الساعة تسعة.",
-    "solution": "We have Art on Thursdays at nine o'clock."
+    "question": "ما معنى triangular؟",
+    "solution": "مثلث الشكل."
    }
   ],
   "practice": [
    {
-    "question": "اكمل: We have Art ___ Wednesday.",
-    "answer": "on"
+    "question": "ما معنى triangular؟",
+    "answer": "مثلث الشكل"
    },
    {
-    "question": "اكمل: The first lesson starts ___ eight o'clock.",
-    "answer": "at"
+    "question": "أي كلمة تعني 'الأسفل'؟ (top / bottom)",
+    "answer": "bottom"
    },
    {
-    "question": "صحّح الجملة: We have English at Sunday.",
-    "answer": "We have English on Sunday."
+    "question": "ما عكس up؟",
+    "answer": "down"
    },
    {
-    "question": "اكتب الوقت 9:15 بالإنجليزية.",
-    "answer": "at quarter past nine"
+    "question": "أي شكل له أربعة أضلاع متساوية؟ (round / square)",
+    "answer": "square"
    },
    {
-    "question": "ترجم: عندنا الرياضيات يوم الثلاثاء.",
-    "answer": "We have Maths on Tuesday."
+    "question": "أي شكل لا يملك زوايا؟ (triangular / round)",
+    "answer": "round"
    }
   ],
   "mastery": {
    "passCount": 4,
    "outOf": 5,
-   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
  },
  {
-  "id": "g4e-u1-l4",
-  "title": "Vocabulary and grammar: adverbs of frequency",
-  "titleAr": "المفردات والقواعد: ظروف التكرار",
-  "bookPage": 19,
-  "unit": "New school",
+  "id": "g4e-u2-l5",
+  "title": "Culture: food around the world",
+  "titleAr": "ثقافة: الطعام حول العالم",
+  "bookPage": 42,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تستعمل always وoften وsometimes وnever، وتضعها في المكان الصحيح داخل الجملة.",
+  "goal": "أن تقرأ عن أطعمة من بلدان مختلفة، وتفهم الفكرة الرئيسية، وتكتب عن طعام من بلدك.",
   "steps": [
    {
-    "title": "أولاً: ما هي ظروف التكرار؟",
-    "text": "هي كلمات تخبرنا كم مرة يحدث الشيء. من الأكثر إلى الأقل: always دائماً، often غالباً، sometimes أحياناً، never أبداً.",
-    "table": {
-     "headers": [
-      "الكلمة",
-      "المعنى",
-      "التكرار التقريبي"
-     ],
-     "rows": [
-      [
-       "always",
-       "دائماً",
-       "١٠٠٪"
-      ],
-      [
-       "often",
-       "غالباً",
-       "كثيراً"
-      ],
-      [
-       "sometimes",
-       "أحياناً",
-       "قليلاً"
-      ],
-      [
-       "never",
-       "أبداً",
-       "٠٪"
-      ]
-     ]
-    }
-   },
-   {
-    "title": "ثانياً: مكان الكلمة في الجملة",
-    "text": "نضع الكلمة قبل الفعل العادي. مثال: I always walk to school. أما مع الفعل to be فنضعها بعده: I am always on time."
-   },
-   {
-    "title": "ثالثاً: الجمل المنفية والمثبتة",
-    "text": "مع never لا نستعمل not. نقول: She never comes late. ولا نقول: She doesn't never come late."
-   },
-   {
-    "title": "رابعاً: الترتيب الصحيح",
-    "text": "اسأل نفسك: أين مكان الكلمة؟ قبل الفعل أو بعد to be. ثم اكتب الجملة مرتبة."
-   }
-  ],
-  "examples": [
-   {
-    "question": "رتّب: I / always / go / to school.",
-    "solution": "I always go to school."
-   },
-   {
-    "question": "ضع often في الجملة: She plays tennis.",
-    "solution": "She often plays tennis."
-   },
-   {
-    "question": "ضع sometimes في الجملة: We are late.",
-    "solution": "We are sometimes late."
-   }
-  ],
-  "practice": [
-   {
-    "question": "رتّب: they / sometimes / read / books.",
-    "answer": "They sometimes read books."
-   },
-   {
-    "question": "ترجم كلمة 'أبداً' إلى الإنجليزية.",
-    "answer": "never"
-   },
-   {
-    "question": "ضع always في الجملة: He is on time.",
-    "answer": "He is always on time."
-   },
-   {
-    "question": "صحّح الجملة: She doesn't never come late.",
-    "answer": "She never comes late."
-   },
-   {
-    "question": "ضع often في الجملة: I play football.",
-    "answer": "I often play football."
-   }
-  ],
-  "mastery": {
-   "passCount": 4,
-   "outOf": 5,
-   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
-  }
- },
- {
-  "id": "g4e-u1-l5",
-  "title": "Culture: unusual schools around the world",
-  "titleAr": "ثقافة: مدارس غير عادية حول العالم",
-  "bookPage": 20,
-  "unit": "New school",
-  "semester": 1,
-  "goal": "أن تقرأ عن مدارس مختلفة حول العالم، وتفهم الفكرة الرئيسية، وتصف مدرسة تخيلية بجملتين.",
-  "steps": [
-   {
-    "title": "أولاً: ما الفكرة؟",
-    "text": "المدارس تختلف من بلد إلى بلد. بعضها له جدران وفصول مغلقة، وبعضها مفتوح في الهواء، وبعضها يستعمل أدوات غير معتادة. الفكرة الرئيسية هي أن المدرسة يمكن أن تكون مختلفة ومفيدة في الوقت نفسه."
+    "title": "أولاً: الفكرة",
+    "text": "لكل بلد أطعمة تشتهر بها، وهذه الأطعمة تعكس موارد البلد وعاداته. الفكرة الرئيسية أن الطعام جزء من ثقافة كل شعب."
    },
    {
     "title": "ثانياً: كلمات مفتاحية",
@@ -355,67 +350,59 @@
      ],
      "rows": [
       [
-       "unusual",
-       "غير معتاد"
+       "famous",
+       "مشهور"
       ],
       [
-       "outdoor",
-       "في الهواء الطلق"
+       "grow",
+       "ينمو / يُزرع"
       ],
       [
-       "classroom",
-       "الفصل الدراسي"
+       "dish",
+       "طبق (أكلة)"
       ],
       [
-       "build",
-       "يبني"
+       "special",
+       "خاص"
       ]
      ]
     }
    },
    {
-    "title": "ثالثاً: اقرأ وابحث عن الفكرة",
-    "text": "اقرأ الفقرة مرة واحدة لتفهم الفكرة العامة، ثم مرة ثانية لتجد مثالاً واحداً عن مدرسة مختلفة. لا تحاول ترجمة كل كلمة."
+    "title": "ثالثاً: مثال",
+    "text": "Dates grow on palm trees in Oman. They are famous and special. أي: التمر ينمو على النخل في عُمان، وهو مشهور وخاص."
    },
    {
-    "title": "رابعاً: صف مدرستك",
-    "text": "اكتب جملتين عن مدرسة تحب أن تدرس فيها. مثال: My dream school has a big garden. We learn outdoors every day."
+    "title": "رابعاً: اكتب",
+    "text": "اختر طعاماً من بلدك واكتب جملتين عنه. مثال: Harees is a special dish in Oman. We eat it on Eid."
    }
   ],
   "examples": [
    {
-    "question": "ما معنى unusual؟",
-    "solution": "تعني غير معتاد، أي شيء مختلف عما نراه عادة."
-   },
-   {
-    "question": "كيف نكتب جملة عن فصل في الهواء الطلق؟",
-    "solution": "We learn in an outdoor classroom."
-   },
-   {
-    "question": "ما الكلمة التي تعني 'يبني'؟",
-    "solution": "build"
+    "question": "ما معنى famous؟",
+    "solution": "مشهور، أي معروف عند كثير من الناس."
    }
   ],
   "practice": [
    {
-    "question": "ما معنى outdoor بالعربية؟",
-    "answer": "في الهواء الطلق"
+    "question": "أين ينمو التمر؟ (trees / fish)",
+    "answer": "trees"
    },
    {
-    "question": "ما الكلمة الإنجليزية لـ 'الفصل الدراسي'؟",
-    "answer": "classroom"
+    "question": "أي بلد يشتهر بالمعكرونة؟ (Italy / Japan)",
+    "answer": "Italy"
    },
    {
-    "question": "ما معنى unusual؟",
-    "answer": "غير معتاد"
+    "question": "ترجم كلمة 'خبز' إلى الإنجليزية.",
+    "answer": "bread"
    },
    {
-    "question": "اختر الجملة الصحيحة: (a) My school is big and bright. (b) School big bright my.",
-    "answer": "a"
+    "question": "ما معنى special؟",
+    "answer": "خاص"
    },
    {
-    "question": "ما الكلمة الإنجليزية لـ 'يبني'؟",
-    "answer": "build"
+    "question": "ما معنى grow؟",
+    "answer": "ينمو"
    }
   ],
   "mastery": {
@@ -425,21 +412,25 @@
   }
  },
  {
-  "id": "g4e-u1-l6",
-  "title": "English in action: making arrangements",
-  "titleAr": "الإنجليزية في العمل: ترتيب المواعيد",
-  "bookPage": 21,
-  "unit": "New school",
+  "id": "g4e-u2-l6",
+  "title": "English in action: shopping for food",
+  "titleAr": "الإنجليزية في العمل: التسوق للطعام",
+  "bookPage": 43,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تقترح موعداً وتقبله أو ترفضه بأدب، وتقول وقت اللقاء والمكان.",
+  "goal": "أن تطلب كمية من الطعام بأدب، وتسأل عن المكان والسعر، وتجيب عن السؤال.",
   "steps": [
    {
-    "title": "أولاً: كيف نقترح؟",
-    "text": "نقول: Would you like to...? أو Do you want to...? ثم نكمل بالفعل. مثال: Would you like to go to the park?"
+    "title": "أولاً: كيف نطلب؟",
+    "text": "نقول: Can I have ... , please? ثم نذكر الكمية والشيء. مثال: Can I have two bananas, please?"
    },
    {
-    "title": "ثانياً: كيف نقبل؟",
-    "text": "نقول: Yes, that sounds great! أو Sounds good! لنقبل. وإذا لم نستطع نقول: Sorry, I can't. ثم نعطي سبباً.",
+    "title": "ثانياً: كيف نسأل عن المكان؟",
+    "text": "نقول: Excuse me, where is the milk? وتكون الإجابة: It's on the top shelf."
+   },
+   {
+    "title": "ثالثاً: كيف نسأل عن السعر؟",
+    "text": "نقول: How much is it? والإجابة مثل: It's two riyals.",
     "table": {
      "headers": [
       "الموقف",
@@ -447,63 +438,131 @@
      ],
      "rows": [
       [
-       "نقبل",
-       "Yes, that sounds great!"
+       "نطلب",
+       "Can I have three oranges, please?"
       ],
       [
-       "نرفض بأدب",
-       "Sorry, I can't. I have a class."
+       "نسأل عن المكان",
+       "Excuse me, where is the bread?"
       ],
       [
-       "نسأل عن الوقت",
-       "What time shall we meet?"
+       "نسأل عن السعر",
+       "How much is it?"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ترجم: كم السعر؟",
+    "solution": "How much is it?"
+   },
+   {
+    "question": "ماذا نقول قبل سؤال الموقع؟",
+    "solution": "Excuse me"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: Can I have three oranges, ___?",
+    "answer": "please"
+   },
+   {
+    "question": "اكمل: Excuse me, ___ is the bread? (where / how)",
+    "answer": "where"
+   },
+   {
+    "question": "أجب: Where is the milk? (It's on the ___ shelf.)",
+    "answer": "top"
+   },
+   {
+    "question": "ترجم: كم السعر؟",
+    "answer": "How much is it?"
+   },
+   {
+    "question": "اكمل: Can I have ___ bananas, please? (a / two)",
+    "answer": "two"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u2-l7",
+  "title": "Skills: reading and writing a simple recipe",
+  "titleAr": "المهارات: قراءة وكتابة وصفة بسيطة",
+  "bookPage": 44,
+  "unit": "Picnic time!",
+  "semester": 1,
+  "goal": "أن تقرأ وصفة بسيطة، وتفهم أفعال التعليمات مثل Mix وAdd، وتكتب خطوة واحدة من وصفة.",
+  "steps": [
+   {
+    "title": "أولاً: أجزاء الوصفة",
+    "text": "الوصفة فيها قائمة المكونات أولاً، ثم خطوات مرقمة. المكونات تكتب بالكميات، والخطوات تبدأ بفعل أمر."
+   },
+   {
+    "title": "ثانياً: أفعال الوصفة",
+    "text": "أهم الأفعال: Mix أي اخلط، وAdd أي أضف، وStir أي قلّب، وBake أي اخبز.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "mix",
+       "اخلط"
+      ],
+      [
+       "add",
+       "أضف"
+      ],
+      [
+       "stir",
+       "قلّب"
+      ],
+      [
+       "bake",
+       "اخبز"
       ]
      ]
     }
    },
    {
-    "title": "ثالثاً: كيف نحدد المكان والوقت؟",
-    "text": "نقول: Let's meet at nine o'clock at the school gate. أي: لنلتقِ الساعة التاسعة عند بوابة المدرسة."
-   },
-   {
-    "title": "رابعاً: حوار قصير",
-    "text": "A: Would you like to visit the library on Friday? B: Yes, that sounds great! What time? A: Let's meet at ten o'clock."
+    "title": "ثالثاً: اكتب خطوة",
+    "text": "مثال: Add two eggs and mix well. أي: أضف بيضتين واخلط جيداً."
    }
   ],
   "examples": [
    {
-    "question": "ترجم: هل تريد أن تذهب إلى الحديقة؟",
-    "solution": "Would you like to go to the park?"
-   },
-   {
-    "question": "كيف نقبل الدعوة؟",
-    "solution": "Yes, that sounds great!"
-   },
-   {
-    "question": "ماذا نقول لنحدد الوقت؟",
-    "solution": "What time shall we meet?"
+    "question": "ما الذي نكتبه أولاً في الوصفة؟",
+    "solution": "قائمة المكونات (ingredients)."
    }
   ],
   "practice": [
    {
-    "question": "اكمل: Would you like to ___ the park? (go / goes)",
-    "answer": "go"
+    "question": "أي كلمة فعل في الوصفة؟ (Milk / Mix)",
+    "answer": "Mix"
    },
    {
-    "question": "ما العبارة التي نقبل بها؟ (Sorry, I can't / Sounds good!)",
-    "answer": "Sounds good!"
+    "question": "ماذا نكتب أولاً في الوصفة؟ (ingredients / steps)",
+    "answer": "ingredients"
    },
    {
-    "question": "اكمل: Let's meet ___ nine o'clock. (at / on)",
-    "answer": "at"
+    "question": "ترجم: يخلط",
+    "answer": "mix"
    },
    {
-    "question": "ما الكلمة الناقصة؟ Sorry, I ___. I have a class. (can't / cans)",
-    "answer": "can't"
+    "question": "صحّح: Add the sugar and mixes.",
+    "answer": "Add the sugar and mix."
    },
    {
-    "question": "ترجم: لنلتقِ عند بوابة المدرسة.",
-    "answer": "Let's meet at the school gate."
+    "question": "ترجم: أضف الماء",
+    "answer": "Add the water."
    }
   ],
   "mastery": {
@@ -513,81 +572,25 @@
   }
  },
  {
-  "id": "g4e-u1-l7",
-  "title": "Skills: reading a diary and writing a description",
-  "titleAr": "المهارات: قراءة مفكرة وكتابة وصف",
-  "bookPage": 22,
-  "unit": "New school",
+  "id": "g4e-u2-l9",
+  "title": "Phonics: oa, o-e and ow",
+  "titleAr": "الأصوات: oa وo-e وow",
+  "bookPage": 46,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تقرأ جدولاً يومياً (مفكرة) وتفهم منه الأيام والحصص، وتكتب وصفاً قصيراً لمدرستك.",
+  "goal": "أن تميّز الأصوات المكتوبة بـ oa وo-e وow، وتجد كلمات لها الصوت نفسه.",
   "steps": [
    {
-    "title": "أولاً: ما هي المفكرة؟",
-    "text": "المفكرة تخبرنا بما نفعل في كل يوم. نقرأ اليوم أولاً، ثم الوقت، ثم المادة."
+    "title": "أولاً: oa",
+    "text": "في كلمات مثل boat وgoat وroad يُنطق oa بصوت 'أو' ممدودة."
    },
    {
-    "title": "ثانياً: الوصف",
-    "text": "الوصف يخبر القارئ عن شيء بالتفصيل. ابدأ بجملة تعريف، ثم أضف جملتين عن التفاصيل. مثال: My school is big. It has a library and a science lab. I like the garden."
+    "title": "ثانياً: o-e",
+    "text": "في كلمات مثل rope وnote تنطق o بصوت 'أو' وتكون e صامتة في النهاية."
    },
    {
-    "title": "ثالثاً: ترتيب الأفكار",
-    "text": "اكتب الأشياء التي تريد وصفها أولاً، ثم اكتب جملة لكل شيء، ثم راجع الأخطاء الإملائية."
-   }
-  ],
-  "examples": [
-   {
-    "question": "في المفكرة: Monday / Science / 9:00. ماذا تعني؟",
-    "solution": "يوم الاثنين الساعة التاسعة حصة العلوم."
-   },
-   {
-    "question": "أي جملة مناسبة لبداية وصف؟",
-    "solution": "My school is big and bright."
-   }
-  ],
-  "practice": [
-   {
-    "question": "أي جملة هي الأفضل لبداية الوصف؟ (a) My school is big. (b) Big school.",
-    "answer": "a"
-   },
-   {
-    "question": "ما الكلمة المناسبة؟ My school ___ a library. (has / have)",
-    "answer": "has"
-   },
-   {
-    "question": "ماذا تعني: Art / Thursday / 11:00؟",
-    "answer": "حصة الفن يوم الخميس الساعة الحادية عشرة"
-   },
-   {
-    "question": "ما الجملة الأصح؟ (a) It have a garden. (b) It has a garden.",
-    "answer": "b"
-   },
-   {
-    "question": "رتّب: a / library / has / our / school.",
-    "answer": "Our school has a library."
-   }
-  ],
-  "mastery": {
-   "passCount": 4,
-   "outOf": 5,
-   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
-  }
- },
- {
-  "id": "g4e-u1-l9",
-  "title": "Phonics: the y sound",
-  "titleAr": "الأصوات: صوت y",
-  "bookPage": 24,
-  "unit": "New school",
-  "semester": 1,
-  "goal": "أن تنطق الحرف y في نهاية الكلمات القصيرة بصوت 'اي'، وتميز بينه وبين y في آخر الكلمات الطويلة.",
-  "steps": [
-   {
-    "title": "أولاً: y في نهاية الكلمة القصيرة",
-    "text": "في كلمات مثل my وfly وsky وtry، يُنطق y بصوت قريب من 'اي'. مثال: my تُنطق 'ماي'."
-   },
-   {
-    "title": "ثانياً: y في الكلمات الطويلة",
-    "text": "في كلمات مثل happy وfunny، يُنطق y بصوت 'ي' قصيرة. مثال: happy تُنطق 'هابي'.",
+    "title": "ثالثاً: ow",
+    "text": "في كلمات مثل snow وblow تنطق ow بصوت 'أو' أيضاً.",
     "table": {
      "headers": [
       "الكلمة",
@@ -595,51 +598,47 @@
      ],
      "rows": [
       [
-       "my",
-       "اي"
+       "boat",
+       "أو"
       ],
       [
-       "fly",
-       "فلاي"
+       "rope",
+       "أو"
       ],
       [
-       "happy",
-       "هابي"
+       "snow",
+       "أو"
       ]
      ]
     }
-   },
-   {
-    "title": "ثالثاً: تدرّب",
-    "text": "اقرأ الكلمات بصوت عالٍ، وانتبه إلى أن الكلمة القصيرة تنتهي بـ 'اي' والكلمة الطويلة تنتهي بـ 'ي'."
    }
   ],
   "examples": [
    {
-    "question": "ما الكلمة التي تشبه fly في صوت آخرها؟",
-    "solution": "try، لأن الكلمتين تنتهيان بالصوت نفسه."
+    "question": "ما الكلمة التي تشبه boat؟",
+    "solution": "goat، لأن الصوت نفسه في آخرها."
    }
   ],
   "practice": [
    {
-    "question": "أي كلمة تنتهي بصوت y مثل 'my'؟ (sky / happy)",
-    "answer": "sky"
+    "question": "أي كلمة تشبه boat؟ (goat / cat)",
+    "answer": "goat"
    },
    {
-    "question": "أي كلمة تشبه في صوت آخرها 'fly'؟ (cry / cup)",
-    "answer": "cry"
+    "question": "أي كلمة تشبه snow في الصوت؟ (blow / cow)",
+    "answer": "blow"
    },
    {
-    "question": "في كلمة 'happy' كيف يُنطق y؟ (اي / ي)",
-    "answer": "ي"
+    "question": "أي كلمة تحتوي على o-e؟ (rope / rod)",
+    "answer": "rope"
    },
    {
-    "question": "اقرأ: by",
-    "answer": "باي"
+    "question": "أي كلمة تحتوي على oa؟ (road / rood)",
+    "answer": "road"
    },
    {
-    "question": "أي كلمة تنتهي بصوت 'ي' قصير؟ (try / funny)",
-    "answer": "funny"
+    "question": "أي كلمة تشبه coat في القافية؟ (note / cat)",
+    "answer": "note"
    }
   ],
   "mastery": {
@@ -649,53 +648,53 @@
   }
  },
  {
-  "id": "g4e-u1-l10",
-  "title": "Review: New school",
-  "titleAr": "مراجعة: مدرسة جديدة",
-  "bookPage": 25,
-  "unit": "New school",
+  "id": "g4e-u2-l10",
+  "title": "Review: Picnic time!",
+  "titleAr": "مراجعة: وقت النزهة!",
+  "bookPage": 47,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تراجع مواد المدرسة، واستعمال on وat، وظروف التكرار، والتعبيرات المستعملة في ترتيب المواعيد.",
+  "goal": "أن تراجع الطعام والمشروبات، وthere is وthere are، والأشكال والمواقع، والتعليمات في الوصفة.",
   "steps": [
    {
     "title": "أولاً: راجع المفردات",
-    "text": "تذكر أسماء المواد وأماكن المدرسة، مثل Maths وScience وschool nurse."
+    "text": "تذكر أسماء الطعام والأوعية، مثل a bag of fruit وa glass of milk."
    },
    {
     "title": "ثانياً: راجع القواعد",
-    "text": "on مع الأيام، وat مع الساعات، وalways وoften وsometimes وnever قبل الفعل العادي أو بعد to be."
+    "text": "there is للمفرد وغير المعدود، وthere are للجمع، وany مع النفي."
    },
    {
-    "title": "ثالثاً: راجع التعبيرات",
-    "text": "Would you like to...؟ وSounds good! وLet's meet at..."
+    "title": "ثالثاً: راجع التعليمات",
+    "text": "Mix وAdd وStir، وtop وbottom وabove وbelow."
    }
   ],
   "examples": [
    {
-    "question": "راجع: on أم at مع 'Tuesday'؟",
-    "solution": "on، لأنها يوم."
+    "question": "راجع: هل هي there is أم there are؟ (There ___ two sandwiches.)",
+    "solution": "there are"
    }
   ],
   "practice": [
    {
-    "question": "اكمل: We have Science ___ Tuesday ___ ten o'clock.",
-    "answer": "on / at"
+    "question": "اكمل: There ___ two sandwiches.",
+    "answer": "are"
    },
    {
-    "question": "رتّب: she / never / late / is.",
-    "answer": "She is never late."
+    "question": "أي كلمة غير معدودة؟ (apple / milk)",
+    "answer": "milk"
    },
    {
-    "question": "ما معنى science lab؟",
-    "answer": "مختبر العلوم"
+    "question": "ترجم: فوق",
+    "answer": "above"
    },
    {
-    "question": "ما المادة التي تعني Art؟",
-    "answer": "الفن"
+    "question": "اكمل: Add the eggs and ___. (mix / mixes)",
+    "answer": "mix"
    },
    {
-    "question": "اكمل: Would you like to ___ the library? (go / goes)",
-    "answer": "go"
+    "question": "أي شكل له ثلاثة أضلاع؟ (square / triangular)",
+    "answer": "triangular"
    }
   ],
   "mastery": {
@@ -705,49 +704,49 @@
   }
  },
  {
-  "id": "g4e-u1-l11",
+  "id": "g4e-u2-l11",
   "title": "Get ready for the unit test",
-  "titleAr": "استعد لاختبار الوحدة",
-  "bookPage": 26,
-  "unit": "New school",
+  "titleAr": "استعد لاختبار وحدة النزهة",
+  "bookPage": 48,
+  "unit": "Picnic time!",
   "semester": 1,
-  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة، وتراجع كل ما تعلمته في الوحدة الأولى.",
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة الثانية.",
   "steps": [
    {
     "title": "أولاً: قبل الاختبار",
-    "text": "راجع المفردات أولاً، ثم القواعد، ثم اقرأ كل سؤال مرتين قبل الإجابة."
+    "text": "راجع المفردات والقواعد، ثم اقرأ كل سؤال مرتين قبل الإجابة."
    },
    {
     "title": "ثانياً: استراتيجية",
-    "text": "إذا لم تعرف كلمة، استبعد الخيارات الخاطئة أولاً، ثم اختر من الباقي."
+    "text": "استبعد الخيارات الخاطئة أولاً، ثم اختر من الباقي."
    }
   ],
   "examples": [
    {
-    "question": "أي كلمة ليست مادة؟ (Maths / headteacher / Art)",
-    "solution": "headteacher، لأنها مكان أو شخص وليست مادة."
+    "question": "ما معنى كلمة bowl؟ ",
+    "solution": "وعاء، ليست زجاجة."
    }
   ],
   "practice": [
    {
-    "question": "أي كلمة ليست مادة؟ (Maths / headteacher / Art)",
-    "answer": "headteacher"
+    "question": "أي كلمة تعني 'وعاء'؟ (bowl / bottle)",
+    "answer": "bowl"
    },
    {
-    "question": "اكمل: We have Art ___ Thursday.",
-    "answer": "on"
+    "question": "اكمل: a bag ___ fruit",
+    "answer": "of"
    },
    {
-    "question": "اختر الأصح: (a) She never is late. (b) She is never late.",
-    "answer": "b"
+    "question": "أي جملة صحيحة؟ (a) There are some cupcakes. (b) There is some cupcakes.",
+    "answer": "a"
    },
    {
-    "question": "ماذا نقول لنقبل الدعوة؟ (Sorry, I can't / Sounds good!)",
-    "answer": "Sounds good!"
+    "question": "ما عكس top؟ (bottom / middle)",
+    "answer": "bottom"
    },
    {
-    "question": "ما المعنى العربي لـ 'sometimes'؟",
-    "answer": "أحياناً"
+    "question": "اكمل: Excuse me, ___ are the cupcakes? (where / how)",
+    "answer": "where"
    }
   ],
   "mastery": {
