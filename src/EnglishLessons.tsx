@@ -6,7 +6,7 @@ type Step = { title: string; text: string; table?: { headers: string[]; rows: st
 type Example = { question: string; solution: string };
 type Practice = { question: string; answer: string };
 type Lesson = {
-  id: string; title: string; titleAr: string; bookPage: number; unit: string; semester: number; goal: string;
+  id: string; title: string; titleAr: string; symbol?: string; bookPage: number; unit: string; semester: number; goal: string;
   steps: Step[]; examples: Example[]; practice: Practice[];
   methods?: { name: string; steps: Step[] }[];
   mastery: { passCount: number; outOf: number; onFail: string };
@@ -66,7 +66,7 @@ export default function EnglishLessons() {
                       return (
                         <button key={l.id} onClick={() => setOpenId(l.id)}>
                           <span>{toAr(LESSONS.indexOf(l) + 1)}</span>
-                          <b>{l.titleAr}</b>
+                          <b>{l.symbol ? `${l.symbol} ` : ''}{l.titleAr}</b>
                           <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
                           <ChevronLeft size={17} />
                         </button>
@@ -117,7 +117,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
       <section className="page-card">
         <button className="soft-btn" onClick={onBack}><ChevronLeft size={16} /> رجوع إلى الدروس</button>
         <div className="eyebrow">الوحدة: {lesson.unit} · ص {toAr(lesson.bookPage)} في الكتاب</div>
-        <h1>{lesson.titleAr}</h1>
+        <h1>{lesson.symbol ? `${lesson.symbol} ` : ''}{lesson.titleAr}</h1>
         <p className="lead"><b>الهدف:</b> {lesson.goal}</p>
         {lesson.methods && lesson.methods.length > 0 && (
           <div className="help-row" style={{ flexWrap: 'wrap' }}>
