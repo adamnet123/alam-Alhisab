@@ -69,6 +69,8 @@ const SEMESTER_NAME: Record<number, string> = { 1: 'الفصل الدراسي ا
 const PART_OF: Record<string, number> = Object.fromEntries(
   (index.lessons as { id: string; part: number }[]).map(l => [l.id, l.part]),
 );
+// دروس لها صورة ملصق مُنشأة (الباقي يظهر بالرمز)
+const SAMPLE_ART = new Set(['g4m-01', 'g4m-02', 'g4m-03', 'g4m-04', 'g4m-05']);
 // رمز يميّز كل درس (يظهر أمام عنوانه)
 const SYMBOL: Record<string, string> = {
   'g4m-01': '🔢', 'g4m-02': '⚖️', 'g4m-03': '🔟', 'g4m-04': '➕', 'g4m-05': '➖',
@@ -160,7 +162,7 @@ export default function LessonPlayer() {
             return (
               <button key={l.id} onClick={() => setOpenId(l.id)}>
                 <span>{toAr(i + 1)}</span>
-                <b>{SYMBOL[l.id] ?? ''} {l.title}</b>
+                <b>{SAMPLE_ART.has(l.id) ? <img src={`./lessons/${l.id}.png`} alt="" width={36} height={36} style={{ verticalAlign: 'middle', marginInlineEnd: 6 }} /> : (SYMBOL[l.id] ?? '') + ' '}{l.title}</b>
                 <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
                 <ChevronLeft size={17} />
               </button>
