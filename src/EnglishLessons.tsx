@@ -13,6 +13,7 @@ type Lesson = {
 };
 
 const LESSONS: Lesson[] = data as Lesson[];
+const SEMESTER_NAME: Record<number, string> = { 1: 'الفصل الدراسي الأول', 2: 'الفصل الدراسي الثاني' };
 const PROGRESS_KEY = 'sara-english-progress-v1';
 type Progress = Record<string, { passed: boolean; best: number }>;
 
@@ -50,19 +51,33 @@ export default function EnglishLessons() {
         <div className="eyebrow">الصف الرابع · الإنجليزية</div>
         <h1>دروس الإنجليزية</h1>
         <p className="lead">اختر الدرس، واتبع الخطوات بالترتيب، ثم حل التمارين. تحتاج إلى الإجابة الصحيحة في أغلب التمارين لتتقدم.</p>
-        <div className="library-list">
-          {LESSONS.map((l, i) => {
-            const done = progress[l.id]?.passed;
-            return (
-              <button key={l.id} onClick={() => setOpenId(l.id)}>
-                <span>{toAr(i + 1)}</span>
-                <b>{l.titleAr}</b>
-                <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
-                <ChevronLeft size={17} />
-              </button>
-            );
-          })}
-        </div>
+        {[1, 2].map(sem => {
+          const semLessons = LESSONS.filter(l => l.semester === sem);
+          const units = [...new Set(semLessons.map(l => l.unit))];
+          return (
+            <div key={sem}>
+              <h2 style={{ marginTop: 18 }}>{SEMESTER_NAME[sem]}</h2>
+              {units.map(unit => (
+                <div key={unit}>
+                  <h3 style={{ fontSize: 16, marginTop: 12 }}>الوحدة: {unit}</h3>
+                  <div className="library-list">
+                    {semLessons.filter(l => l.unit === unit).map(l => {
+                      const done = progress[l.id]?.passed;
+                      return (
+                        <button key={l.id} onClick={() => setOpenId(l.id)}>
+                          <span>{toAr(LESSONS.indexOf(l) + 1)}</span>
+                          <b>{l.titleAr}</b>
+                          <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
+                          <ChevronLeft size={17} />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
+            </div>
+          );
+        })}
       </section>
     );
   }
