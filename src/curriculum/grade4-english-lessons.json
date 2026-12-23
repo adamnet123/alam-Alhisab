@@ -4806,7 +4806,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "My Hobbies",
+   "text": "I like going fishing with my dad. My sister likes building robots. My brother plays chess every day. We all enjoy our hobbies!",
+   "meaning": "أحب الذهاب للصيد مع أبي. تحب أختي بناء الروبوتات. يلعب أخي الشطرنج كل يوم. نحن جميعاً نستمتع بهواياتنا!"
+  }
  },
  {
   "id": "g4e-u5-l2",
@@ -4907,7 +4912,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "The Lost Bird",
+   "text": "Bo finds a baby bird on the ground. He climbs a tree to find its nest. \"Here you are, little bird!\" he says. The bird flies back home. Bo smiles.",
+   "meaning": "يجد بو عصفوراً صغيراً على الأرض. يتسلق شجرة ليجد عشه. يقول: ها أنت يا عصفوري الصغير! يطير العصفور عائداً إلى بيته. يبتسم بو."
+  }
  },
  {
   "id": "g4e-u5-l3",
@@ -5000,7 +5010,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "Can You Swim?",
+   "text": "Hamad asks his friend, \"Can you swim?\" \"Yes, I can,\" says Noora. \"I can swim very well, but I can't sing well.\" Hamad laughs and says, \"Let's swim together!\"",
+   "meaning": "يسأل حمد صديقته: هل تستطيعين السباحة؟ تقول نورة: نعم أستطيع. أسبح جيداً جداً، لكنني لا أستطيع الغناء جيداً. يضحك حمد ويقول: لنسبح معاً!"
+  }
  },
  {
   "id": "g4e-u5-l4",
@@ -5117,7 +5132,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "Learning to Sing",
+   "text": "Maryam sings quietly in her room. Her brother sings loudly in the garden. Their mother says, \"You both sing beautifully!\" They practise carefully every day.",
+   "meaning": "تغني مريم بهدوء في غرفتها. ويغني أخوها بصوت عالٍ في الحديقة. تقول أمهما: تغنيان بجمال! ويتدربان بعناية كل يوم."
+  }
  },
  {
   "id": "g4e-u5-l5",
@@ -5218,7 +5238,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "A Football Match",
+   "text": "The team is ready for the match. Ali kicks the ball and his friend catches it. They play football with energy. Their team wins the game!",
+   "meaning": "الفريق مستعد للمباراة. يركل علي الكرة ويلتقطها صديقه. يلعبان كرة القدم بحماس. وفاز فريقهم بالمباراة!"
+  }
  },
  {
   "id": "g4e-u5-l6",
@@ -5295,7 +5320,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "What Would You Rather Do?",
+   "text": "Sara asks, \"Would you rather draw or sing?\" Ali says, \"I'd rather draw. I prefer colours!\" Sara says, \"I'd rather knit than sew.\" They choose their hobbies.",
+   "meaning": "تسأل سارة: هل تفضل الرسم أم الغناء؟ يقول علي: أفضل الرسم، أنا أحب الألوان! وتقول سارة: أفضّل الحياكة على الخياطة. ويختاران هواياتهما."
+  }
  },
  {
   "id": "g4e-u5-l7",
@@ -5391,7 +5421,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "Give It a Go Day",
+   "text": "Muscat Leisure Centre has a Give It a Go Day. You can climb a wall, jump on a trampoline or paint in the arts room. The activities are safe and fun. Come and try something new!",
+   "meaning": "يوجد في مركز مسقط للترفيه يوم لتجربة الأنشطة. يمكنك تسلق جدار، أو القفز على الترامبولين، أو الرسم في غرفة الفنون. الأنشطة آمنة وممتعة. تعال وجرب شيئاً جديداً!"
+  }
  },
  {
   "id": "g4e-u5-l8",
@@ -5488,7 +5523,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "Filling in a Form",
+   "text": "Yusuf fills in a form for the centre. He writes his name in capital letters. He writes his phone number. \"Any allergies?\" the form asks. Yusuf writes, \"No.\"",
+   "meaning": "يملأ يوسف استمارة للمركز. يكتب اسمه بالحروف الكبيرة، ويكتب رقم هاتفه. تسأل الاستمارة: هل لديك حساسية؟ يكتب يوسف: لا."
+  }
  },
  {
   "id": "g4e-u5-l9",
@@ -5588,7 +5628,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Sounds of ir, er, ur",
+   "text": "A bird sits in the herbs. It has soft fur and curls its tail. \"Is that a bird?\" asks Sara. \"Yes, it is a bird with fur!\" says Hamad.",
+   "meaning": "يجلس عصفور بين الأعشاب. له فراء ناعم ويلتف ذيله. تسأل سارة: هل هذا عصفور؟ يقول حمد: نعم، إنه عصفور له فراء!"
+  }
  },
  {
   "id": "g4e-u5-l10",
@@ -5665,7 +5710,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Hobbies Review",
+   "text": "Nawal can sing quietly. Basim can play chess well. Saeed can swim quickly. They all like their hobbies. Nawal says, \"I'd rather sing than dance!\"",
+   "meaning": "تستطيع نوال أن تغني بهدوء. ويستطيع باسم أن يلعب الشطرنج جيداً. ويستطيع سعيد أن يسبح بسرعة. يحب الجميع هواياتهم. تقول نوال: أفضل الغناء على الرقص!"
+  }
  },
  {
   "id": "g4e-u5-l11",
@@ -5738,7 +5788,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Hobbies Test",
+   "text": "Yasir reads a story about his hobby. He goes fishing on Fridays. He checks each answer carefully. He says, \"I can do this test!\"",
+   "meaning": "يقرأ ياسر قصة عن هوايته. يذهب للصيد يوم الجمعة. يراجع كل إجابة بعناية. ويقول: أستطيع أن أنجح في هذا الاختبار!"
+  }
  },
  {
   "id": "g4e-u6-l1",
@@ -5867,7 +5922,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "Around Our Town",
+   "text": "Our town has a market, a mosque and a big bridge. Near the square, there is a café. Children go to the zoo at the weekend. Everyone loves our town!",
+   "meaning": "في مدينتنا سوق ومسجد وجسر كبير. قرب الميدان يوجد مقهى. يذهب الأطفال إلى حديقة الحيوانات في نهاية الأسبوع. الجميع يحب مدينتنا!"
+  }
  },
  {
   "id": "g4e-u6-l2",
@@ -5968,7 +6028,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "The Underground Wadi",
+   "text": "Bo and Sami play near the café. Suddenly, they hear a noise under the ground. They find an old wadi under the wall! They tell the news to the museum.",
+   "meaning": "يلعب بو وسامي قرب المقهى. فجأة يسمعان صوتاً تحت الأرض. يجدان وادياً قديماً تحت الجدار! ويخبران المتحف بالخبر."
+  }
  },
  {
   "id": "g4e-u6-l3",
@@ -6061,7 +6126,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "Then and Now",
+   "text": "Yesterday, I was at the new mall. It was busy and modern. There were many shops. My friends were at the zoo. They were tired but happy.",
+   "meaning": "أمس كنت في المركز التجاري الجديد. كان مزدحماً وحديثاً. كانت هناك متاجر كثيرة. كان أصدقائي في حديقة الحيوانات. كانوا متعبين لكنهم سعداء."
+  }
  },
  {
   "id": "g4e-u6-l4",
@@ -6178,7 +6248,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "A Quiet Town",
+   "text": "Many years ago, our town was quiet and safe. There were small, cheap shops. Now there is a modern shopping mall. The roads are noisy, but the mosque is still ancient.",
+   "meaning": "قبل سنوات كثيرة كانت مدينتنا هادئة وآمنة. كانت فيها متاجر صغيرة ورخيصة. والآن يوجد مركز تسوق حديث. الطرق صاخبة، لكن المسجد ما زال قديماً."
+  }
  },
  {
   "id": "g4e-u6-l5",
@@ -6278,7 +6353,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "A Historic Building",
+   "text": "This castle is historic. It has strong walls and a big garden. It was built a long time ago. Today, people visit it to learn about Oman's history.",
+   "meaning": "هذه القلعة تاريخية. لها جدران قوية وحديقة كبيرة. بُنيت منذ زمن طويل. ويزورها الناس اليوم ليتعلموا عن تاريخ عُمان."
+  }
  },
  {
   "id": "g4e-u6-l6",
@@ -6355,7 +6435,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "A Good Tip",
+   "text": "Huda was at the new museum. \"It was very interesting,\" she says. \"You should go and see it!\" Her friend says, \"Good idea! I'll go this weekend.\"",
+   "meaning": "كانت هدى في المتحف الجديد. تقول: كان ممتعاً جداً. يجب أن تذهب وتراه! يقول صديقها: فكرة جيدة! سأذهب نهاية الأسبوع."
+  }
  },
  {
   "id": "g4e-u6-l7",
@@ -6455,7 +6540,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "Istanbul Then and Now",
+   "text": "Four hundred years ago, the city had no cars and no trains. There were many horses and boats. Today, the city is much bigger and very busy. There are many trams.",
+   "meaning": "قبل أربعمئة سنة لم تكن في المدينة سيارات ولا قطارات. كانت فيها خيول وقوارب كثيرة. واليوم صارت المدينة أكبر بكثير ومزدحمة جداً. وفيها ترامواي كثيرة."
+  }
  },
  {
   "id": "g4e-u6-l8",
@@ -6551,7 +6641,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "My Town Then and Now",
+   "text": "100 years ago, there was a small market in my town. Now there is a big shopping mall. The town is busier now. I like my town because it is modern and friendly.",
+   "meaning": "قبل 100 سنة كان في مدينتي سوق صغير. والآن يوجد مركز تسوق كبير. المدينة أكثر ازدحاماً الآن. أحب مدينتي لأنها حديثة وودودة."
+  }
  },
  {
   "id": "g4e-u6-l9",
@@ -6659,7 +6754,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Bridge and Badge",
+   "text": "Ali walks across the bridge with a big badge on his bag. The hedge is tall and green. He puts the badge in the cage with his pet. Then he smiles.",
+   "meaning": "يسير علي فوق الجسر وعلى حقيبته شارة كبيرة. السياج العشبي عالٍ وأخضر. يضع الشارة في القفص مع حيوانه الأليف. ثم يبتسم."
+  }
  },
  {
   "id": "g4e-u6-l10",
@@ -6736,7 +6836,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Town Review",
+   "text": "Fifty years ago, there was a small market. There wasn't a mall. Now the town is noisy, but the hotel is expensive. You should visit the mosque and the zoo!",
+   "meaning": "قبل خمسين سنة كان هناك سوق صغير. ولم يكن هناك مركز تسوق. الآن المدينة صاخبة، والفندق غالٍ. يجب أن تزور المسجد وحديقة الحيوانات!"
+  }
  },
  {
   "id": "g4e-u6-l11",
@@ -6809,7 +6914,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Town Test",
+   "text": "Mona reads the test questions. She checks was and were. \"Where were you yesterday?\" She knows the answer. She says, \"I am ready for the test!\"",
+   "meaning": "تقرأ منى أسئلة الاختبار. تراجع was وwere. \"أين كنت أمس؟\" تعرف الجواب. تقول: أنا مستعدة للاختبار!"
+  }
  },
  {
   "id": "g4e-u7-l1",
