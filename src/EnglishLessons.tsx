@@ -42,6 +42,16 @@ function isCorrect(given: string, expected: string): boolean {
   return options.some(o => o === g);
 }
 
+// نطق النص الإنجليزي بصوت المتصفح (بدون إعداد خارجي)
+function speakEnglish(text: string) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-GB';
+  u.rate = 0.9;
+  window.speechSynthesis.speak(u);
+}
+
 export default function EnglishLessons() {
   const [openId, setOpenId] = useState<string | null>(null);
   const [progress, setProgress] = useState<Progress>(loadProgress);
@@ -106,6 +116,7 @@ function StoryCard({ story }: { story: { title: string; text: string; meaning: s
       <div className="eyebrow">قصة قصيرة</div>
       <h2 style={{ fontSize: 18 }}>{story.title}</h2>
       <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9 }}>{story.text}</p>
+      <button className="soft-btn" onClick={() => speakEnglish(story.text)}>🔊 استمع</button>{' '}
       <button className="soft-btn" onClick={() => setShowMeaning(!showMeaning)}>{showMeaning ? 'إخفاء المعنى' : 'معنى القصة بالعربية'}</button>
       {showMeaning && <p style={{ marginTop: 10 }}>{story.meaning}</p>}
     </div>
@@ -118,6 +129,7 @@ function WritingCard({ writing }: { writing: { prompt: string; model: string } }
     <div className="question-card">
       <div className="eyebrow">مهمة كتابة</div>
       <p>{writing.prompt}</p>
+      <button className="soft-btn" onClick={() => speakEnglish(writing.model)}>🔊 استمع</button>{' '}
       <button className="soft-btn" onClick={() => setShowModel(!showModel)}>{showModel ? 'إخفاء النموذج' : 'عرض نموذج للمقارنة'}</button>
       {showModel && <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9, marginTop: 10 }}>{writing.model}</p>}
     </div>
