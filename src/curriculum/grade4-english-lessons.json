@@ -4344,5 +4344,845 @@
    "outOf": 5,
    "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
+ },
+ {
+  "id": "g4e-u6-l1",
+  "title": "Vocabulary: places in a town",
+  "titleAr": "المفردات: أماكن في المدينة",
+  "bookPage": 33,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تسمّي أماكن مهمة في المدينة، وتقول أين تذهب لتفعل شيئاً.",
+  "steps": [
+   {
+    "title": "أولاً: الأماكن",
+    "text": "انطق كل كلمة بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "market",
+       "سوق"
+      ],
+      [
+       "square",
+       "ميدان"
+      ],
+      [
+       "shopping mall",
+       "مركز تسوق"
+      ],
+      [
+       "car park",
+       "موقف سيارات"
+      ],
+      [
+       "train station",
+       "محطة قطار"
+      ],
+      [
+       "bus stop",
+       "موقف حافلة"
+      ],
+      [
+       "hotel",
+       "فندق"
+      ],
+      [
+       "mosque",
+       "مسجد"
+      ],
+      [
+       "café",
+       "مقهى"
+      ],
+      [
+       "bridge",
+       "جسر"
+      ],
+      [
+       "zoo",
+       "حديقة حيوانات"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: أين أذهب؟",
+    "text": "نقول: I want to buy food. I can go to the market. أي: أريد أن أشتري طعاماً. يمكنني الذهاب إلى السوق."
+   },
+   {
+    "title": "ثالثاً: جملة كاملة",
+    "text": "نستعمل can للاقتراح: You can go to the zoo. أي: يمكنك الذهاب إلى حديقة الحيوانات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى square؟",
+    "solution": "ميدان."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى bus stop؟",
+    "answer": "موقف حافلة"
+   },
+   {
+    "question": "ترجم: جسر",
+    "answer": "bridge"
+   },
+   {
+    "question": "أين نشتري الطعام؟ (market / zoo)",
+    "answer": "market"
+   },
+   {
+    "question": "ما معنى mosque؟",
+    "answer": "مسجد"
+   },
+   {
+    "question": "اكمل: I can go to the ___ to have fun. (shopping mall / car park)",
+    "answer": "shopping mall"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l2",
+  "title": "Story: an old wadi under the town",
+  "titleAr": "القصة: وادٍ قديم تحت المدينة",
+  "bookPage": 35,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تفهم قصة قصيرة عن اكتشاف مكان قديم، وترتب أحداثها.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "هذه كلمات تحتاجها.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "under",
+       "تحت"
+      ],
+      [
+       "next to",
+       "بجانب"
+      ],
+      [
+       "wall",
+       "جدار"
+      ],
+      [
+       "noisy",
+       "صاخب"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ترتيب الأحداث",
+    "text": "اقرأ الجمل ورتبها: أولاً الأطفال ذهبوا إلى الميدان، ثم سمعوا الأخبار، وبعدها تبيّن أن الوادي يحت المدينة."
+   },
+   {
+    "title": "ثالثاً: أجب بجملة",
+    "text": "السؤال: Where was the wadi? الجواب: The wadi was under the café. أي: كان الوادي تحت المقهى."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى next to؟",
+    "solution": "بجانب."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى under؟",
+    "answer": "تحت"
+   },
+   {
+    "question": "ترجم: جدار",
+    "answer": "wall"
+   },
+   {
+    "question": "اكمل: The wadi was ___ the café. (under / over)",
+    "answer": "under"
+   },
+   {
+    "question": "ما معنى noisy؟",
+    "answer": "صاخب"
+   },
+   {
+    "question": "ما الحدث الأول؟ (the children went to the square / the wall broke)",
+    "answer": "the children went to the square"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l3",
+  "title": "Grammar: was, were and there was",
+  "titleAr": "القواعد: was وwere وthere was",
+  "bookPage": 36,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تتحدث عن الماضي باستعمال was وwere وthere was وthere were.",
+  "steps": [
+   {
+    "title": "أولاً: was وwere",
+    "text": "نستعمل was مع I وhe وshe وit، ونستعمل were مع we وthey وyou.",
+    "table": {
+     "headers": [
+      "الفاعل",
+      "الفعل في الماضي"
+     ],
+     "rows": [
+      [
+       "I / he / she / it",
+       "was"
+      ],
+      [
+       "we / they / you",
+       "were"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: there was / there were",
+    "text": "نقول: There was a café here. أي: كان هناك مقهى هنا. ونقول: There were three hotels. أي: كان هناك ثلاثة فنادق."
+   },
+   {
+    "title": "ثالثاً: السؤال والنفي",
+    "text": "نقول: Was it busy? Yes, it was. ونقول: They weren't at the zoo. أي: لم يكونوا في حديقة الحيوانات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نستعمل مع they في الماضي؟",
+    "solution": "were."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: She ___ at the zoo yesterday. (was / were)",
+    "answer": "was"
+   },
+   {
+    "question": "اكمل: They ___ at home last night. (was / were)",
+    "answer": "were"
+   },
+   {
+    "question": "اكمل: There ___ a bridge here. (was / were)",
+    "answer": "was"
+   },
+   {
+    "question": "صحّح: We was happy.",
+    "answer": "We were happy."
+   },
+   {
+    "question": "ترجم: كان هناك سوق",
+    "answer": "There was a market."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l4",
+  "title": "Vocabulary and grammar: then and now",
+  "titleAr": "المفردات والقواعد: قبل وبعد",
+  "bookPage": 37,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تصف المدينة قديماً وحديثاً باستعمال صفات مثل noisy وcheap وmodern.",
+  "steps": [
+   {
+    "title": "أولاً: الصفات",
+    "text": "هذه الصفات تصف المدن.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "noisy",
+       "صاخبة"
+      ],
+      [
+       "busy",
+       "مزدحمة"
+      ],
+      [
+       "cheap",
+       "رخيصة"
+      ],
+      [
+       "expensive",
+       "غالية"
+      ],
+      [
+       "quiet",
+       "هادئة"
+      ],
+      [
+       "safe",
+       "آمنة"
+      ],
+      [
+       "ancient",
+       "قديمة جداً"
+      ],
+      [
+       "modern",
+       "حديثة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: الماضي والحاضر",
+    "text": "نقول: Many years ago, the town was quiet. أي: قبل سنوات كثيرة كانت المدينة هادئة. Now it is busy. أي: الآن هي مزدحمة."
+   },
+   {
+    "title": "ثالثاً: جملة مقارنة",
+    "text": "نقول: There were a lot of small shops. Now there is a modern mall. أي: كان هناك كثير من المتاجر الصغيرة، والآن يوجد مركز تسوق حديث."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى ancient؟",
+    "solution": "قديمة جداً."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى cheap؟",
+    "answer": "رخيص"
+   },
+   {
+    "question": "ترجم: حديثة",
+    "answer": "modern"
+   },
+   {
+    "question": "اكمل: The town was very ___ many years ago. (quiet / quietly)",
+    "answer": "quiet"
+   },
+   {
+    "question": "ما عكس expensive؟",
+    "answer": "cheap"
+   },
+   {
+    "question": "اكمل: Now there ___ a modern mall. (is / was)",
+    "answer": "is"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l5",
+  "title": "Culture: historic buildings in Oman",
+  "titleAr": "ثقافة: مبانٍ تاريخية في عُمان",
+  "bookPage": 38,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تتعرف على مبانٍ تاريخية حديثة وقديمة في عُمان، وتصف واحداً منها.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "المبنى التاريخي ليس دائماً قديماً، فبعضه بُني في القرن الحادي والعشرين. مثل جامع السلطان قابوس الكبير."
+   },
+   {
+    "title": "ثانياً: كلمات مفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "historic",
+       "تاريخي"
+      ],
+      [
+       "built",
+       "بُني"
+      ],
+      [
+       "strong walls",
+       "جدران قوية"
+      ],
+      [
+       "garden",
+       "حديقة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: اكتب عن مبنى",
+    "text": "اكتب: This building is historic. It has big gardens. أي: هذا المبنى تاريخي، وله حدائق كبيرة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى historic؟",
+    "solution": "تاريخي."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى built؟",
+    "answer": "بُني"
+   },
+   {
+    "question": "ترجم: حديقة",
+    "answer": "garden"
+   },
+   {
+    "question": "اكمل: The castle has strong ___. (walls / cafés)",
+    "answer": "walls"
+   },
+   {
+    "question": "هل المبنى التاريخي دائماً قديم؟ (yes / no)",
+    "answer": "no"
+   },
+   {
+    "question": "ما معنى historic؟ (تاريخي / حديث)",
+    "answer": "تاريخي"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l6",
+  "title": "English in action: making recommendations",
+  "titleAr": "الإنجليزية في العمل: تقديم النصائح",
+  "bookPage": 39,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تقدم نصيحة لصديقك عن مكان تزوره باستعمال You should.",
+  "steps": [
+   {
+    "title": "أولاً: النصيحة",
+    "text": "نقول: You should go to the zoo. أي: يجب أن تذهب إلى حديقة الحيوانات. وهذه طريقة مهذبة لتقديم اقتراح."
+   },
+   {
+    "title": "ثانياً: وصف المكان",
+    "text": "نقول: It was very busy. أي: كان مزدحماً جداً. The tickets were expensive. أي: التذاكر كانت غالية."
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: I was at the new mall. B: What was it like? A: It was modern. You should go and see it!"
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لنقدم نصيحة بأن يذهب صديقك إلى المتحف؟",
+    "solution": "You should go to the museum."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: You ___ go to the zoo. (should / shoulds)",
+    "answer": "should"
+   },
+   {
+    "question": "ترجم: يجب أن تذهب",
+    "answer": "You should go."
+   },
+   {
+    "question": "اكمل: The tickets ___ expensive. (were / was)",
+    "answer": "were"
+   },
+   {
+    "question": "ما معنى recommend؟",
+    "answer": "ينصح"
+   },
+   {
+    "question": "ما الجملة التي تصف مكاناً مزدحماً؟ (It was busy. / It was quiet.)",
+    "answer": "It was busy."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l7",
+  "title": "Skills: reading about then and now",
+  "titleAr": "المهارات: قراءة عن الماضي والحاضر",
+  "bookPage": 40,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تقرأ نصاً عن مدينة قديماً وحديثاً، وتجيب عن أسئلة عنه.",
+  "steps": [
+   {
+    "title": "أولاً: ابحث عن الفرق",
+    "text": "النص يقارن مدينة قبل 400 سنة بالمدينة اليوم. اقرأ الجمل التي تبدأ بـ There weren't وThere are."
+   },
+   {
+    "title": "ثانياً: الكلمات المفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "boat",
+       "قارب"
+      ],
+      [
+       "horse",
+       "حصان"
+      ],
+      [
+       "fire",
+       "حريق"
+      ],
+      [
+       "cinema",
+       "سينما"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: السؤال",
+    "text": "السؤال: Were there any cars 400 years ago? الجواب: No, there weren't. أي: لا، لم تكن هناك سيارات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى cinema؟",
+    "solution": "سينما."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى fire؟",
+    "answer": "حريق"
+   },
+   {
+    "question": "ترجم: قارب",
+    "answer": "boat"
+   },
+   {
+    "question": "اكمل: There ___ any trains 400 years ago. (weren't / wasn't)",
+    "answer": "weren't"
+   },
+   {
+    "question": "ما معنى horse؟",
+    "answer": "حصان"
+   },
+   {
+    "question": "اكمل: There ___ a lot of markets today. (are / were)",
+    "answer": "are"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l8",
+  "title": "Listening and speaking: then and now",
+  "titleAr": "الاستماع والحديث: قبل وبعد",
+  "bookPage": 41,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تتحدث عن مدينتك قبل 100 سنة والآن، وتكتب فقرة قصيرة عنها.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: What was there 100 years ago? أي: ماذا كان هناك قبل 100 سنة؟ ونجيب: 100 years ago, there was a market. أي: قبل 100 سنة كان هناك سوق."
+   },
+   {
+    "title": "ثانياً: الحاضر",
+    "text": "نقول: Now there is a shopping mall. أي: الآن يوجد مركز تسوق."
+   },
+   {
+    "title": "ثالثاً: الفقرة",
+    "table": {
+     "headers": [
+      "الخطوة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "الماضي",
+       "There was a small market."
+      ],
+      [
+       "الحاضر",
+       "Now there is a big mall."
+      ],
+      [
+       "الرأي",
+       "I like my town."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول عن الماضي: قبل 100 سنة؟",
+    "solution": "100 years ago, there was ..."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: 100 years ago, there ___ a market. (was / were)",
+    "answer": "was"
+   },
+   {
+    "question": "اكمل: Now there ___ a mall. (is / was)",
+    "answer": "is"
+   },
+   {
+    "question": "ما معنى ago؟",
+    "answer": "قبل"
+   },
+   {
+    "question": "ترجم: الآن",
+    "answer": "now"
+   },
+   {
+    "question": "اكمل: My town ___ very busy now. (is / was)",
+    "answer": "is"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l9",
+  "title": "Phonics: dge and ge",
+  "titleAr": "الأصوات: dge وge",
+  "bookPage": 42,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تميّز الصوت j في كلمات تنتهي بـ dge أو ge.",
+  "steps": [
+   {
+    "title": "أولاً: الصوت",
+    "text": "في bridge وhedge يكون الصوت j، أي 'ج' مثل جيم."
+   },
+   {
+    "title": "ثانياً: تدرّب",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "الحرف"
+     ],
+     "rows": [
+      [
+       "bridge",
+       "dge"
+      ],
+      [
+       "hedge",
+       "dge"
+      ],
+      [
+       "stage",
+       "ge"
+      ],
+      [
+       "large",
+       "ge"
+      ],
+      [
+       "badge",
+       "dge"
+      ],
+      [
+       "cage",
+       "ge"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: جملة للتدريب",
+    "text": "اقرأ: The bridge is large. ثم تدرّب على الكلمات التي تنتهي بالصوت نفسه."
+   }
+  ],
+  "examples": [
+   {
+    "question": "أي كلمة تنتهي بـ dge؟",
+    "solution": "bridge."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة تنتهي بـ ge؟ (cage / badge)",
+    "answer": "cage"
+   },
+   {
+    "question": "أي كلمة تنتهي بـ dge؟ (hedge / large)",
+    "answer": "hedge"
+   },
+   {
+    "question": "اكمل: bri__e (dge / ge)",
+    "answer": "dge"
+   },
+   {
+    "question": "اكمل: sta__e (dge / ge)",
+    "answer": "ge"
+   },
+   {
+    "question": "اقرأ: badge",
+    "answer": "badge"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l10",
+  "title": "Review: Our town",
+  "titleAr": "مراجعة: مدينتنا",
+  "bookPage": 43,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تراجع أماكن المدينة، وwas وwere، والصفات، والنصيحة.",
+  "steps": [
+   {
+    "title": "أولاً: راجع الأماكن",
+    "text": "تذكر market وmosque وbridge وcar park."
+   },
+   {
+    "title": "ثانياً: راجع الماضي",
+    "text": "was مع I وhe وshe، وwere مع we وthey."
+   },
+   {
+    "title": "ثالثاً: راجع النصيحة",
+    "text": "You should go to the zoo."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ماذا تعني car park؟",
+    "solution": "موقف سيارات."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى bus stop؟",
+    "answer": "موقف حافلة"
+   },
+   {
+    "question": "اكمل: They ___ at the zoo. (was / were)",
+    "answer": "were"
+   },
+   {
+    "question": "ما عكس quiet؟",
+    "answer": "noisy"
+   },
+   {
+    "question": "اكمل: You ___ go to the market. (should / are)",
+    "answer": "should"
+   },
+   {
+    "question": "ترجم: حديثة",
+    "answer": "modern"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u6-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة مدينتنا",
+  "bookPage": 44,
+  "unit": "Our town",
+  "semester": 2,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة السادسة، وتختار الإجابة المناسبة.",
+  "steps": [
+   {
+    "title": "أولاً: قبل الاختبار",
+    "text": "اقرأ كل خيار قبل الاختيار، وتذكر أن was للمفرد وwere للجمع."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "في أسئلة الماضي، انظر إلى الزمن: yesterday وlast week وago تدل على الماضي."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الصحيح: Where ___ you yesterday? (was / were)",
+    "solution": "were"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اختر الصحيح: Where ___ you yesterday? (was / were)",
+    "answer": "were"
+   },
+   {
+    "question": "اكمل: I ___ at the mall yesterday. (was / were)",
+    "answer": "was"
+   },
+   {
+    "question": "ما معنى yesterday؟",
+    "answer": "أمس"
+   },
+   {
+    "question": "اكمل: There ___ lots of people. (was / were)",
+    "answer": "were"
+   },
+   {
+    "question": "ترجم: مسجد",
+    "answer": "mosque"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
  }
 ]
