@@ -7048,7 +7048,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "A Museum Visit",
+   "text": "At the museum, Sara sees a clay jar and a silver ring. There is a sword and a stone wall too. The jewellery is very old. Sara says, \"These things are amazing!\"",
+   "meaning": "في المتحف ترى سارة جرة من الطين وخاتماً من الفضة. وهناك سيف وجدار حجري أيضاً. المجوهرات قديمة جداً. تقول سارة: هذه الأشياء رائعة!"
+  }
  },
  {
   "id": "g4e-u7-l2",
@@ -7148,7 +7153,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "The Jar of Coins",
+   "text": "Bo and Fatma are in the old shed. Bo finds a jar. \"Look! It's a jar of coins!\" he says. \"We must be careful and tell Mr Hazim at the museum.\"",
+   "meaning": "بو وفاطمة في الكوخ القديم. يجد بو جرة. يقول: انظري! إنها جرة من العملات! يجب أن نكون حذرين ونخبر السيد حازم في المتحف."
+  }
  },
  {
   "id": "g4e-u7-l3",
@@ -7240,7 +7250,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "Yesterday at the Park",
+   "text": "Yesterday, I played football with my friends. I didn't play tennis. We used a ball made of rubber. We learned a lot about teamwork.",
+   "meaning": "أمس لعبت كرة القدم مع أصدقائي. لم ألعب التنس. استعملنا كرة مصنوعة من المطاط. وتعلمنا الكثير عن العمل الجماعي."
+  }
  },
  {
   "id": "g4e-u7-l4",
@@ -7356,7 +7371,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "Long Ago",
+   "text": "Long ago, people lived in this village. They worked on the farms and visited the market. They used umbrellas when it rained. Their life was different from ours.",
+   "meaning": "قبل زمن طويل عاش الناس في هذه القرية. عملوا في المزارع وزاروا السوق. استعملوا المظلات عندما تمطر. كانت حياتهم مختلفة عن حياتنا."
+  }
  },
  {
   "id": "g4e-u7-l5",
@@ -7456,7 +7476,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "A Discovery in Oman",
+   "text": "In 1979, people found a blue jar in Sinaw. Inside were 962 silver coins. The coins were about 1,400 years old. This discovery helps us learn about the past.",
+   "meaning": "في عام 1979 وجد الناس جرة زرقاء في سينو. وفي داخلها 962 عملة من الفضة. كانت العملات قديمة بنحو 1400 سنة. يساعدنا هذا الاكتشاف على معرفة الماضي."
+  }
  },
  {
   "id": "g4e-u7-l6",
@@ -7533,7 +7558,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "Good Advice",
+   "text": "Ahmed wants to see the old sword. His friend says, \"You should go to the museum. You shouldn't touch the glass.\" Ahmed listens and says, \"Thank you for the advice!\"",
+   "meaning": "يريد أحمد أن يرى السيف القديم. يقول له صديقه: يجب أن تذهب إلى المتحف. ولا يجب أن تلمس الزجاج. يستمع أحمد ويقول: شكراً على النصيحة!"
+  }
  },
  {
   "id": "g4e-u7-l7",
@@ -7633,7 +7663,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "Yesterday's Diary",
+   "text": "Dear diary, yesterday I visited the old fort. I saw a big sword and some coins. I was tired, but I was happy. It was an interesting day.",
+   "meaning": "عزيزي المفكرة، زرت الحصن القديم أمس. رأيت سيفاً كبيراً وبعض العملات. كنت متعباً لكنني كنت سعيداً. كان يوماً ممتعاً."
+  }
  },
  {
   "id": "g4e-u7-l8",
@@ -7729,7 +7764,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "My Museum Trip",
+   "text": "Last month I visited a museum. I saw old jewellery and a clay jar. It was interesting and exciting. I liked it because I learned a lot about Oman.",
+   "meaning": "الشهر الماضي زرت متحفاً. رأيت مجوهرات قديمة وجرة من الطين. كان ممتعاً ومثيراً. أحببته لأنني تعلمت الكثير عن عُمان."
+  }
  },
  {
   "id": "g4e-u7-l9",
@@ -7829,7 +7869,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Write and Climb",
+   "text": "My wrist hurts when I write. My thumb hurts when I climb. The letters w and b are silent. I say only the sounds r and m.",
+   "meaning": "تؤلمني معصمي عندما أكتب. ويؤلمني إبهامي عندما أتسلق. حرفا w وb صامتان. أنطق صوتي r وm فقط."
+  }
  },
  {
   "id": "g4e-u7-l10",
@@ -7906,7 +7951,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "History Review",
+   "text": "Yesterday, I played chess. I started learning at five. My dad needed a new car. We didn't use the old jar. We learned about silver and clay.",
+   "meaning": "أمس لعبت الشطرنج. بدأت أتعلم وأنا في الخامسة. احتاج أبي إلى سيارة جديدة. لم نستعمل الجرة القديمة. تعلمنا عن الفضة والطين."
+  }
  },
  {
   "id": "g4e-u7-l11",
@@ -7979,7 +8029,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the History Test",
+   "text": "Ali reads the test carefully. He chooses visited. He knows that didn't is followed by the base verb. He says, \"I am ready for the history test!\"",
+   "meaning": "يقرأ علي الاختبار بعناية. يختار visited. يعرف أن didn't تتبعها الكلمة الأصلية. ويقول: أنا مستعد لاختبار التاريخ!"
+  }
  },
  {
   "id": "g4e-u8-l1",
@@ -8104,7 +8159,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "A Day at the Funfair",
+   "text": "Sara goes to the funfair with her friends. She rides the big wheel and the rollercoaster. She gets a present and wears a party hat. It is an amazing party!",
+   "meaning": "تذهب سارة إلى مدينة الملاهي مع أصدقائها. تركب الدولاب الكبير وقطار الملاهي. تحصل على هدية وترتدي قبعة الحفلة. إنها حفلة رائعة!"
+  }
  },
  {
   "id": "g4e-u8-l2",
@@ -8204,7 +8264,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "The Old Camera",
+   "text": "We took photos with an old camera at the beach. A few years later, we lost it. Grandma found it in the box. \"Did it have the internet?\" I asked. \"No, it didn't!\" she laughed.",
+   "meaning": "التقطنا صوراً بكاميرا قديمة على الشاطئ. بعد بضع سنوات فقدناها. وجدتها جدتي في الصندوق. سألتها: هل كان فيها إنترنت؟ ضحكت وقالت: لا، لم يكن!"
+  }
  },
  {
   "id": "g4e-u8-l3",
@@ -8320,7 +8385,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "Last Weekend",
+   "text": "Last weekend, we went to the beach. We ate sandwiches and drank juice. We made a big sandcastle. I wore my new hat and saw many birds.",
+   "meaning": "في عطلة نهاية الأسبوع الماضية ذهبنا إلى الشاطئ. أكلنا ساندويتشات وشربنا عصيراً. بنينا قلعة رملية كبيرة. لبست قبعتي الجديدة ورأيت كثيراً من الطيور."
+  }
  },
  {
   "id": "g4e-u8-l4",
@@ -8436,7 +8506,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "My Birthday",
+   "text": "My birthday is on the fifteenth of June. The party is on the first Friday of the month. We invited my fifth friend and my second cousin. It will be a great day!",
+   "meaning": "عيد ميلادي في الخامس عشر من يونيو. الحفلة يوم الجمعة الأولى من الشهر. دعوت صديقي الخامس وابن عمي الثاني. سيكون يوماً رائعاً!"
+  }
  },
  {
   "id": "g4e-u8-l5",
@@ -8536,7 +8611,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "Celebrations in the Arab World",
+   "text": "In Oman, children celebrate Al-Taimeena after they finish the Quran. In Egypt, people celebrate Ramadan with lanterns and decorations. Families visit each other and share food.",
+   "meaning": "في عُمان يحتفل الأطفال بالتيمينة بعد ختم القرآن. وفي مصر يحتفل الناس برمضان بالفوانيس والزينة. تزور العائلات بعضها وتتشارك الطعام."
+  }
  },
  {
   "id": "g4e-u8-l6",
@@ -8613,7 +8693,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "I Lost My Bag",
+   "text": "\"What's the matter?\" asks Ahmed. \"I can't find my bag!\" says Sara. \"What does it look like?\" \"It's blue with a picture of a cat.\"",
+   "meaning": "تسأل أحمد: ما المشكلة؟ تقول سارة: لا أجد حقيبتي! ماذا تشبه؟ إنها زرقاء وعليها صورة قطة."
+  }
  },
  {
   "id": "g4e-u8-l7",
@@ -8713,7 +8798,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "Ramadan Shopping",
+   "text": "During Ramadan, the shops are open late. People buy lanterns and sweets. The streets have lights and colourful decorations. The children have fun with their families.",
+   "meaning": "في رمضان تبقى المتاجر مفتوحة حتى وقت متأخر. يشتري الناس الفوانيس والحلويات. في الشوارع أنوار وزينة ملونة. يستمتع الأطفال مع عائلاتهم."
+  }
  },
  {
   "id": "g4e-u8-l8",
@@ -8790,7 +8880,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "A Wedding",
+   "text": "Last month, I went to my uncle's wedding. We had fun at the party. We watched a show and ate a big buffet. I wore a new costume and had a great time.",
+   "meaning": "الشهر الماضي ذهبت إلى زفاف عمي. استمتعنا في الحفلة. شاهدنا عرضاً وأكلنا من بوفيه كبير. لبست زياً تنكرياً جديداً وقضيت وقتاً رائعاً."
+  }
  },
  {
   "id": "g4e-u8-l9",
@@ -8890,7 +8985,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Screen, Frog and Snow",
+   "text": "In winter, the snow falls on the screen of the park. A frog is free in the water. The children play with the snow and smile.",
+   "meaning": "في الشتاء يتساقط الثلج على ساحة الحديقة. الضفدع طليق في الماء. يلعب الأطفال بالثلج ويبتسمون."
+  }
  },
  {
   "id": "g4e-u8-l10",
@@ -8967,7 +9067,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Celebration Review",
+   "text": "Yesterday, we went to the funfair. We ate popcorn and drank lemonade. We rode the big wheel on the second day. It was a great celebration!",
+   "meaning": "أمس ذهبنا إلى مدينة الملاهي. أكلنا الفشار وشربنا الليمونادة. ركبنا الدولاب الكبير في اليوم الثاني. كان احتفالاً رائعاً!"
+  }
  },
  {
   "id": "g4e-u8-l11",
@@ -9040,6 +9145,11 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Celebration Test",
+   "text": "Malik reads the test. He chooses went for the past. He knows that didn't is followed by the base verb. He says, \"I am ready for the celebration test!\"",
+   "meaning": "يقرأ مالك الاختبار. يختار went للماضي. يعرف أن didn't تتبعها الكلمة الأصلية. ويقول: أنا مستعد لاختبار الاحتفالات!"
+  }
  }
 ]
