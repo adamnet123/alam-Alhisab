@@ -60,6 +60,12 @@ function OfficialBooks() {
   return (
     <div className="book-shelf-grade">
       <h2>كتب الموقع الرسمي (اضغط مشاهدة)</h2>
+      <details className="library-embed" style={{ margin: '8px 0' }}>
+        <summary>عرض مكتبة المناهج داخل التطبيق</summary>
+        <p style={{ fontSize: 13 }}>إن لم تظهر المكتبة هنا، افتحها مباشرة من الزر أدناه.</p>
+        <a href="https://home.moe.gov.om/module.php?CatID=0&GetLang=ar&g=108&m=manaheg&s=0" target="_blank" rel="noopener noreferrer">فتح مكتبة المناهج في نافذة جديدة</a>
+        <iframe title="مكتبة المناهج - وزارة التربية والتعليم" src="https://home.moe.gov.om/module.php?CatID=0&GetLang=ar&g=108&m=manaheg&s=0" style={{ width: '100%', height: 520, border: '0.5px solid #d1d5db', borderRadius: 12, marginTop: 8 }} />
+      </details>
       {OFFICIAL_BOOKS.map(b => (
         <a key={b.url} className="book-card official-book" data-grade={b.grade} href={b.url} target="_blank" rel="noopener noreferrer">
           <span>مشاهدة: {b.title}</span>
