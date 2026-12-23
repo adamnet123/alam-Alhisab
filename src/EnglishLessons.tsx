@@ -8,13 +8,15 @@ type Practice = { question: string; answer: string };
 type Lesson = {
   id: string; title: string; titleAr: string; symbol?: string; bookPage: number; unit: string; semester: number; goal: string;
   steps: Step[]; examples: Example[]; practice: Practice[];
-  methods?: { name: string; steps: Step[] }[];
+  methods?: { name: string; steps: Step[]; character?: { name: string; emoji: string; style: string } }[];
   story?: { title: string; text: string; meaning: string };
   writing?: { prompt: string; model: string };
   mastery: { passCount: number; outOf: number; onFail: string };
 };
 
 const LESSONS: Lesson[] = data as Lesson[];
+// الشخصية الأساسية للشرح: المعلمة سارة
+const BASE_CHARACTER = { name: 'سارة', emoji: '👩‍🏫', style: 'معلمة تشرح الدرس خطوة بخطوة بلطف ووضوح.' };
 const SEMESTER_NAME: Record<number, string> = { 1: 'الفصل الدراسي الأول', 2: 'الفصل الدراسي الثاني' };
 const PROGRESS_KEY = 'sara-english-progress-v1';
 type Progress = Record<string, { passed: boolean; best: number }>;
@@ -203,15 +205,19 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
         <p className="lead"><b>الهدف:</b> {lesson.goal}</p>
         {lesson.methods && lesson.methods.length > 0 && (
           <div className="help-row" style={{ flexWrap: 'wrap' }}>
-            {['الطريقة الأساسية', ...lesson.methods.map(m => m.name)].map((name, i) => (
+            {[{ label: 'الطريقة الأساسية', character: BASE_CHARACTER }, ...lesson.methods.map(m => ({ label: m.name, character: m.character }))].map((opt, i) => (
               <button
                 key={i}
                 className={i === methodIdx ? 'primary-btn' : 'soft-btn'}
                 onClick={() => { setMethodIdx(i); setStepIdx(0); }}
-              >{name}</button>
+              >{opt.character ? `${opt.character.emoji} ${opt.character.name} · ` : ''}{opt.label}</button>
             ))}
           </div>
         )}
+        <div className="question-card">
+          <div className="eyebrow">الشارح</div>
+          <p><b>{(methodIdx === 0 ? BASE_CHARACTER : lesson.methods?.[methodIdx - 1]?.character ?? BASE_CHARACTER).emoji} {(methodIdx === 0 ? BASE_CHARACTER : lesson.methods?.[methodIdx - 1]?.character ?? BASE_CHARACTER).name}:</b> {(methodIdx === 0 ? BASE_CHARACTER : lesson.methods?.[methodIdx - 1]?.character ?? BASE_CHARACTER).style}</p>
+        </div>
         {lesson.story && <StoryCard story={lesson.story} />}
         <div className="question-card">
           <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(steps.length)}</div>
