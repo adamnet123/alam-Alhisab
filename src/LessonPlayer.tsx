@@ -1,5 +1,6 @@
-import { useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, Lightbulb, RotateCcw } from 'lucide-react';
+import index from './curriculum/grade4-math.json';
 import part1 from './curriculum/grade4-math-lessons.json';
 import part2 from './curriculum/grade4-math-lessons-2.json';
 import part3 from './curriculum/grade4-math-lessons-3.json';
@@ -62,6 +63,20 @@ const LESSONS: Lesson[] = [
   ...(part2 as { lessons: Lesson[] }).lessons,
   ...(part3 as { lessons: Lesson[] }).lessons,
 ];
+
+// الفصل الدراسي لكل درس: الجزء الأول من الكتاب = الفصل الأول، والجزء الثاني = الفصل الثاني
+const SEMESTER_NAME: Record<number, string> = { 1: 'الفصل الدراسي الأول', 2: 'الفصل الدراسي الثاني' };
+const PART_OF: Record<string, number> = Object.fromEntries(
+  (index.lessons as { id: string; part: number }[]).map(l => [l.id, l.part]),
+);
+// رمز يميّز كل درس (يظهر أمام عنوانه)
+const SYMBOL: Record<string, string> = {
+  'g4m-01': '🔢', 'g4m-02': '⚖️', 'g4m-03': '🔟', 'g4m-04': '➕', 'g4m-05': '➖',
+  'g4m-06': '🧩', 'g4m-07': '✖️', 'g4m-08': '🔁', 'g4m-09': '🧮', 'g4m-10': '🍎',
+  'g4m-11': '🕐', 'g4m-12': '📅', 'g4m-13': '⬜', 'g4m-14': '📐', 'g4m-15': '📊',
+  'g4m-16': '🖼️', 'g4m-17': '🗂️', 'g4m-18': '⭕', 'g4m-19': '🔸', 'g4m-20': '🎲',
+  'g4m-21': '🌡️', 'g4m-22': '🔄', 'g4m-23': '🧭', 'g4m-24': '🧱', 'g4m-25': '🍪',
+};
 
 const PROGRESS_KEY = 'sara-lesson-progress-v1';
 type Progress = Record<string, { passed: boolean; best: number }>;
@@ -131,13 +146,20 @@ export default function LessonPlayer() {
         <div className="library-list">
           {LESSONS.map((l, i) => {
             const done = progress[l.id]?.passed;
+            const part = PART_OF[l.id];
+            const newSemester = i === 0 || PART_OF[LESSONS[i - 1].id] !== part;
             return (
-              <button key={l.id} onClick={() => setOpenId(l.id)}>
-                <span>{toAr(i + 1)}</span>
-                <b>{l.title}</b>
-                <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
-                <ChevronLeft size={17} />
-              </button>
+              <Fragment key={l.id}>
+                {newSemester && part && (
+                  <h2 style={{ margin: '18px 0 6px', fontSize: 18 }}>{SEMESTER_NAME[part]}</h2>
+                )}
+                <button onClick={() => setOpenId(l.id)}>
+                  <span>{toAr(i + 1)}</span>
+                  <b>{SYMBOL[l.id] ?? ''} {l.title}</b>
+                  <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
+                  <ChevronLeft size={17} />
+                </button>
+              </Fragment>
             );
           })}
         </div>
