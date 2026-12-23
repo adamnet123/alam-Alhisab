@@ -3,6 +3,50 @@ import { Check, ChevronLeft, Lightbulb, RotateCcw } from 'lucide-react';
 import part1 from './curriculum/grade4-math-lessons.json';
 import part2 from './curriculum/grade4-math-lessons-2.json';
 import part3 from './curriculum/grade4-math-lessons-3.json';
+import { VisualBlock, STEP_VISUALS, METHODS, type Method } from './Visuals';
+
+const PREF_KEY = 'sara-method-pref-v1';
+
+function MethodPicker({ lessonId, methods }: { lessonId: string; methods: Method[] }) {
+  const [chosen, setChosen] = useState<number | null>(null);
+  const [best, setBest] = useState<number | null>(() => {
+    try { const p = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); return typeof p[lessonId] === 'number' ? p[lessonId] : null; } catch { return null; }
+  });
+  const pick = (i: number) => setChosen(i);
+  const keep = (i: number) => {
+    let p: Record<string, number> = {};
+    try { p = JSON.parse(localStorage.getItem(PREF_KEY) || '{}'); } catch { /* ignore */ }
+    p[lessonId] = i;
+    localStorage.setItem(PREF_KEY, JSON.stringify(p));
+    setBest(i);
+  };
+  return (
+    <div className="question-card">
+      <div className="eyebrow">اختر الطريقة الأسهل لك</div>
+      <p className="lead">كل طريقة تشرح الدرس نفسه بشكل مختلف. جرّب أكثر من طريقة، ثم اختر التي تفهمها أسرع.</p>
+      <div className="help-row">
+        {methods.map((m, i) => (
+          <button key={m.name} className={chosen === i ? 'primary-btn' : 'soft-btn'} onClick={() => pick(i)}>
+            {m.name}{best === i ? ' ⭐' : ''}
+          </button>
+        ))}
+      </div>
+      {chosen !== null && (
+        <div style={{ marginTop: 12 }}>
+          <p><b>{methods[chosen].name}:</b> {methods[chosen].text}</p>
+          {(methods[chosen].visuals ?? []).map((v, i) => <VisualBlock key={i} spec={v} />)}
+          {methods[chosen].table && (
+            <table className="lesson-table">
+              <thead><tr>{methods[chosen].table!.headers.map(h => <th key={h}>{h}</th>)}</tr></thead>
+              <tbody>{methods[chosen].table!.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+            </table>
+          )}
+          <button className="soft-btn" onClick={() => keep(chosen)}>هذه طريقتي المفضلة ⭐</button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 type Step = { title: string; text: string; table?: { headers: string[]; rows: string[][] } };
 type Example = { question: string; solution: string };
@@ -173,6 +217,8 @@ function LessonView({ lesson, onBack, onPassed, onFail, nextLesson, onGo }: {
           <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(lesson.steps.length)}</div>
           <h2>{lesson.steps[stepIdx].title}</h2>
           <p>{lesson.steps[stepIdx].text}</p>
+          {(STEP_VISUALS[lesson.id]?.[stepIdx] ?? []).map((spec, i) => <VisualBlock key={i} spec={spec} />)}
+          {stepIdx === lesson.steps.length - 1 && METHODS[lesson.id] && <MethodPicker lessonId={lesson.id} methods={METHODS[lesson.id]} />}
           {lesson.steps[stepIdx].table && (
             <table className="lesson-table">
               <thead><tr>{lesson.steps[stepIdx].table!.headers.map(h => <th key={h}>{h}</th>)}</tr></thead>
