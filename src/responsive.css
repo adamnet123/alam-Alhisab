@@ -54,3 +54,10 @@ img, svg { max-width: 100%; }
 .book-viewer .book-note-form input { flex: 1 1 180px; min-width: 0; padding: 8px 10px; }
 .book-viewer .book-open { display: inline-block; margin: 12px 0; cursor: pointer; }
 .book-viewer .book-jump { display: inline-flex; gap: 6px; } .book-viewer .book-jump input { width: 110px; padding: 6px 8px; }
+
+/* أغلفة رقمية أصلية للروابط الرسمية (رقم الصف بدلاً من صورة الغلاف) */
+.official-book { display: flex !important; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+.official-book::before {
+  content: attr(data-grade); flex: 0 0 52px; height: 66px; border-radius: 8px; background: #166534; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700;
+}
