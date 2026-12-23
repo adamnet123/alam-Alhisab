@@ -70,7 +70,7 @@ const PART_OF: Record<string, number> = Object.fromEntries(
   (index.lessons as { id: string; part: number }[]).map(l => [l.id, l.part]),
 );
 // دروس لها صورة ملصق مُنشأة (الباقي يظهر بالرمز)
-const SAMPLE_ART = new Set(['g4m-01', 'g4m-02', 'g4m-03', 'g4m-04', 'g4m-05']);
+const SAMPLE_ART = new Set(['g4m-01', 'g4m-02', 'g4m-03', 'g4m-04', 'g4m-05', 'g4m-06', 'g4m-07', 'g4m-08', 'g4m-09', 'g4m-10']);
 // رمز يميّز كل درس (يظهر أمام عنوانه)
 const SYMBOL: Record<string, string> = {
   'g4m-01': '🔢', 'g4m-02': '⚖️', 'g4m-03': '🔟', 'g4m-04': '➕', 'g4m-05': '➖',
