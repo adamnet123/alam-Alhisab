@@ -3522,5 +3522,827 @@
    "outOf": 5,
    "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
+ },
+ {
+  "id": "g4e-u5-l1",
+  "title": "Vocabulary: hobbies",
+  "titleAr": "المفردات: الهوايات",
+  "bookPage": 11,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تسمّي الهوايات الشائعة بالإنجليزية، وتتحدث عنها بجملة بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: الهوايات",
+    "text": "انطق كل كلمة بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "go fishing",
+       "يذهب للصيد"
+      ],
+      [
+       "go sailing",
+       "يبحر"
+      ],
+      [
+       "play chess",
+       "يلعب الشطرنج"
+      ],
+      [
+       "play computer games",
+       "يلعب ألعاب الحاسوب"
+      ],
+      [
+       "build a robot",
+       "يبني روبوتاً"
+      ],
+      [
+       "knit",
+       "يحيك"
+      ],
+      [
+       "sew",
+       "يخيط"
+      ],
+      [
+       "skip",
+       "يقفز بالحبل"
+      ],
+      [
+       "kick a ball",
+       "يركل الكرة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جملة عن هوايتك",
+    "text": "نقول: I like going fishing. أي: أحب الذهاب للصيد. ونستعمل play مع الألعاب: I play chess. أي: ألعب الشطرنج."
+   },
+   {
+    "title": "ثالثاً: السؤال",
+    "text": "السؤال: What are your hobbies? أي: ما هواياتك؟ والجواب: I like building robots. أي: أحب بناء الروبوتات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى knit؟",
+    "solution": "يحيك، أي يصنع قطعة بالإبر."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى sew؟",
+    "answer": "يخيط"
+   },
+   {
+    "question": "أي فعل يناسب chess؟ (play / go)",
+    "answer": "play"
+   },
+   {
+    "question": "ترجم: يبحر",
+    "answer": "go sailing"
+   },
+   {
+    "question": "اكمل: I like ___ fishing. (go / goes)",
+    "answer": "going"
+   },
+   {
+    "question": "ما معنى skip؟",
+    "answer": "يقفز بالحبل"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l2",
+  "title": "Story and listening: a lost bird",
+  "titleAr": "قصة وتركيز الاستماع: عصفور صغير تائه",
+  "bookPage": 13,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تفهم قصة قصيرة عن مساعدة عصفور صغير، وترتب أحداثها.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "text": "هذه كلمات تحتاجها.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "nest",
+       "عش"
+      ],
+      [
+       "bird",
+       "عصفور"
+      ],
+      [
+       "help",
+       "مساعدة"
+      ],
+      [
+       "climb",
+       "يتسلق"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ترتيب الأحداث",
+    "text": "اقرأ الجمل ورتبها: أولاً وجدنا العش، ثم وضعنا العصفور فيه، وأخيراً ساعدنا الصغير على الخروج."
+   },
+   {
+    "title": "ثالثاً: أجب بجملة",
+    "text": "السؤال: What did Bo find? الجواب: Bo found a baby bird. أي: وجد بو عصفوراً صغيراً."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى nest؟",
+    "solution": "عش."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى climb؟",
+    "answer": "يتسلق"
+   },
+   {
+    "question": "ترجم: عش",
+    "answer": "nest"
+   },
+   {
+    "question": "اكمل: Bo found a baby ___. (bird / fish)",
+    "answer": "bird"
+   },
+   {
+    "question": "ما الحدث الأول في القصة؟ (find the bird / climb down)",
+    "answer": "find the bird"
+   },
+   {
+    "question": "ما معنى help؟",
+    "answer": "مساعدة"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l3",
+  "title": "Grammar: can and can't",
+  "titleAr": "القواعد: can وcan't",
+  "bookPage": 14,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تتحدث عن قدراتك باستعمال can وcan't، وتسأل وتجيب بـ Yes, I can أو No, I can't.",
+  "steps": [
+   {
+    "title": "أولاً: الإثبات",
+    "text": "نضع can قبل الفعل بدون to. مثال: I can swim. أي: أستطيع السباحة."
+   },
+   {
+    "title": "ثانياً: النفي",
+    "text": "نقول can't أو cannot. مثال: I can't sing well. أي: لا أستطيع الغناء جيداً.",
+    "table": {
+     "headers": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "I can swim.",
+       "أستطيع السباحة."
+      ],
+      [
+       "I can't swim.",
+       "لا أستطيع السباحة."
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: السؤال والجواب",
+    "text": "السؤال: Can you sew? الجواب: Yes, I can. أو No, I can't."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الفرق بين can وcan't؟",
+    "solution": "can للقدرة، وcan't لعدم القدرة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I ___ swim. (can / cans)",
+    "answer": "can"
+   },
+   {
+    "question": "اكمل: She ___ sew. (can't / cant-s)",
+    "answer": "can't"
+   },
+   {
+    "question": "اختر الجواب الصحيح: Can you knit? (Yes, I can / Yes, I cans)",
+    "answer": "Yes, I can"
+   },
+   {
+    "question": "صحّح: He can plays chess.",
+    "answer": "He can play chess."
+   },
+   {
+    "question": "ترجم: أستطيع الرسم",
+    "answer": "I can draw."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l4",
+  "title": "Vocabulary and grammar: adverbs",
+  "titleAr": "المفردات والقواعد: الظروف",
+  "bookPage": 15,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تصف طريقة قيام الشخص بالفعل باستعمال كلمات مثل well وquickly.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات الطريقة",
+    "text": "هذه الكلمات تصف الطريقة.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "well",
+       "جيداً"
+      ],
+      [
+       "badly",
+       "سيئاً"
+      ],
+      [
+       "loudly",
+       "بصوت عالٍ"
+      ],
+      [
+       "quietly",
+       "بهدوء"
+      ],
+      [
+       "carefully",
+       "بعناية"
+      ],
+      [
+       "quickly",
+       "بسرعة"
+      ],
+      [
+       "slowly",
+       "ببطء"
+      ],
+      [
+       "easily",
+       "بسهولة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: كيف نكوّنها؟",
+    "text": "غالباً نضيف ly إلى الصفة: quick تصبح quickly. مثال: She runs quickly. أي: تجري بسرعة."
+   },
+   {
+    "title": "ثالثاً: تحذير",
+    "text": "well لا تأخذ ly، وهي تصف الأداء الجيد: He swims well."
+   }
+  ],
+  "examples": [
+   {
+    "question": "كيف نكوّن quickly من quick؟",
+    "solution": "نضيف ly إلى الكلمة: quickly."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى carefully؟",
+    "answer": "بعناية"
+   },
+   {
+    "question": "اكمل: She reads ___. (quiet / quietly)",
+    "answer": "quietly"
+   },
+   {
+    "question": "ما معنى slowly؟",
+    "answer": "ببطء"
+   },
+   {
+    "question": "اكمل: He sings ___. (well / good)",
+    "answer": "well"
+   },
+   {
+    "question": "ترجم: بسهولة",
+    "answer": "easily"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l5",
+  "title": "Culture: ball games",
+  "titleAr": "ثقافة: الألعاب بالكرة",
+  "bookPage": 16,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تتعرف على ألعاب الكرة، وتصف ما يفعله اللاعبون.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات مفتاحية",
+    "text": "هذه الكلمات تتعلق بالألعاب.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "ball",
+       "كرة"
+      ],
+      [
+       "team",
+       "فريق"
+      ],
+      [
+       "kick",
+       "يركل"
+      ],
+      [
+       "throw",
+       "يرمي"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جمل بسيطة",
+    "text": "نقول: They are playing football. أي: إنهم يلعبون كرة القدم. ونقول: He kicks the ball. أي: يركل الكرة."
+   },
+   {
+    "title": "ثالثاً: اكتب عن لعبتك",
+    "text": "اكتب: I play football with my team. أي: ألعب كرة القدم مع فريقي."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى team؟",
+    "solution": "فريق."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى throw؟",
+    "answer": "يرمي"
+   },
+   {
+    "question": "ترجم: كرة",
+    "answer": "ball"
+   },
+   {
+    "question": "اكمل: He ___ the ball. (kick / kicks-now)",
+    "answer": "kicks"
+   },
+   {
+    "question": "اكمل: They are playing ___. (football / sail)",
+    "answer": "football"
+   },
+   {
+    "question": "ما معنى team؟ (فريق / ملعب)",
+    "answer": "فريق"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l6",
+  "title": "English in action: talking about preferences",
+  "titleAr": "الإنجليزية في العمل: الحديث عن التفضيلات",
+  "bookPage": 17,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تعبّر عن ما تفضله باستعمال I'd rather وI prefer.",
+  "steps": [
+   {
+    "title": "أولاً: التفضيل",
+    "text": "نقول: I'd rather draw than sing. أي: أفضل الرسم على الغناء. ونقول: I prefer football. أي: أفضل كرة القدم."
+   },
+   {
+    "title": "ثانياً: السؤال",
+    "text": "السؤال: Would you rather play chess or board games? أي: هل تفضل الشطرنج أم الألعاب اللوحية؟"
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: Would you rather sew or knit? B: I'd rather knit. أي: أفضل الحياكة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لنعبر عن تفضيلنا لكرة القدم؟",
+    "solution": "I prefer football."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I'd ___ draw than sing. (rather / more)",
+    "answer": "rather"
+   },
+   {
+    "question": "ترجم: أفضّل",
+    "answer": "I prefer"
+   },
+   {
+    "question": "اكمل: Would you ___ chess or board games? (rather / better)",
+    "answer": "rather"
+   },
+   {
+    "question": "ما معنى prefer؟",
+    "answer": "يفضّل"
+   },
+   {
+    "question": "اكمل: I'd rather ___ than sew. (knit / knits)",
+    "answer": "knit"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l7",
+  "title": "Skills: reading about activity days",
+  "titleAr": "المهارات: قراءة عن أيام الأنشطة",
+  "bookPage": 18,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تقرأ إعلاناً عن أنشطة وتجيب عن أسئلة عنه.",
+  "steps": [
+   {
+    "title": "أولاً: الإعلان",
+    "text": "اقرأ الإعلان عن يوم أنشطة في المركز. يذكر الإعلان أنشطة مثل التسلق والتدريب على الترامبولين والحرف اليدوية."
+   },
+   {
+    "title": "ثانياً: ابحث عن المعلومة",
+    "text": "السؤال: In which activity can you use paint? الجواب: In arts and crafts. أي: في الحرف الفنية."
+   },
+   {
+    "title": "ثالثاً: الكلمات المفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "safety",
+       "سلامة"
+      ],
+      [
+       "harness",
+       "حزام أمان"
+      ],
+      [
+       "climb",
+       "يتسلق"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى safety؟",
+    "solution": "سلامة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى harness؟",
+    "answer": "حزام أمان"
+   },
+   {
+    "question": "في أي نشاط نتسلق؟ (climbing / arts)",
+    "answer": "climbing"
+   },
+   {
+    "question": "ترجم: سلامة",
+    "answer": "safety"
+   },
+   {
+    "question": "ما معنى activity؟",
+    "answer": "نشاط"
+   },
+   {
+    "question": "اكمل: You can ___ very high. (jump / sew)",
+    "answer": "jump"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l8",
+  "title": "Skills: listening, speaking and writing a form",
+  "titleAr": "المهارات: الاستماع والحديث وكتابة استمارة",
+  "bookPage": 19,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تكتب استمارة بسيطة عن نفسك وتتحدث عن النشاط الذي تريده.",
+  "steps": [
+   {
+    "title": "أولاً: الخطة",
+    "text": "اسأل نفسك: ما اسم جهة الاتصال في الطوارئ؟ وهل لديك حساسية؟"
+   },
+   {
+    "title": "ثانياً: كتابة الاستمارة",
+    "text": "اكتب بالحروف الكبيرة في الاستمارة، وأكمل كل الخانات.",
+    "table": {
+     "headers": [
+      "الخانة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "First name",
+       "AMAL"
+      ],
+      [
+       "Emergency contact",
+       "YOUSUF AL BALUSHI"
+      ],
+      [
+       "Any allergies?",
+       "NO"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: الحديث عن النشاط",
+    "text": "نقول: I want to do trampolining. أي: أريد أن أمارس القفز على الترامبولين. Why? Because it's exciting. أي: لأنه مثير."
+   }
+  ],
+  "examples": [
+   {
+    "question": "لماذا نكتب الأسماء بالحروف الكبيرة في الاستمارة؟",
+    "solution": "لأن الاستمارة تحتاج كتابة واضحة بالحروف الكبيرة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I want to do ___. (trampolining / sew-ing-now)",
+    "answer": "trampolining"
+   },
+   {
+    "question": "ما معنى exciting؟",
+    "answer": "مثير"
+   },
+   {
+    "question": "ما معنى emergency contact؟",
+    "answer": "جهة الاتصال في الطوارئ"
+   },
+   {
+    "question": "اكمل: Because it is ___. (exciting / excite-ing-now)",
+    "answer": "exciting"
+   },
+   {
+    "question": "ماذا نكتب في خانة Any allergies؟ (yes / no)",
+    "answer": "no"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l9",
+  "title": "Phonics: ir, er, ur",
+  "titleAr": "الأصوات: ir وer وur",
+  "bookPage": 20,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تميّز الصوت المشترك في الحروف ir وer وur، وتجد كلمات تحتوي عليه.",
+  "steps": [
+   {
+    "title": "أولاً: الصوت",
+    "text": "هذه الأحرف الثلاثة تعطي الصوت نفسه تقريباً: ir في bird، وer في herbs، وur في fur."
+   },
+   {
+    "title": "ثانياً: تدرّب",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "الحرف"
+     ],
+     "rows": [
+      [
+       "bird",
+       "ir"
+      ],
+      [
+       "herbs",
+       "er"
+      ],
+      [
+       "fur",
+       "ur"
+      ],
+      [
+       "curl",
+       "ur"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: جملة للتدريب",
+    "text": "اقرأ: Is that a bird in the herbs? ثم تدرّب على الكلمات التي تحمل الصوت نفسه."
+   }
+  ],
+  "examples": [
+   {
+    "question": "أي حرف في bird؟",
+    "solution": "ir."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة تحتوي على ur؟ (fur / bell)",
+    "answer": "fur"
+   },
+   {
+    "question": "أي كلمة تحتوي على er؟ (herbs / skip)",
+    "answer": "herbs"
+   },
+   {
+    "question": "أي كلمة تحتوي على ir؟ (bird / kick)",
+    "answer": "bird"
+   },
+   {
+    "question": "اكمل بالحرف المناسب: c__l (ur / ir)",
+    "answer": "ur"
+   },
+   {
+    "question": "اقرأ: curl",
+    "answer": "curl"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l10",
+  "title": "Review: Hobbies",
+  "titleAr": "مراجعة: الهوايات",
+  "bookPage": 21,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تراجع الهوايات، وcan وcan't، والظروف، والتفضيلات.",
+  "steps": [
+   {
+    "title": "أولاً: راجع الهوايات",
+    "text": "تذكر go fishing، play chess، knit، sew."
+   },
+   {
+    "title": "ثانياً: راجع can وcan't",
+    "text": "I can swim. I can't sing."
+   },
+   {
+    "title": "ثالثاً: راجع الظروف",
+    "text": "quickly، slowly، quietly، carefully."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ماذا تعني knit؟",
+    "solution": "يحيك."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى sew؟",
+    "answer": "يخيط"
+   },
+   {
+    "question": "اكمل: She ___ swim. (can / cans)",
+    "answer": "can"
+   },
+   {
+    "question": "ما معنى quietly؟",
+    "answer": "بهدوء"
+   },
+   {
+    "question": "اكمل: I'd ___ draw than sing. (rather / more)",
+    "answer": "rather"
+   },
+   {
+    "question": "ترجم: يتسلق",
+    "answer": "climb"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u5-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة الهوايات",
+  "bookPage": 22,
+  "unit": "Hobbies",
+  "semester": 2,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة الخامسة، وتقرأ قصة قصيرة وتختار الكلمة المناسبة.",
+  "steps": [
+   {
+    "title": "أولاً: اقرأ القصة كلها",
+    "text": "اقرأ القصة قبل الإجابة، ثم اختر الكلمة المناسبة لكل فراغ من الكلمات المعطاة."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "جرب كل كلمة في الفراغ، واختر الكلمة التي تناسب المعنى والقواعد."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الكلمة المناسبة: He can ___ very well. (swim / swims)",
+    "solution": "swim"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: Yasir loves ___ fishing. (go / goes)",
+    "answer": "going"
+   },
+   {
+    "question": "اكمل: He goes fishing on Fridays ___ Saturdays. (and / but)",
+    "answer": "and"
+   },
+   {
+    "question": "ما معنى river؟",
+    "answer": "نهر"
+   },
+   {
+    "question": "اكمل: Yasir jumps ___. (in / on)",
+    "answer": "in"
+   },
+   {
+    "question": "ما الكلمة التي تعني 'مدرسة'؟",
+    "answer": "school"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
  }
 ]
