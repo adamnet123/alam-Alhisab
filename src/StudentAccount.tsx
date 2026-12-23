@@ -3,6 +3,20 @@ import { useState } from 'react';
 import { LockKeyhole, LogOut } from 'lucide-react';
 import { studentLogin } from './server';
 
+// رقم التبرع الاختياري: من أراد يتبرع، ومن لم يرد فله الخيار
+const DONATION_PHONE = '99168080';
+const DONATION_PHONE_AR = '٩٩١٦٨٠٨٠';
+
+function DonationBox() {
+  return (
+    <div className="question-card" style={{ marginTop: 16 }}>
+      <b>ادعم تطوير التطبيق (اختياري)</b>
+      <p>التبرع اختياري تماماً، ومن لم يرد فلا شيء عليه. للتبرع اتصل أو أرسل رسالة على الرقم:</p>
+      <a className="soft-btn" href={`tel:${DONATION_PHONE}`}>{DONATION_PHONE_AR}</a>
+    </div>
+  );
+}
+
 export type StudentSession = { id: string; nickname: string; avatar: string | null; class_id: string | null };
 const SESSION_KEY = 'sara-student-session';
 
@@ -57,6 +71,7 @@ export default function StudentAccount() {
         <h1>أهلاً {session.nickname} {session.avatar ?? ''}</h1>
         <p className="lead">حسابك مفتوح على هذا الجهاز.</p>
         <button className="soft-btn" onClick={leave}><LogOut size={16} /> تسجيل الخروج</button>
+        <DonationBox />
       </section>
     );
   }
@@ -80,6 +95,7 @@ export default function StudentAccount() {
         {error && <p role="alert" style={{ color: '#b91c1c' }}>{error}</p>}
         <button className="primary-btn" onClick={enter} disabled={busy}><LockKeyhole size={16} /> {busy ? 'جارٍ الدخول…' : 'دخول'}</button>
       </div>
+      <DonationBox />
     </section>
   );
 }
