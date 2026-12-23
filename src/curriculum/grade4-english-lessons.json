@@ -2228,5 +2228,679 @@
    "outOf": 5,
    "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
+ },
+ {
+  "id": "g4e-u4-l1",
+  "title": "Vocabulary: jobs",
+  "titleAr": "المفردات: الوظائف",
+  "bookPage": 85,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تسمّي الوظائف الشائعة بالإنجليزية، وتعرف ماذا يفعل كل شخص في عمله.",
+  "steps": [
+   {
+    "title": "أولاً: أسماء الوظائف",
+    "text": "هذه أسماء وظائف نسمعها كثيراً. انطقها بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "scientist",
+       "عالم"
+      ],
+      [
+       "farmer",
+       "مزارع"
+      ],
+      [
+       "firefighter",
+       "رجل إطفاء"
+      ],
+      [
+       "police officer",
+       "ضابط شرطة"
+      ],
+      [
+       "dentist",
+       "طبيب أسنان"
+      ],
+      [
+       "lawyer",
+       "محامٍ"
+      ],
+      [
+       "mechanic",
+       "ميكانيكي"
+      ],
+      [
+       "chef",
+       "طاهٍ"
+      ],
+      [
+       "vet",
+       "طبيب بيطري"
+      ],
+      [
+       "engineer",
+       "مهندس"
+      ],
+      [
+       "bus driver",
+       "سائق حافلة"
+      ],
+      [
+       "computer programmer",
+       "مبرمج حاسوب"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ماذا يفعل الشخص؟",
+    "text": "نقول: A dentist treats teeth. أي: طبيب الأسنان يعالج الأسنان. وA chef cooks food أي الطاهي يطبخ الطعام."
+   },
+   {
+    "title": "ثالثاً: تدرّب على السؤال",
+    "text": "نسأل: What does he do? أي: ماذا يعمل؟ وتكون الإجابة: He is a farmer. أي: هو مزارع."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى firefighter؟",
+    "solution": "رجل إطفاء، وهو يطفئ الحرائق."
+   },
+   {
+    "question": "ماذا يفعل الطاهي؟",
+    "solution": "يطبخ الطعام، لذلك هو chef."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى dentist؟",
+    "answer": "طبيب أسنان"
+   },
+   {
+    "question": "أي وظيفة تصلح السيارات؟ (chef / mechanic)",
+    "answer": "mechanic"
+   },
+   {
+    "question": "ترجم: محامٍ",
+    "answer": "lawyer"
+   },
+   {
+    "question": "أي وظيفة تطبخ الطعام؟ (chef / vet)",
+    "answer": "chef"
+   },
+   {
+    "question": "ما معنى vet؟",
+    "answer": "طبيب بيطري"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l3",
+  "title": "Grammar: present continuous",
+  "titleAr": "القواعد: المضارع المستمر",
+  "bookPage": 88,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تتحدث عن شيء يحدث الآن باستعمال am أو is أو are مع فعل ينتهي بـ ing، وتكوّن النفي والسؤال.",
+  "steps": [
+   {
+    "title": "أولاً: الإثبات",
+    "text": "نستعمل is مع المفرد، و are مع الجمع، و am مع I. ثم نضيف الفعل مع ing. مثال: She is cooking now.",
+    "table": {
+     "headers": [
+      "الفاعل",
+      "الفعل"
+     ],
+     "rows": [
+      [
+       "I",
+       "am working"
+      ],
+      [
+       "He / She",
+       "is working"
+      ],
+      [
+       "We / They",
+       "are working"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: النفي",
+    "text": "نضيف not بعد is أو are. مثال: They aren't working today. وتُكتب aren't اختصاراً لـ are not."
+   },
+   {
+    "title": "ثالثاً: السؤال",
+    "text": "نبدأ بـ is أو are ثم الفاعل ثم الفعل مع ing. مثال: Is she driving? Yes, she is. أو No, she isn't."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا تعني ing في cooking؟",
+    "solution": "تدل على أن الفعل يحدث الآن."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: She ___ (cook) now.",
+    "answer": "is cooking"
+   },
+   {
+    "question": "اكمل: They ___ (not work) today.",
+    "answer": "aren't working"
+   },
+   {
+    "question": "اكمل السؤال: Is he ___ (drive) the bus?",
+    "answer": "driving"
+   },
+   {
+    "question": "صحّح: He cooking now.",
+    "answer": "He is cooking now."
+   },
+   {
+    "question": "ترجم: هو يعمل الآن",
+    "answer": "He is working now."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l4",
+  "title": "Vocabulary and grammar: work verbs",
+  "titleAr": "المفردات والقواعد: أفعال العمل",
+  "bookPage": 89,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تستعمل أفعال العمل مثل drive وfix وtreat وteach، وتربطها بالوظيفة المناسبة.",
+  "steps": [
+   {
+    "title": "أولاً: أفعال العمل",
+    "text": "هذه الأفعال تصف ما يفعله الشخص في عمله.",
+    "table": {
+     "headers": [
+      "الفعل",
+      "المعنى",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "drive",
+       "يقود",
+       "bus driver"
+      ],
+      [
+       "fix",
+       "يصلح",
+       "mechanic"
+      ],
+      [
+       "treat",
+       "يعالج",
+       "dentist / vet"
+      ],
+      [
+       "teach",
+       "يعلّم",
+       "teacher"
+      ],
+      [
+       "cook",
+       "يطبخ",
+       "chef"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: الفعل مع he أو she",
+    "text": "مع he وshe نضيف s إلى الفعل في المضارع العادي. مثال: The mechanic fixes cars. أي: الميكانيكي يصلح السيارات."
+   },
+   {
+    "title": "ثالثاً: جملة كاملة",
+    "text": "مثال: My uncle is a bus driver. He drives every morning."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا يفعل الميكانيكي؟",
+    "solution": "يصلح السيارات، والفعل fixes."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى treat؟",
+    "answer": "يعالج"
+   },
+   {
+    "question": "اكمل: The mechanic ___ the car. (fix / fixes)",
+    "answer": "fixes"
+   },
+   {
+    "question": "ماذا يفعل المعلم؟ (teach / drive)",
+    "answer": "teach"
+   },
+   {
+    "question": "ترجم: يقود",
+    "answer": "drive"
+   },
+   {
+    "question": "اكمل: My uncle ___ a bus. (drive / drives)",
+    "answer": "drives"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l5",
+  "title": "Culture: unusual jobs around the world",
+  "titleAr": "ثقافة: وظائف غير معتادة حول العالم",
+  "bookPage": 90,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تقرأ عن وظائف مختلفة حول العالم، وتفهم الفكرة الرئيسية، وتكتب عن وظيفة تعجبك.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "هناك وظائف غير معتادة، أي مختلفة عما نراه عادة. وكل وظيفة مفيدة للمجتمع، والفكرة الرئيسية أن نحترم كل عمل."
+   },
+   {
+    "title": "ثانياً: كلمات مفتاحية",
+    "text": "انتبه لهذه الكلمات.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "unusual",
+       "غير معتاد"
+      ],
+      [
+       "useful",
+       "مفيد"
+      ],
+      [
+       "work with",
+       "يعمل مع"
+      ],
+      [
+       "bees",
+       "نحل"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: اكتب عن وظيفة",
+    "text": "اكتب جملتين عن وظيفة تعجبك. مثال: A beekeeper works with bees. It is an unusual and useful job."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى useful؟",
+    "solution": "مفيد، أي له فائدة للناس."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى unusual؟",
+    "answer": "غير معتاد"
+   },
+   {
+    "question": "ما معنى bees؟",
+    "answer": "نحل"
+   },
+   {
+    "question": "ترجم: مفيد",
+    "answer": "useful"
+   },
+   {
+    "question": "ما الكلمة التي تعني 'يعمل مع'؟",
+    "answer": "work with"
+   },
+   {
+    "question": "أي كلمة تصف وظيفة غير معتادة؟ (unusual / unusually-jobs)",
+    "answer": "unusual"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l6",
+  "title": "English in action: calling the emergency services",
+  "titleAr": "الإنجليزية في العمل: الاتصال بخدمات الطوارئ",
+  "bookPage": 91,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تطلب المساعدة بأدب عند الطوارئ، وتشرح المشكلة بجمل بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: كيف نطلب المساعدة؟",
+    "text": "نقول: Please send help! أو I need an ambulance, please. أي: أحتاج سيارة إسعاف من فضلك."
+   },
+   {
+    "title": "ثانياً: كيف نشرح المشكلة؟",
+    "text": "نقول: My father is sick أو My leg hurts. أي: أبي مريض، أو ساقي تؤلمني.",
+    "table": {
+     "headers": [
+      "المشكلة",
+      "العبارة"
+     ],
+     "rows": [
+      [
+       "مريض",
+       "He is sick."
+      ],
+      [
+       "ألم في الساق",
+       "My leg hurts."
+      ],
+      [
+       "حادث",
+       "There is an accident."
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: Hello, I need an ambulance! B: What is the problem? A: My brother fell. His leg hurts."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لنطلب سيارة إسعاف؟",
+    "solution": "I need an ambulance, please."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I need an ___, please.",
+    "answer": "ambulance"
+   },
+   {
+    "question": "ترجم: الشرطة",
+    "answer": "police"
+   },
+   {
+    "question": "اكمل: My ___ hurts. (leg / jobs)",
+    "answer": "leg"
+   },
+   {
+    "question": "ما معنى sick؟",
+    "answer": "مريض"
+   },
+   {
+    "question": "اكمل: Please send ___! (help / hello)",
+    "answer": "help"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l7",
+  "title": "Skills: writing about a family member's job",
+  "titleAr": "المهارات: الكتابة عن وظيفة أحد أفراد الأسرة",
+  "bookPage": 92,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تكتب عن وظيفة أحد أفراد أسرتك في ثلاث جمل بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: البداية",
+    "text": "ابدأ بالاسم والوظيفة. مثال: My father is a farmer."
+   },
+   {
+    "title": "ثانياً: التفاصيل",
+    "text": "أضف ما يفعله الشخص ومتى. مثال: He works on a farm. He gets up early."
+   },
+   {
+    "title": "ثالثاً: الختام",
+    "text": "اختم بجملة تعبّر عن رأيك. مثال: I think his job is useful."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الجملة الأولى التي نكتبها عن وظيفة أبيك؟",
+    "solution": "My father is a farmer."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: My father ___ a farmer. (is / are)",
+    "answer": "is"
+   },
+   {
+    "question": "اختر الصحيح: (a) My mother is a teacher. (b) My mother teacher is.",
+    "answer": "a"
+   },
+   {
+    "question": "اكمل: He ___ early. (gets up / get up)",
+    "answer": "gets up"
+   },
+   {
+    "question": "ترجم: مهندس",
+    "answer": "engineer"
+   },
+   {
+    "question": "ماذا نكتب في كتاب الوظائف؟ (about a job / about a car)",
+    "answer": "about a job"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l9",
+  "title": "Phonics: ew",
+  "titleAr": "الأصوات: ew",
+  "bookPage": 94,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تميّز صوت ew في كلمات مثل blew وchew وscrew، وتجد كلمات لها الصوت نفسه.",
+  "steps": [
+   {
+    "title": "أولاً: ew",
+    "text": "في كلمات مثل chew وscrew وblew يُنطق ew بصوت 'و' ممدودة."
+   },
+   {
+    "title": "ثانياً: تدرّب",
+    "text": "اقرأ الكلمات مرتبطة مع بعضها، ثم أعطِ كلمة تنتهي بالصوت نفسه.",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "الصوت"
+     ],
+     "rows": [
+      [
+       "chew",
+       "و"
+      ],
+      [
+       "screw",
+       "و"
+      ],
+      [
+       "blew",
+       "و"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "أي كلمة تشبه chew؟",
+    "solution": "screw، لأن الصوت نفسه في آخرها."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة تشبه chew؟ (screw / cup)",
+    "answer": "screw"
+   },
+   {
+    "question": "أي كلمة فيها ew؟ (blew / bell)",
+    "answer": "blew"
+   },
+   {
+    "question": "أي كلمة لها صوت ue مثل blue؟ (new / bell)",
+    "answer": "new"
+   },
+   {
+    "question": "أي كلمة تشبه blew؟ (chew / bell)",
+    "answer": "chew"
+   },
+   {
+    "question": "اقرأ: screw",
+    "answer": "screw"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l10",
+  "title": "Review: All about jobs",
+  "titleAr": "مراجعة: كل شيء عن الوظائف",
+  "bookPage": 95,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تراجع الوظائف، والمضارع المستمر، وأفعال العمل، وطلب المساعدة.",
+  "steps": [
+   {
+    "title": "أولاً: راجع الوظائف",
+    "text": "تذكر dentist وfarmer وchef وmechanic وlawyer."
+   },
+   {
+    "title": "ثانياً: راجع المضارع المستمر",
+    "text": "am أو is أو are مع فعل ينتهي بـ ing."
+   },
+   {
+    "title": "ثالثاً: راجع الفعل مع he وshe",
+    "text": "نضيف s إلى الفعل: fixes وdrives."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ماذا تعني treat؟",
+    "solution": "يعالج"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: She ___ (cook) now.",
+    "answer": "is cooking"
+   },
+   {
+    "question": "ماذا يفعل طبيب الأسنان؟ (treats teeth / cooks food)",
+    "answer": "treats teeth"
+   },
+   {
+    "question": "ترجم: مزارع",
+    "answer": "farmer"
+   },
+   {
+    "question": "ما معنى treat؟",
+    "answer": "يعالج"
+   },
+   {
+    "question": "اكمل: The chef ___ food. (cook / cooks)",
+    "answer": "cooks"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u4-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة كل شيء عن الوظائف",
+  "bookPage": 96,
+  "unit": "All about jobs",
+  "semester": 1,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة الرابعة.",
+  "steps": [
+   {
+    "title": "أولاً: قبل الاختبار",
+    "text": "راجع الوظائف والمضارع المستمر، ثم اقرأ كل سؤال مرتين."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "في المضارع المستمر تأكد من وجود ing بعد الفعل."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الصحيح: (a) He is drive. (b) He is driving.",
+    "solution": "b"
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة وظيفة؟ (lawyer / lawn)",
+    "answer": "lawyer"
+   },
+   {
+    "question": "اكمل: They ___ playing now. (is / are)",
+    "answer": "are"
+   },
+   {
+    "question": "اختر الصحيح: (a) He is drive. (b) He is driving.",
+    "answer": "b"
+   },
+   {
+    "question": "ماذا يفعل الطاهي؟ (cooks / fixes)",
+    "answer": "cooks"
+   },
+   {
+    "question": "اكمل: Please send an ___. (ambulance / bus)",
+    "answer": "ambulance"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
  }
 ]
