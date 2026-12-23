@@ -3753,12 +3753,12 @@
     "answer": "can"
    },
    {
-    "question": "اكمل: She ___ sew. (can't / cant-s)",
+    "question": "She ___ swim, she is too small. (can / can't)",
     "answer": "can't"
    },
    {
-    "question": "اختر الجواب الصحيح: Can you knit? (Yes, I can / Yes, I cans)",
-    "answer": "Yes, I can"
+    "question": "Can you knit? (Yes, I can. / Yes, I cans.)",
+    "answer": "Yes, I can."
    },
    {
     "question": "صحّح: He can plays chess.",
@@ -3933,7 +3933,7 @@
     "answer": "ball"
    },
    {
-    "question": "اكمل: He ___ the ball. (kick / kicks-now)",
+    "question": "He ___ the ball. (kick / kicks)",
     "answer": "kicks"
    },
    {
@@ -4132,7 +4132,7 @@
   ],
   "practice": [
    {
-    "question": "اكمل: I want to do ___. (trampolining / sew-ing-now)",
+    "question": "I want to do ___. (trampolining / sewing)",
     "answer": "trampolining"
    },
    {
@@ -4144,7 +4144,7 @@
     "answer": "جهة الاتصال في الطوارئ"
    },
    {
-    "question": "اكمل: Because it is ___. (exciting / excite-ing-now)",
+    "question": "Because it is ___. (exciting / excited)",
     "answer": "exciting"
    },
    {
