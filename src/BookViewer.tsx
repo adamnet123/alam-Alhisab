@@ -173,6 +173,13 @@ export default function BookViewer() {
             <b>مكتبة المناهج العُمانية</b>
             <small> (الموقع الرسمي لوزارة التربية والتعليم)</small>
           </a>
+          <div className="book-shelf-grade"><h2>روابط الصف الرابع في الموقع الرسمي</h2>
+            <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_CB_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4A - كتاب الطالب (نسخة إلكترونية)</a>
+            <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4A - كتاب النشاط</a>
+            <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4B - كتاب الطالب</a>
+            <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4B - كتاب الطالب (نسخة إلكترونية)</a>
+            <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_AB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4B - كتاب النشاط</a>
+          </div>
           {[3, 4, 5, 6].map(g => (
             <div key={g} className="book-shelf-grade">
               <h2>الصف {g === 3 ? 'الثالث' : g === 4 ? 'الرابع' : g === 5 ? 'الخامس' : 'السادس'}</h2>
