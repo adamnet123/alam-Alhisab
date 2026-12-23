@@ -21,6 +21,54 @@ function savePage(key: string, value: unknown) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* مساحة الجهاز ممتلئة */ }
 }
 
+
+const OFFICIAL_BOOKS: { grade: string; title: string; url: string }[] = [
+  { grade: '٤', title: 'التربية الإسلامية - الفصل الأول (1)', url: 'https://home.moe.gov.om/ar/manaheg/67/show/85' },
+  { grade: '٤', title: 'التربية الإسلامية - الفصل الأول (2)', url: 'https://home.moe.gov.om/ar/manaheg/67/show/86' },
+  { grade: '٤', title: 'التربية الإسلامية - الفصل الثاني (1)', url: 'https://home.moe.gov.om/ar/manaheg/68/show/87' },
+  { grade: '٤', title: 'التربية الإسلامية - الفصل الثاني (2)', url: 'https://home.moe.gov.om/ar/manaheg/68/show/88' },
+  { grade: '٤', title: 'أحب لغتي - دليل ولي الأمر', url: 'https://home.moe.gov.om/ar/manaheg/69/show/89' },
+  { grade: '٤', title: 'أحب لغتي - الفصل الأول (1)', url: 'https://home.moe.gov.om/ar/manaheg/70/show/90' },
+  { grade: '٤', title: 'أحب لغتي - الفصل الأول (2)', url: 'https://home.moe.gov.om/ar/manaheg/70/show/91' },
+  { grade: '٤', title: 'أحب لغتي - الفصل الثاني (1)', url: 'https://home.moe.gov.om/ar/manaheg/71/show/92' },
+  { grade: '٤', title: 'أحب لغتي - الفصل الثاني (2)', url: 'https://home.moe.gov.om/ar/manaheg/71/show/93' },
+  { grade: '٤', title: 'English - Class Book - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/73/show/94' },
+  { grade: '٤', title: 'English - Activity Book - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/73/show/95' },
+  { grade: '٤', title: 'English - Class Book - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/74/show/96' },
+  { grade: '٤', title: 'الصف الرابع - الفصل 4A - كتاب الطالب (نسخة إلكترونية)', url: 'https://ict.moe.gov.om/book/PDF/4/cls4_4A_CB_eBooks/index.html' },
+  { grade: '٤', title: 'الصف الرابع - الفصل 4A - كتاب النشاط', url: 'https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/index.html' },
+  { grade: '٤', title: 'الصف الرابع - الفصل 4B - كتاب الطالب', url: 'https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB/index.html' },
+  { grade: '٤', title: 'الصف الرابع - الفصل 4B - كتاب الطالب (نسخة إلكترونية)', url: 'https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB_eBooks/index.html' },
+  { grade: '٤', title: 'الصف الرابع - الفصل 4B - كتاب النشاط', url: 'https://ict.moe.gov.om/book/PDF/4/cls4_4B_AB/index.html' },
+  { grade: '٥', title: 'الصف الخامس - الفصل 5A - كتاب الطالب (نسخة إلكترونية)', url: 'https://ict.moe.gov.om/book/PDF/5/cls5_cb_5A_eBooks/index.html' },
+  { grade: '٥', title: 'الصف الخامس - الفصل 5A - كتاب النشاط (نسخة إلكترونية)', url: 'https://ict.moe.gov.om/book/PDF/5/cls5_Activity_5A_eBooks/index.html' },
+  { grade: '٦', title: 'التربية الإسلامية - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/110/show/130' },
+  { grade: '٦', title: 'التربية الإسلامية', url: 'https://home.moe.gov.om/ar/manaheg/109/show/131' },
+  { grade: '٦', title: 'اللغة العربية - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/112/show/132' },
+  { grade: '٦', title: 'اللغة العربية - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/113/show/133' },
+  { grade: '٦', title: 'English - Class Book - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/115/show/134' },
+  { grade: '٦', title: 'English - Activity Book - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/115/show/135' },
+  { grade: '٦', title: 'English - Class Book - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/116/show/136' },
+  { grade: '٦', title: 'English - Workbook - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/116/show/137' },
+  { grade: '٦', title: 'الرياضيات - كتاب الطالب - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/118/show/138' },
+  { grade: '٦', title: 'الرياضيات - كتاب الطالب - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/119/show/139' },
+  { grade: '٦', title: 'الرياضيات - كتاب النشاط - الفصل الأول', url: 'https://home.moe.gov.om/ar/manaheg/118/show/140' },
+  { grade: '٦', title: 'الرياضيات - كتاب النشاط - الفصل الثاني', url: 'https://home.moe.gov.om/ar/manaheg/119/show/141' },
+];
+
+function OfficialBooks() {
+  return (
+    <div className="book-shelf-grade">
+      <h2>كتب الموقع الرسمي (اضغط مشاهدة)</h2>
+      {OFFICIAL_BOOKS.map(b => (
+        <a key={b.url} className="book-card official-book" data-grade={b.grade} href={b.url} target="_blank" rel="noopener noreferrer">
+          <span>مشاهدة: {b.title}</span>
+        </a>
+      ))}
+    </div>
+  );
+}
+
 export default function BookViewer() {
   const [file, setFile] = useState<{ name: string; data: ArrayBuffer } | null>(null);
   const [doc, setDoc] = useState<pdfjs.PDFDocumentProxy | null>(null);
@@ -173,18 +221,7 @@ export default function BookViewer() {
             <b>مكتبة المناهج العُمانية</b>
             <small> (الموقع الرسمي لوزارة التربية والتعليم)</small>
           </a>
-          <div className="book-shelf-grade"><h2>روابط الصف الرابع في الموقع الرسمي</h2>
-            <a className="book-card official-book" data-grade="٤" href="https://home.moe.gov.om/module.php?GetLang=ar&m=manaheg&CatID=0&g=65&q=" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: صفحة كتب الصف الرابع في مكتبة المناهج بوزارة التربية</a>
-            <a className="book-card official-book" data-grade="٤" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_CB_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الرابع - الفصل 4A - كتاب الطالب (نسخة إلكترونية)</a>
-            <a className="book-card official-book" data-grade="٤" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الرابع - الفصل 4A - كتاب النشاط</a>
-            <a className="book-card official-book" data-grade="٤" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الرابع - الفصل 4B - كتاب الطالب</a>
-            <a className="book-card official-book" data-grade="٤" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الرابع - الفصل 4B - كتاب الطالب (نسخة إلكترونية)</a>
-            <a className="book-card official-book" data-grade="٤" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_AB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الرابع - الفصل 4B - كتاب النشاط</a>
-          </div>
-          <div className="book-shelf-grade"><h2>روابط الصف الخامس في الموقع الرسمي</h2>
-            <a className="book-card official-book" data-grade="٥" href="https://ict.moe.gov.om/book/PDF/5/cls5_cb_5A_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الخامس - الفصل 5A - كتاب الطالب (نسخة إلكترونية)</a>
-            <a className="book-card official-book" data-grade="٥" href="https://ict.moe.gov.om/book/PDF/5/cls5_Activity_5A_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>مشاهدة: الصف الخامس - الفصل 5A - كتاب النشاط (نسخة إلكترونية)</a>
-          </div>
+          <OfficialBooks />
           {[3, 4, 5, 6].map(g => (
             <div key={g} className="book-shelf-grade">
               <h2>الصف {g === 3 ? 'الثالث' : g === 4 ? 'الرابع' : g === 5 ? 'الخامس' : 'السادس'}</h2>
