@@ -5184,5 +5184,1664 @@
    "outOf": 5,
    "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
   }
+ },
+ {
+  "id": "g4e-u7-l1",
+  "title": "Vocabulary: objects from the past",
+  "titleAr": "المفردات: أشياء من الماضي",
+  "bookPage": 59,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تسمّي أشياء قديمة وتعرف مما صُنعت.",
+  "steps": [
+   {
+    "title": "أولاً: الكلمات",
+    "text": "انطق كل كلمة بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "wall",
+       "جدار"
+      ],
+      [
+       "sword",
+       "سيف"
+      ],
+      [
+       "jewellery",
+       "مجوهرات"
+      ],
+      [
+       "ring",
+       "خاتم"
+      ],
+      [
+       "necklace",
+       "عقد"
+      ],
+      [
+       "coins",
+       "عملات"
+      ],
+      [
+       "jar",
+       "جرة"
+      ],
+      [
+       "well",
+       "بئر"
+      ],
+      [
+       "stone",
+       "حجر"
+      ],
+      [
+       "silver",
+       "فضة"
+      ],
+      [
+       "clay",
+       "طين"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ممّ صُنعت؟",
+    "text": "نقول: The jar is made of clay. أي: الجرة مصنوعة من الطين."
+   },
+   {
+    "title": "ثالثاً: جملة كاملة",
+    "text": "نقول: They made a ring from silver. أي: صنعوا خاتماً من الفضة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى jewellery؟",
+    "solution": "مجوهرات."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى well؟",
+    "answer": "بئر"
+   },
+   {
+    "question": "ترجم: سيف",
+    "answer": "sword"
+   },
+   {
+    "question": "اكمل: The ring is made of ___. (silver / clay)",
+    "answer": "silver"
+   },
+   {
+    "question": "ما معنى coins؟",
+    "answer": "عملات"
+   },
+   {
+    "question": "اكمل: The house is made of ___. (stone / jewellery)",
+    "answer": "stone"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l2",
+  "title": "Story: a jar of coins",
+  "titleAr": "القصة: جرة من العملات",
+  "bookPage": 61,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تفهم قصة قصيرة عن اكتشاف جرة قديمة، وترتب أحداثها.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "careful",
+       "حذر"
+      ],
+      [
+       "museum",
+       "متحف"
+      ],
+      [
+       "tell",
+       "يخبر"
+      ],
+      [
+       "old",
+       "قديم"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ترتيب الأحداث",
+    "text": "أولاً وجد بو شيئاً في الأرض. ثم ظنّه فضة. وأخيراً قرروا إخبار المدير في المتحف."
+   },
+   {
+    "title": "ثالثاً: أجب بجملة",
+    "text": "السؤال: What did Bo find? الجواب: He found a jar of coins. أي: وجد جرة من العملات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى museum؟",
+    "solution": "متحف."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى careful؟",
+    "answer": "حذر"
+   },
+   {
+    "question": "ترجم: قديم",
+    "answer": "old"
+   },
+   {
+    "question": "اكمل: We must ___ Mr Hazim. (tell / sell)",
+    "answer": "tell"
+   },
+   {
+    "question": "اكمل: He found a jar of ___. (coins / stones)",
+    "answer": "coins"
+   },
+   {
+    "question": "ما معنى museum في الجملة: We are at the museum؟ (متحف / مدرسة)",
+    "answer": "متحف"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l3",
+  "title": "Grammar: past simple (affirmative and negative)",
+  "titleAr": "القواعد: الماضي البسيط (الإثبات والنفي)",
+  "bookPage": 62,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تتحدث عن الماضي بالإثبات والنفي باستعمال used وdidn't.",
+  "steps": [
+   {
+    "title": "أولاً: الإثبات",
+    "text": "نضيف ed إلى الفعل في الماضي: play تصبح played. مثال: I played football yesterday. أي: لعبت كرة القدم أمس."
+   },
+   {
+    "title": "ثانياً: النفي",
+    "text": "نستعمل didn't مع الفعل الأساسي بدون ed. مثال: I didn't play tennis. أي: لم ألعب التنس."
+   },
+   {
+    "title": "ثالثاً: أمثلة",
+    "table": {
+     "headers": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "They used clay.",
+       "استعملوا الطين."
+      ],
+      [
+       "They didn't use stone.",
+       "لم يستعملوا الحجر."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "كيف نكوّن الماضي من play؟",
+    "solution": "played."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: They ___ clay to make jars. (used / use)",
+    "answer": "used"
+   },
+   {
+    "question": "اكمل: I ___ tennis. (didn't play / didn't played)",
+    "answer": "didn't play"
+   },
+   {
+    "question": "ترجم: لم يستعملوا",
+    "answer": "didn't use"
+   },
+   {
+    "question": "صحّح: I didn't played tennis.",
+    "answer": "I didn't play tennis."
+   },
+   {
+    "question": "اكمل: We ___ a lot today. (learned / learn)",
+    "answer": "learned"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l4",
+  "title": "Vocabulary and grammar: verbs of the past",
+  "titleAr": "المفردات والقواعد: أفعال في الماضي",
+  "bookPage": 63,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تستعمل أفعالاً مثل live وwork وvisit بصيغة الماضي.",
+  "steps": [
+   {
+    "title": "أولاً: الأفعال",
+    "table": {
+     "headers": [
+      "الفعل",
+      "الماضي"
+     ],
+     "rows": [
+      [
+       "live",
+       "lived"
+      ],
+      [
+       "work",
+       "worked"
+      ],
+      [
+       "visit",
+       "visited"
+      ],
+      [
+       "arrive",
+       "arrived"
+      ],
+      [
+       "start",
+       "started"
+      ],
+      [
+       "stop",
+       "stopped"
+      ],
+      [
+       "need",
+       "needed"
+      ],
+      [
+       "use",
+       "used"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جملة",
+    "text": "نقول: People lived here a long time ago. أي: عاش الناس هنا منذ زمن بعيد."
+   },
+   {
+    "title": "ثالثاً: سؤال",
+    "text": "نسأل: Did they use umbrellas? Yes, they did. أي: هل استعملوا المظلات؟ نعم."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الماضي من stop؟",
+    "solution": "stopped."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما الماضي من visit؟",
+    "answer": "visited"
+   },
+   {
+    "question": "اكمل: They ___ here long ago. (live / lived)",
+    "answer": "lived"
+   },
+   {
+    "question": "ترجم: وصلوا",
+    "answer": "arrived"
+   },
+   {
+    "question": "اكمل: Did they ___ umbrellas? (use / used)",
+    "answer": "use"
+   },
+   {
+    "question": "اكمل: Yes, they ___. (did / do)",
+    "answer": "did"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l5",
+  "title": "Culture: discoveries in Oman",
+  "titleAr": "ثقافة: اكتشافات في عُمان",
+  "bookPage": 64,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تتعرف على اكتشافات أثرية في عُمان، وتلخص واحداً منها بجملتين.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "في عُمان مواقع أثرية كثيرة، والناس يكتشفون أشياء جديدة عن الماضي كل عام."
+   },
+   {
+    "title": "ثانياً: كلمات مفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "discovery",
+       "اكتشاف"
+      ],
+      [
+       "ancient",
+       "قديم جداً"
+      ],
+      [
+       "coins",
+       "عملات"
+      ],
+      [
+       "tower",
+       "برج"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: تلخيص",
+    "text": "اكتب: In 1979, people found a jar of coins in Sinaw. أي: في عام 1979 وجد الناس جرة من العملات في سينو."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى discovery؟",
+    "solution": "اكتشاف."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى tower؟",
+    "answer": "برج"
+   },
+   {
+    "question": "ترجم: اكتشاف",
+    "answer": "discovery"
+   },
+   {
+    "question": "اكمل: In 1979, people ___ a jar. (found / find)",
+    "answer": "found"
+   },
+   {
+    "question": "هل الاكتشافات تحدث كل عام؟ (yes / no)",
+    "answer": "yes"
+   },
+   {
+    "question": "ما معنى ancient؟",
+    "answer": "قديم جداً"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l6",
+  "title": "English in action: giving advice",
+  "titleAr": "الإنجليزية في العمل: تقديم النصيحة",
+  "bookPage": 65,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تعطي نصيحة بسيطة باستعمال You should وYou shouldn't.",
+  "steps": [
+   {
+    "title": "أولاً: النصيحة الإيجابية",
+    "text": "نقول: You should visit the museum. أي: يجب أن تزور المتحف."
+   },
+   {
+    "title": "ثانياً: النصيحة السلبية",
+    "text": "نقول: You shouldn't touch the jar. أي: لا يجب أن تلمس الجرة."
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: I want to see the old sword. B: You should go to the museum!"
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لننصح صديقنا ألا يركض في المتحف؟",
+    "solution": "You shouldn't run in the museum."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: You ___ visit the museum. (should / shoulds)",
+    "answer": "should"
+   },
+   {
+    "question": "اكمل: You ___ touch the jar. (shouldn't / shouldn)",
+    "answer": "shouldn't"
+   },
+   {
+    "question": "ترجم: يجب ألا تلمس",
+    "answer": "shouldn't touch"
+   },
+   {
+    "question": "ما معنى advice؟",
+    "answer": "نصيحة"
+   },
+   {
+    "question": "اكمل: You should ___ careful. (be / is)",
+    "answer": "be"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l7",
+  "title": "Skills: reading a diary",
+  "titleAr": "المهارات: قراءة يوميات",
+  "bookPage": 66,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تقرأ يوميات قصيرة وتجيب عن أسئلة عنها.",
+  "steps": [
+   {
+    "title": "أولاً: قبل القراءة",
+    "text": "انظر إلى الصورة وخمّن: هل المذكرات عن رحلة أم عن حدث في البيت؟"
+   },
+   {
+    "title": "ثانياً: ابحث عن المعلومة",
+    "text": "السؤال: What did the writer do yesterday? ابحث عن الفعل في الماضي في الجمل."
+   },
+   {
+    "title": "ثالثاً: كلمات مفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "diary",
+       "يوميات"
+      ],
+      [
+       "visited",
+       "زار"
+      ],
+      [
+       "saw",
+       "رأى"
+      ],
+      [
+       "tired",
+       "متعب"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى diary؟",
+    "solution": "يوميات."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى tired؟",
+    "answer": "متعب"
+   },
+   {
+    "question": "ما الماضي من see؟",
+    "answer": "saw"
+   },
+   {
+    "question": "ترجم: زار",
+    "answer": "visited"
+   },
+   {
+    "question": "اكمل: I ___ a lot of coins. (saw / see)",
+    "answer": "saw"
+   },
+   {
+    "question": "ما معنى diary؟ (يوميات / صورة)",
+    "answer": "يوميات"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l8",
+  "title": "Listening and speaking: a museum visit",
+  "titleAr": "الاستماع والحديث: زيارة متحف",
+  "bookPage": 67,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تتحدث عن زيارتك لمتحف أو موقع أثري، وتصف ما رأيته.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: What was it like? أي: كيف كان؟ والجواب: It was exciting and interesting. أي: كان مثيراً وممتعاً."
+   },
+   {
+    "title": "ثانياً: الفعل في الماضي",
+    "text": "نقول: I visited an old fort. أي: زرت حصناً قديماً. I saw a sword. أي: رأيت سيفاً."
+   },
+   {
+    "title": "ثالثاً: ترتيب الكلام",
+    "table": {
+     "headers": [
+      "الخطوة",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "المكان",
+       "I visited a museum."
+      ],
+      [
+       "ما رأيت",
+       "I saw old coins."
+      ],
+      [
+       "الرأي",
+       "It was interesting."
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا نقول لنصف زيارة كانت ممتعة؟",
+    "solution": "It was interesting."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما الماضي من visit؟",
+    "answer": "visited"
+   },
+   {
+    "question": "اكمل: I ___ a sword. (saw / see)",
+    "answer": "saw"
+   },
+   {
+    "question": "ترجم: مثير",
+    "answer": "exciting"
+   },
+   {
+    "question": "اكمل: What ___ it like? (was / is)",
+    "answer": "was"
+   },
+   {
+    "question": "ما معنى ancient؟",
+    "answer": "قديم"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l9",
+  "title": "Phonics: wr and mb",
+  "titleAr": "الأصوات: wr وmb",
+  "bookPage": 68,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تميّز أن الحرفين w وb لا ينطقان في بعض الكلمات مثل write وclimb.",
+  "steps": [
+   {
+    "title": "أولاً: الصوت",
+    "text": "في write نسمع r فقط، وفي climb نسمع m فقط. الحرفان الصامتان w وb لا ينطقان."
+   },
+   {
+    "title": "ثانياً: تدرّب",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "الصوت المنطوق"
+     ],
+     "rows": [
+      [
+       "write",
+       "r"
+      ],
+      [
+       "wrist",
+       "r"
+      ],
+      [
+       "thumb",
+       "m"
+      ],
+      [
+       "climb",
+       "m"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: جملة",
+    "text": "اقرأ: My wrist hurts when I write. ثم انطق الكلمات بدون الحرف الصامت."
+   }
+  ],
+  "examples": [
+   {
+    "question": "في كلمة write، أي حرف ينطق؟",
+    "solution": "r."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة فيها mb؟ (climb / clay)",
+    "answer": "climb"
+   },
+   {
+    "question": "أي كلمة فيها wr؟ (wrist / water)",
+    "answer": "wrist"
+   },
+   {
+    "question": "في thumb، ماذا ينطق من mb؟ (m / b)",
+    "answer": "m"
+   },
+   {
+    "question": "اقرأ: write",
+    "answer": "write"
+   },
+   {
+    "question": "اكمل: My ___ hurts. (thumb / sword)",
+    "answer": "thumb"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l10",
+  "title": "Review: the history of Oman",
+  "titleAr": "مراجعة: تاريخ عُمان",
+  "bookPage": 69,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تراجع الماضي البسيط باستعمال أفعال منتظمة وغير منتظمة.",
+  "steps": [
+   {
+    "title": "أولاً: الفعل المنتظم",
+    "text": "start تصبح started، need تصبح needed."
+   },
+   {
+    "title": "ثانياً: النفي",
+    "text": "I didn't play. They didn't use stone."
+   },
+   {
+    "title": "ثالثاً: الأشياء القديمة",
+    "text": "راجع: jar، coins، ring، clay، silver."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ما الماضي من need؟",
+    "solution": "needed."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I ___ tennis yesterday. (didn't play / didn't played)",
+    "answer": "didn't play"
+   },
+   {
+    "question": "ما الماضي من start؟",
+    "answer": "started"
+   },
+   {
+    "question": "ما معنى clay؟",
+    "answer": "طين"
+   },
+   {
+    "question": "اكمل: We ___ a lot today. (learned / learn)",
+    "answer": "learned"
+   },
+   {
+    "question": "اكمل: The jar is made ___ clay. (of / with)",
+    "answer": "of"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u7-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة تاريخ عُمان",
+  "bookPage": 70,
+  "unit": "The history of Oman",
+  "semester": 2,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة السابعة.",
+  "steps": [
+   {
+    "title": "أولاً: قبل الاختبار",
+    "text": "راجع الأفعال بالماضي، وتذكر أن didn't تتبعها الكلمة بدون ed."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "انتبه لكلمات الزمن مثل yesterday وlast year."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الصحيح: Yesterday we ___ at the museum. (visited / visit)",
+    "solution": "visited"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اختر الصحيح: Yesterday we ___ at the museum. (visited / visit)",
+    "answer": "visited"
+   },
+   {
+    "question": "اكمل: They ___ stone. (didn't use / didn't used)",
+    "answer": "didn't use"
+   },
+   {
+    "question": "ما معنى coins؟",
+    "answer": "عملات"
+   },
+   {
+    "question": "اكمل: You ___ touch it. (shouldn't / should)",
+    "answer": "shouldn't"
+   },
+   {
+    "question": "ترجم: حديثة",
+    "answer": "modern"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l1",
+  "title": "Vocabulary: celebrations",
+  "titleAr": "المفردات: الاحتفالات",
+  "bookPage": 81,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تسمّي أشياء في الاحتفالات، وتصف ما تفعله في حفلة.",
+  "steps": [
+   {
+    "title": "أولاً: الكلمات",
+    "text": "انطق كل كلمة بصوت عالٍ.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "funfair",
+       "مدينة ملاهٍ"
+      ],
+      [
+       "big wheel",
+       "الدولاب الكبير"
+      ],
+      [
+       "rollercoaster",
+       "قطار الملاهي"
+      ],
+      [
+       "present",
+       "هدية"
+      ],
+      [
+       "wedding",
+       "زفاف"
+      ],
+      [
+       "buffet",
+       "بوفيه"
+      ],
+      [
+       "go-kart",
+       "عربة سباق صغيرة"
+      ],
+      [
+       "invitation",
+       "دعوة"
+      ],
+      [
+       "party games",
+       "ألعاب الحفلة"
+      ],
+      [
+       "costume",
+       "زي تنكري"
+      ],
+      [
+       "party hat",
+       "قبعة الحفلة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جملة",
+    "text": "نقول: I got a present. أي: حصلت على هدية. وI wore a party hat. أي: لبست قبعة الحفلة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى invitation؟",
+    "solution": "دعوة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى wedding؟",
+    "answer": "زفاف"
+   },
+   {
+    "question": "ترجم: هدية",
+    "answer": "present"
+   },
+   {
+    "question": "أين نركب الدولاب الكبير؟ (funfair / buffet)",
+    "answer": "funfair"
+   },
+   {
+    "question": "ما معنى costume؟",
+    "answer": "زي تنكري"
+   },
+   {
+    "question": "اكمل: We played ___ at the party. (party games / costume)",
+    "answer": "party games"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l2",
+  "title": "Story: an old camera",
+  "titleAr": "القصة: كاميرا قديمة",
+  "bookPage": 83,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تفهم قصة قصيرة عن كاميرا قديمة، وتجيب عن أسئلة عن الماضي.",
+  "steps": [
+   {
+    "title": "أولاً: كلمات القصة",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "camera",
+       "كاميرا"
+      ],
+      [
+       "internet",
+       "الإنترنت"
+      ],
+      [
+       "lost",
+       "فقدنا"
+      ],
+      [
+       "noise",
+       "صوت"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: ترتيب الأحداث",
+    "text": "أولاً التقطنا صوراً بالكاميرا. ثم فقدناها بعد سنوات. وأخيراً وجدتها الجدة."
+   },
+   {
+    "title": "ثالثاً: أجب بجملة",
+    "text": "السؤال: Did it have the internet? الجواب: No, it didn't. أي: لا، لم يكن فيها إنترنت."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى lost؟",
+    "solution": "فقدنا، وهي الماضي من lose."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى camera؟",
+    "answer": "كاميرا"
+   },
+   {
+    "question": "ترجم: صوت",
+    "answer": "noise"
+   },
+   {
+    "question": "اكمل: We ___ the camera. (lost / lose)",
+    "answer": "lost"
+   },
+   {
+    "question": "اكمل: Did it have the internet? No, it ___. (didn't / doesn't)",
+    "answer": "didn't"
+   },
+   {
+    "question": "ما معنى internet؟",
+    "answer": "الإنترنت"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l3",
+  "title": "Grammar: irregular past verbs",
+  "titleAr": "القواعد: أفعال الماضي غير المنتظمة",
+  "bookPage": 84,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تستعمل أفعالاً غير منتظمة بالماضي مثل went وate وdrank.",
+  "steps": [
+   {
+    "title": "أولاً: الأفعال",
+    "table": {
+     "headers": [
+      "الفعل",
+      "الماضي"
+     ],
+     "rows": [
+      [
+       "go",
+       "went"
+      ],
+      [
+       "eat",
+       "ate"
+      ],
+      [
+       "drink",
+       "drank"
+      ],
+      [
+       "have",
+       "had"
+      ],
+      [
+       "make",
+       "made"
+      ],
+      [
+       "see",
+       "saw"
+      ],
+      [
+       "wear",
+       "wore"
+      ],
+      [
+       "get",
+       "got"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: جملة",
+    "text": "نقول: We went to the beach. أي: ذهبنا إلى الشاطئ. We ate crisps. أي: أكلنا رقائق البطاطس."
+   },
+   {
+    "title": "ثالثاً: النفي",
+    "text": "نستعمل didn't مع الفعل الأصلي: We didn't go to the zoo."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الماضي من eat؟",
+    "solution": "ate."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما الماضي من drink؟",
+    "answer": "drank"
+   },
+   {
+    "question": "اكمل: I ___ a new dress. (wore / wear)",
+    "answer": "wore"
+   },
+   {
+    "question": "ترجم: ذهبنا",
+    "answer": "we went"
+   },
+   {
+    "question": "اكمل: We didn't ___ to the zoo. (go / went)",
+    "answer": "go"
+   },
+   {
+    "question": "ما الماضي من have؟",
+    "answer": "had"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l4",
+  "title": "Vocabulary and grammar: ordinal numbers and dates",
+  "titleAr": "المفردات والقواعد: الأعداد الترتيبية والتواريخ",
+  "bookPage": 85,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تقرأ التواريخ بالأعداد الترتيبية مثل the first وthe second.",
+  "steps": [
+   {
+    "title": "أولاً: الأعداد الترتيبية",
+    "table": {
+     "headers": [
+      "الرقم",
+      "الترتيبي"
+     ],
+     "rows": [
+      [
+       "1st",
+       "first"
+      ],
+      [
+       "2nd",
+       "second"
+      ],
+      [
+       "3rd",
+       "third"
+      ],
+      [
+       "5th",
+       "fifth"
+      ],
+      [
+       "8th",
+       "eighth"
+      ],
+      [
+       "12th",
+       "twelfth"
+      ],
+      [
+       "20th",
+       "twentieth"
+      ],
+      [
+       "21st",
+       "twenty-first"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: التاريخ",
+    "text": "نقول: It's the first of May. أي: إنه الأول من مايو. وفي الكتابة: 1st May."
+   },
+   {
+    "title": "ثالثاً: جملة",
+    "text": "نقول: My birthday is on the fifteenth of June. أي: عيد ميلادي في الخامس عشر من يونيو."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما الترتيبي للرقم 3؟",
+    "solution": "third."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى fifth؟",
+    "answer": "الخامس"
+   },
+   {
+    "question": "ترجم: الثاني",
+    "answer": "second"
+   },
+   {
+    "question": "اكمل: It's the first ___ May. (of / in)",
+    "answer": "of"
+   },
+   {
+    "question": "ما الترتيبي للرقم 20؟",
+    "answer": "twentieth"
+   },
+   {
+    "question": "ما معنى twelfth؟",
+    "answer": "الثاني عشر"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l5",
+  "title": "Culture: celebrations in the Arab world",
+  "titleAr": "ثقافة: احتفالات في العالم العربي",
+  "bookPage": 86,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تتعرف على احتفالات في عُمان ومصر، وتقارنها بالاحتفال في بيتك.",
+  "steps": [
+   {
+    "title": "أولاً: الفكرة",
+    "text": "للناس احتفالات مختلفة في الدول العربية، مثل رمضان وعيد الأضحى والتيمينة في عُمان."
+   },
+   {
+    "title": "ثانياً: كلمات مفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "lanterns",
+       "فوانيس"
+      ],
+      [
+       "decorations",
+       "زينة"
+      ],
+      [
+       "celebrate",
+       "يحتفل"
+      ],
+      [
+       "Quran",
+       "القرآن"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: اكتب مقارنة",
+    "text": "اكتب: In Oman, children celebrate Al-Taimeena. أي: في عُمان يحتفل الأطفال بالتيمينة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى lanterns؟",
+    "solution": "فوانيس."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى celebrate؟",
+    "answer": "يحتفل"
+   },
+   {
+    "question": "ترجم: زينة",
+    "answer": "decorations"
+   },
+   {
+    "question": "في أي شهر يكون رمضان؟ (the 9th month / the 1st month)",
+    "answer": "the 9th month"
+   },
+   {
+    "question": "اكمل: Children celebrate ___ when they finish the Quran. (Al-Taimeena / Eid)",
+    "answer": "Al-Taimeena"
+   },
+   {
+    "question": "ما معنى Quran؟",
+    "answer": "القرآن"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l6",
+  "title": "English in action: explaining you've lost something",
+  "titleAr": "الإنجليزية في العمل: شرح أنك فقدت شيئاً",
+  "bookPage": 87,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تشرح لشخص أنك فقدت شيئاً، وتصف شكله.",
+  "steps": [
+   {
+    "title": "أولاً: الشرح",
+    "text": "نقول: I can't find my bag! أي: لا أستطيع إيجاد حقيبتي!"
+   },
+   {
+    "title": "ثانياً: الوصف",
+    "text": "نقول: It's blue with a picture. أي: إنها زرقاء وعليها صورة."
+   },
+   {
+    "title": "ثالثاً: حوار قصير",
+    "text": "A: What's the matter? B: I've lost my keys. A: What do they look like? B: They're small and silver."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا تقول إذا فقدت حقيبتك؟",
+    "solution": "I can't find my bag."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I can't ___ my bag. (find / found)",
+    "answer": "find"
+   },
+   {
+    "question": "ما معنى matter في What's the matter؟",
+    "answer": "المشكلة"
+   },
+   {
+    "question": "ترجم: فقدت",
+    "answer": "lost"
+   },
+   {
+    "question": "اكمل: They're small and ___. (silver / quickly)",
+    "answer": "silver"
+   },
+   {
+    "question": "ما معنى blue؟",
+    "answer": "أزرق"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l7",
+  "title": "Skills: reading about a celebration",
+  "titleAr": "المهارات: قراءة عن احتفال",
+  "bookPage": 88,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تقرأ نصاً قصيراً عن احتفال وتجيب عن أسئلة عنه.",
+  "steps": [
+   {
+    "title": "أولاً: قبل القراءة",
+    "text": "خمّن: ماذا يفعل الناس في احتفال العيد؟"
+   },
+   {
+    "title": "ثانياً: ابحث عن المعلومة",
+    "text": "السؤال: What do people buy for Ramadan? ابحث عن الكلمة الدالة في النص."
+   },
+   {
+    "title": "ثالثاً: كلمات مفتاحية",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "lights",
+       "أنوار"
+      ],
+      [
+       "open",
+       "مفتوح"
+      ],
+      [
+       "buy",
+       "يشتري"
+      ],
+      [
+       "fun",
+       "ممتع"
+      ]
+     ]
+    }
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى open؟",
+    "solution": "مفتوح."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى buy؟",
+    "answer": "يشتري"
+   },
+   {
+    "question": "ترجم: ممتع",
+    "answer": "fun"
+   },
+   {
+    "question": "اكمل: The shops are ___ late. (open / closed)",
+    "answer": "open"
+   },
+   {
+    "question": "ما معنى lights؟",
+    "answer": "أنوار"
+   },
+   {
+    "question": "ما الماضي من buy؟",
+    "answer": "bought"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l8",
+  "title": "Listening and speaking: a celebration",
+  "titleAr": "الاستماع والحديث: احتفال",
+  "bookPage": 89,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تتحدث عن احتفال ذهبت إليه، وتقول ماذا فعلت فيه.",
+  "steps": [
+   {
+    "title": "أولاً: السؤال",
+    "text": "نسأل: What celebration did you go to? أي: إلى أي احتفال ذهبت؟"
+   },
+   {
+    "title": "ثانياً: الجواب",
+    "text": "نقول: I went to my uncle's wedding. أي: ذهبت إلى زفاف عمي. We had fun. أي: استمتعنا."
+   },
+   {
+    "title": "ثالثاً: جملة الفعل",
+    "text": "نقول: We watched a show. أي: شاهدنا عرضاً."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ماذا تقول: استمتعنا؟",
+    "solution": "We had fun."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: I ___ to my uncle's wedding. (went / go)",
+    "answer": "went"
+   },
+   {
+    "question": "اكمل: We ___ fun. (had / have)",
+    "answer": "had"
+   },
+   {
+    "question": "ما الماضي من watch؟",
+    "answer": "watched"
+   },
+   {
+    "question": "ترجم: زفاف",
+    "answer": "wedding"
+   },
+   {
+    "question": "اكمل: What celebration ___ you go to? (did / do)",
+    "answer": "did"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l9",
+  "title": "Phonics: scr, fr and sn",
+  "titleAr": "الأصوات: scr وfr وsn",
+  "bookPage": 90,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تقرأ مجموعات الحروف الساكنة في البداية مثل scr وfr وsn.",
+  "steps": [
+   {
+    "title": "أولاً: المجموعات",
+    "text": "نقرأ الحروف الأولى معاً بسرعة: scr في screen، وfr في frog، وsn في snow."
+   },
+   {
+    "title": "ثانياً: تدرّب",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "المجموعة"
+     ],
+     "rows": [
+      [
+       "screen",
+       "scr"
+      ],
+      [
+       "frog",
+       "fr"
+      ],
+      [
+       "snow",
+       "sn"
+      ],
+      [
+       "free",
+       "fr"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: كلمة كاملة",
+    "text": "اقرأ: The frog is free in the snow. أي: الضفدع طليق في الثلج."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما المجموعة في كلمة snow؟",
+    "solution": "sn."
+   }
+  ],
+  "practice": [
+   {
+    "question": "أي كلمة تبدأ بـ fr؟ (frog / clock)",
+    "answer": "frog"
+   },
+   {
+    "question": "أي كلمة تبدأ بـ scr؟ (screen / sun)",
+    "answer": "screen"
+   },
+   {
+    "question": "أي كلمة تبدأ بـ sn؟ (snow / cow)",
+    "answer": "snow"
+   },
+   {
+    "question": "اكمل: The ___ is free. (frog / stone)",
+    "answer": "frog"
+   },
+   {
+    "question": "اقرأ: frog",
+    "answer": "frog"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l10",
+  "title": "Review: celebrations and past tense",
+  "titleAr": "مراجعة: الاحتفالات والماضي",
+  "bookPage": 91,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تراجع الاحتفالات، والأفعال الماضية غير المنتظمة، والتواريخ.",
+  "steps": [
+   {
+    "title": "أولاً: راجع الأفعال",
+    "text": "went، ate، drank، had، made، saw."
+   },
+   {
+    "title": "ثانياً: راجع التواريخ",
+    "text": "the first of May، the fifteenth of June."
+   },
+   {
+    "title": "ثالثاً: راجع الاحتفالات",
+    "text": "funfair، wedding، present، party hat."
+   }
+  ],
+  "examples": [
+   {
+    "question": "راجع: ما الماضي من eat؟",
+    "solution": "ate."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: They ___ crisps. (ate / eat)",
+    "answer": "ate"
+   },
+   {
+    "question": "ما الترتيبي للرقم 2؟",
+    "answer": "second"
+   },
+   {
+    "question": "ما معنى wedding؟",
+    "answer": "زفاف"
+   },
+   {
+    "question": "اكمل: We ___ lemonade. (drank / drink)",
+    "answer": "drank"
+   },
+   {
+    "question": "اكمل: My birthday is on the ___ of June. (fifteenth / fifteen)",
+    "answer": "fifteenth"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u8-l11",
+  "title": "Get ready for the unit test",
+  "titleAr": "استعد لاختبار وحدة لنحتفل!",
+  "bookPage": 92,
+  "unit": "Let's celebrate!",
+  "semester": 2,
+  "goal": "أن تجيب عن أسئلة مشابهة لاختبار الوحدة الثامنة.",
+  "steps": [
+   {
+    "title": "أولاً: قبل الاختبار",
+    "text": "راجع الأفعال غير المنتظمة وتذكر أن didn't تتبعها الكلمة الأصلية."
+   },
+   {
+    "title": "ثانياً: استراتيجية",
+    "text": "انتبه إلى الترتيبي مع the: the first، the second."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اختر الصحيح: We ___ to the beach. (went / go)",
+    "solution": "went"
+   }
+  ],
+  "practice": [
+   {
+    "question": "اختر الصحيح: We ___ to the beach. (went / go)",
+    "answer": "went"
+   },
+   {
+    "question": "اكمل: I didn't ___ the cake. (eat / ate)",
+    "answer": "eat"
+   },
+   {
+    "question": "ما معنى invitation؟",
+    "answer": "دعوة"
+   },
+   {
+    "question": "اكمل: It's the ___ of May. (second / two)",
+    "answer": "second"
+   },
+   {
+    "question": "ترجم: هدية",
+    "answer": "present"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الخطوة التي أخطأ فيها، ويعيد التمارين الخاطئة فقط، ثم يجيب عليها من جديد."
+  }
  }
 ]
