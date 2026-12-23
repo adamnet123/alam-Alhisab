@@ -9,6 +9,7 @@ type Lesson = {
   id: string; title: string; titleAr: string; symbol?: string; bookPage: number; unit: string; semester: number; goal: string;
   steps: Step[]; examples: Example[]; practice: Practice[];
   methods?: { name: string; steps: Step[] }[];
+  story?: { title: string; text: string; meaning: string };
   mastery: { passCount: number; outOf: number; onFail: string };
 };
 
@@ -97,6 +98,19 @@ export default function EnglishLessons() {
   );
 }
 
+function StoryCard({ story }: { story: { title: string; text: string; meaning: string } }) {
+  const [showMeaning, setShowMeaning] = useState(false);
+  return (
+    <div className="question-card">
+      <div className="eyebrow">قصة قصيرة</div>
+      <h2 style={{ fontSize: 18 }}>{story.title}</h2>
+      <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9 }}>{story.text}</p>
+      <button className="soft-btn" onClick={() => setShowMeaning(!showMeaning)}>{showMeaning ? 'إخفاء المعنى' : 'معنى القصة بالعربية'}</button>
+      {showMeaning && <p style={{ marginTop: 10 }}>{story.meaning}</p>}
+    </div>
+  );
+}
+
 function EnglishLessonView({ lesson, onBack, onResult }: {
   lesson: Lesson; onBack: () => void; onResult: (passed: boolean, correct: number) => void;
 }) {
@@ -130,6 +144,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
             ))}
           </div>
         )}
+        {lesson.story && <StoryCard story={lesson.story} />}
         <div className="question-card">
           <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(steps.length)}</div>
           <h2 style={{ fontSize: 18 }}>{step.title}</h2>

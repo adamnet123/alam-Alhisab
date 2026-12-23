@@ -158,7 +158,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "My New School",
+   "text": "Sara is at a new school. She sees a big classroom and a green playground. She says, \"This is my new classroom!\" Her new friend Maha is in the playground. They play together.",
+   "meaning": "سارة في مدرسة جديدة. ترى فصلاً كبيراً وساحة خضراء. تقول: هذا فصلي الجديد! صديقتها الجديدة مها في الساحة، ويلعبان معاً."
+  }
  },
  {
   "id": "g4e-u1-l2",
@@ -259,7 +264,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "A New Friend",
+   "text": "Ali is new at school. He is shy. A boy named Omar says, \"Hello! Do you want to play?\" Ali smiles. Now they are good friends.",
+   "meaning": "علي جديد في المدرسة وخجول. يقول له عمر: مرحباً! هل تريد أن تلعب؟ يبتسم علي، والآن صارا صديقين جيدين."
+  }
  },
  {
   "id": "g4e-u1-l3",
@@ -388,7 +398,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "Days and Times",
+   "text": "Mona has English on Monday at nine o'clock. She has Art on Thursday at noon. On Sunday, she does not have school. She writes the days in her diary.",
+   "meaning": "لدى منى حصة إنجليزية يوم الاثنين الساعة التاسعة. ولديها حصة فنون يوم الخميس عند الظهر. يوم الأحد لا توجد مدرسة. تكتب الأيام في يومياتها."
+  }
  },
  {
   "id": "g4e-u1-l4",
@@ -510,7 +525,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "Always on Time",
+   "text": "Yusuf always arrives at school early. He usually reads a book. Sometimes he helps the teacher. He never comes late. His teacher is very happy.",
+   "meaning": "يصل يوسف إلى المدرسة مبكراً دائماً. يقرأ كتاباً غالباً، ويساعد المعلمة أحياناً. لا يتأخر أبداً. والمعلمة سعيدة جداً به."
+  }
  },
  {
   "id": "g4e-u1-l5",
@@ -623,7 +643,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "A School on a Mountain",
+   "text": "Hassan visits a school in the mountains. The school is very unusual. The children walk up the stairs every day. They say it is a fun way to start the day.",
+   "meaning": "يزور حسن مدرسة في الجبال. المدرسة غير معتادة. يصعد الأطفال الدرج كل يوم، ويقولون إنها طريقة ممتعة لبدء اليوم."
+  }
  },
  {
   "id": "g4e-u1-l6",
@@ -736,7 +761,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "Let's Meet",
+   "text": "Noora calls her friend Hana. \"Can we meet on Saturday?\" Noora asks. \"Sounds good!\" says Hana. They decide to meet at the park at ten o'clock.",
+   "meaning": "تتصل نورة بصديقتها هنا. تسألها: هل يمكننا أن نلتقي يوم السبت؟ تجيب هنا: يبدو جيداً! وتتفقان على اللقاء في الحديقة الساعة العاشرة."
+  }
  },
  {
   "id": "g4e-u1-l7",
@@ -817,7 +847,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "My Diary",
+   "text": "Today I went to school. First, I met my friends. Then, we had a science lesson. Finally, we played in the playground. It was a great day!",
+   "meaning": "ذهبت إلى المدرسة اليوم. أولاً قابلت أصدقائي، ثم كان لدينا درس العلوم، وأخيراً لعبنا في الساحة. كان يوماً رائعاً!"
+  }
  },
  {
   "id": "g4e-u1-l8",
@@ -914,7 +949,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "My Favourite Lesson",
+   "text": "Ammar has a favourite lesson. It is English. He likes it because the class plays games. He also likes Maths because he likes numbers. He writes about them in his book.",
+   "meaning": "لدى عمار درس مفضل وهو الإنجليزية. يحبه لأن الحصة فيها ألعاب. ويحب الرياضيات أيضاً لأنه يحب الأرقام. يكتب عنهما في كتابه."
+  }
  },
  {
   "id": "g4e-u1-l9",
@@ -1011,7 +1051,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "Yes, Yellow",
+   "text": "Yousef has a yellow bag. He says, \"Yes, my bag is yellow!\" His friend asks, \"Where is your yard?\" Yousef smiles and says, \"Yes, it is near my home.\"",
+   "meaning": "لدى يوسف حقيبة صفراء. يقول: نعم، حقيبتي صفراء! ويسأله صديقه: أين ساحتك؟ يبتسم يوسف ويقول: نعم، إنها قرب بيتي."
+  }
  },
  {
   "id": "g4e-u1-l10",
@@ -1088,7 +1133,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "School Review",
+   "text": "Layla reviews her school day. She goes to school on Sunday. She has a lesson at nine. She plays in the playground at break. She says, \"I like my school!\"",
+   "meaning": "تراجع ليلى يومها الدراسي. تذهب إلى المدرسة يوم الأحد. لديها حصة في التاسعة، وتلعب في الساحة وقت الفسحة. تقول: أحب مدرستي!"
+  }
  },
  {
   "id": "g4e-u1-l11",
@@ -1161,7 +1211,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Ready for the Test",
+   "text": "Ahmed studies for his test. He reads every question twice. He checks the words on and at. He is ready! He says, \"I can do this!\"",
+   "meaning": "يدرس أحمد لاختباره. يقرأ كل سؤال مرتين، ويراجع كلمتي on وat. هو مستعد! ويقول: أستطيع أن أفعل هذا!"
+  }
  },
  {
   "id": "g4e-u2-l1",
@@ -1322,7 +1377,12 @@
     ]
    }
   ],
-  "symbol": "📚"
+  "symbol": "📚",
+  "story": {
+   "title": "Picnic Time",
+   "text": "Today is a sunny day. The family goes to the park for a picnic. They bring bread, cheese and juice. They sit on the green grass and enjoy the food.",
+   "meaning": "اليوم يوم مشمس. تذهب العائلة إلى الحديقة لنزهة. يحضرون الخبز والجبن والعصير، ويجلسون على العشب الأخضر ويستمتعون بالطعام."
+  }
  },
  {
   "id": "g4e-u2-l2",
@@ -1423,7 +1483,12 @@
     ]
    }
   ],
-  "symbol": "📖"
+  "symbol": "📖",
+  "story": {
+   "title": "The Big Basket",
+   "text": "Mum has a big basket. Inside there are sandwiches and fruit. Dad says, \"Let's eat!\" The children laugh and sit together under a tree.",
+   "meaning": "لدى أمي سلة كبيرة فيها ساندويتشات وفاكهة. يقول أبي: هيا نأكل! يضحك الأطفال ويجلسون معاً تحت شجرة."
+  }
  },
  {
   "id": "g4e-u2-l3",
@@ -1520,7 +1585,12 @@
     ]
    }
   ],
-  "symbol": "✏️"
+  "symbol": "✏️",
+  "story": {
+   "title": "There Is and There Are",
+   "text": "Look at the picnic table. There is some water. There are two apples and three sandwiches. There is a little juice, but there are a lot of cups.",
+   "meaning": "انظر إلى طاولة النزهة. هناك بعض الماء، وهناك تفاحتان وثلاثة ساندويتشات. يوجد القليل من العصير، لكن هناك كثير من الأكواب."
+  }
  },
  {
   "id": "g4e-u2-l4",
@@ -1653,7 +1723,12 @@
     ]
    }
   ],
-  "symbol": "🔤"
+  "symbol": "🔤",
+  "story": {
+   "title": "Where Is the Ball?",
+   "text": "Sami is in the park. The ball is under the table. The bag is next to the tree. The cat is behind the basket. Sami finds the ball and smiles.",
+   "meaning": "سامي في الحديقة. الكرة تحت الطاولة، والحقيبة بجانب الشجرة، والقطة خلف السلة. يجد سامي الكرة ويبتسم."
+  }
  },
  {
   "id": "g4e-u2-l5",
@@ -1758,7 +1833,12 @@
     ]
    }
   ],
-  "symbol": "🌍"
+  "symbol": "🌍",
+  "story": {
+   "title": "Food Around the World",
+   "text": "Lina likes food from many countries. She likes pizza from Italy and rice from Oman. Her friend likes sushi from Japan. They share their food and learn about each other.",
+   "meaning": "تحب لينا الطعام من دول كثيرة. تحب البيتزا من إيطاليا، والأرز من عُمان. وصديقها يحب السوشي من اليابان. يتشاركان الطعام ويتعلمان عن بعضهما."
+  }
  },
  {
   "id": "g4e-u2-l6",
@@ -1859,7 +1939,12 @@
     ]
    }
   ],
-  "symbol": "💬"
+  "symbol": "💬",
+  "story": {
+   "title": "At the Shop",
+   "text": "Khalid goes to the shop. \"How much is the bread?\" he asks. \"It is one dinar,\" says the shopkeeper. Khalid buys bread, milk and eggs.",
+   "meaning": "يذهب خالد إلى المتجر. يسأل: كم سعر الخبز؟ يجيبه البائع: دينار واحد. يشتري خالد الخبز والحليب والبيض."
+  }
  },
  {
   "id": "g4e-u2-l7",
@@ -1960,7 +2045,12 @@
     ]
    }
   ],
-  "symbol": "📰"
+  "symbol": "📰",
+  "story": {
+   "title": "My Favourite Sandwich",
+   "text": "First, Maryam gets some bread. Then, she puts cheese on it. Next, she adds tomato. Finally, she closes the sandwich and eats it. It is delicious!",
+   "meaning": "أولاً تحضر مريم الخبز. ثم تضع عليه الجبن. بعد ذلك تضيف الطماطم. وأخيراً تغلق الساندويتش وتأكله. إنه لذيذ!"
+  }
  },
  {
   "id": "g4e-u2-l8",
@@ -2053,7 +2143,12 @@
     ]
    }
   ],
-  "symbol": "🎯"
+  "symbol": "🎯",
+  "story": {
+   "title": "My Favourite Recipe",
+   "text": "Hamad's favourite food is pasta. He makes it with eggs and cheese. First, he boils the water. Then, he cooks the pasta. He shares it with his family.",
+   "meaning": "طعام حمد المفضل هو المعكرونة. يصنعها بالبيض والجبن. أولاً يسخن الماء، ثم يطبخ المعكرونة. ويشاركها مع عائلته."
+  }
  },
  {
   "id": "g4e-u2-l9",
@@ -2150,7 +2245,12 @@
     ]
    }
   ],
-  "symbol": "🔊"
+  "symbol": "🔊",
+  "story": {
+   "title": "The Boat on the Road",
+   "text": "Joe has a little boat. He takes it to the lake on a cold day. He goes slowly along the road. The boat floats and Joe shows it to his friend Rose.",
+   "meaning": "لدى جو قارب صغير. يأخذه إلى البحيرة في يوم بارد. يسير ببطء على الطريق. يطفو القارب، ويريه جو لصديقته روز."
+  }
  },
  {
   "id": "g4e-u2-l10",
@@ -2227,7 +2327,12 @@
     ]
    }
   ],
-  "symbol": "🔁"
+  "symbol": "🔁",
+  "story": {
+   "title": "Picnic Review",
+   "text": "Nasser has a picnic with his family. There is some water. There are three apples. He asks, \"Is there any juice?\" His sister says, \"Yes, there is a little.\"",
+   "meaning": "يقوم ناصر بنزهة مع عائلته. هناك بعض الماء، وهناك ثلاث تفاحات. يسأل: هل يوجد أي عصير؟ تقول أخته: نعم، يوجد القليل."
+  }
  },
  {
   "id": "g4e-u2-l11",
@@ -2300,7 +2405,12 @@
     ]
    }
   ],
-  "symbol": "🏆"
+  "symbol": "🏆",
+  "story": {
+   "title": "Get Ready for the Picnic",
+   "text": "Nora packs for the picnic. She checks the list carefully. There are two apples and some bread. She says, \"I am ready for the picnic!\"",
+   "meaning": "تجهز نورة للنزهة. تراجع القائمة بعناية. هناك تفاحتان وبعض الخبز. تقول: أنا مستعدة للنزهة!"
+  }
  },
  {
   "id": "g4e-u3-l1",
