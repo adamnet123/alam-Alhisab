@@ -67,3 +67,12 @@ export async function getLatestContest(studentId: string) {
     'get_latest_contest', { p_student_id: studentId });
   return rows[0] ?? null;
 }
+
+/** دخول الطالب باسم المستخدم والرمز السري. يعيد null عند الخطأ أو القفل المؤقت */
+export async function studentLogin(username: string, pin: string) {
+  const rows = await rpc<{ id: string; nickname: string; avatar: string | null; class_id: string | null }[]>(
+    'student_login',
+    { p_username: username, p_pin: pin },
+  );
+  return rows?.[0] ?? null;
+}
