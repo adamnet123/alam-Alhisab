@@ -174,6 +174,7 @@ export default function BookViewer() {
             <small> (الموقع الرسمي لوزارة التربية والتعليم)</small>
           </a>
           <div className="book-shelf-grade"><h2>روابط الصف الرابع في الموقع الرسمي</h2>
+            <a className="book-card" href="https://home.moe.gov.om/module.php?GetLang=ar&m=manaheg&CatID=0&g=65&q=" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>صفحة كتب الصف الرابع في مكتبة المناهج بوزارة التربية</a>
             <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_CB_eBooks/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4A - كتاب الطالب (نسخة إلكترونية)</a>
             <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4A_AB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4A - كتاب النشاط</a>
             <a className="book-card" href="https://ict.moe.gov.om/book/PDF/4/cls4_4B_CB/index.html" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '6px 0' }}>الصف الرابع - الفصل 4B - كتاب الطالب</a>
