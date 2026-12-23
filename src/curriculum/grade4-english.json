@@ -1,0 +1,11 @@
+[
+  { "id": "g4e-w", "title": "Welcome: New neighbours", "titleAr": "ترحيب: جيران جدد", "bookPage": 10, "semester": 1 },
+  { "id": "g4e-01", "title": "New school", "titleAr": "مدرسة جديدة", "bookPage": 14, "semester": 1 },
+  { "id": "g4e-02", "title": "Picnic time!", "titleAr": "وقت النزهة!", "bookPage": 36, "semester": 1 },
+  { "id": "g4e-03", "title": "Along the wadi", "titleAr": "على طول الوادي", "bookPage": 62, "semester": 1 },
+  { "id": "g4e-04", "title": "All about jobs", "titleAr": "كل شيء عن الوظائف", "bookPage": 84, "semester": 1 },
+  { "id": "g4e-05", "title": "Hobbies", "titleAr": "الهوايات", "bookPage": 10, "semester": 2 },
+  { "id": "g4e-06", "title": "Our town", "titleAr": "بلدتنا", "bookPage": 32, "semester": 2 },
+  { "id": "g4e-07", "title": "The history of Oman", "titleAr": "تاريخ عُمان", "bookPage": 58, "semester": 2 },
+  { "id": "g4e-08", "title": "Let's celebrate!", "titleAr": "هيا نحتفل!", "bookPage": 80, "semester": 2 }
+]
