@@ -10,6 +10,7 @@ type Lesson = {
   steps: Step[]; examples: Example[]; practice: Practice[];
   methods?: { name: string; steps: Step[] }[];
   story?: { title: string; text: string; meaning: string };
+  writing?: { prompt: string; model: string };
   mastery: { passCount: number; outOf: number; onFail: string };
 };
 
@@ -111,6 +112,18 @@ function StoryCard({ story }: { story: { title: string; text: string; meaning: s
   );
 }
 
+function WritingCard({ writing }: { writing: { prompt: string; model: string } }) {
+  const [showModel, setShowModel] = useState(false);
+  return (
+    <div className="question-card">
+      <div className="eyebrow">مهمة كتابة</div>
+      <p>{writing.prompt}</p>
+      <button className="soft-btn" onClick={() => setShowModel(!showModel)}>{showModel ? 'إخفاء النموذج' : 'عرض نموذج للمقارنة'}</button>
+      {showModel && <p dir="ltr" style={{ textAlign: 'left', lineHeight: 1.9, marginTop: 10 }}>{writing.model}</p>}
+    </div>
+  );
+}
+
 function EnglishLessonView({ lesson, onBack, onResult }: {
   lesson: Lesson; onBack: () => void; onResult: (passed: boolean, correct: number) => void;
 }) {
@@ -162,6 +175,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
               : <button className="primary-btn" onClick={() => setPhase('practice')}>ابدأ التمارين</button>}
           </div>
         </div>
+        {lesson.writing && <WritingCard writing={lesson.writing} />}
         <div className="question-card">
           <button className="soft-btn" onClick={() => setShowExamples(!showExamples)}>{showExamples ? 'إخفاء الأمثلة' : 'أمثلة محلولة'}</button>
           {showExamples && lesson.examples.map((e, i) => (

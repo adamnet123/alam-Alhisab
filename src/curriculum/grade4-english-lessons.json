@@ -1216,6 +1216,10 @@
    "title": "Ready for the Test",
    "text": "Ahmed studies for his test. He reads every question twice. He checks the words on and at. He is ready! He says, \"I can do this!\"",
    "meaning": "يدرس أحمد لاختباره. يقرأ كل سؤال مرتين، ويراجع كلمتي on وat. هو مستعد! ويقول: أستطيع أن أفعل هذا!"
+  },
+  "writing": {
+   "prompt": "اكتب ثلاث جمل عن مدرستك: اسمها، ومكانك المفضل فيها، ولماذا تحبه.",
+   "model": "My school is ... My favourite place is the library because I like reading. I like my school because my friends are there."
   }
  },
  {
@@ -2410,6 +2414,10 @@
    "title": "Get Ready for the Picnic",
    "text": "Nora packs for the picnic. She checks the list carefully. There are two apples and some bread. She says, \"I am ready for the picnic!\"",
    "meaning": "تجهز نورة للنزهة. تراجع القائمة بعناية. هناك تفاحتان وبعض الخبز. تقول: أنا مستعدة للنزهة!"
+  },
+  "writing": {
+   "prompt": "اكتب رسالة قصيرة تدعو فيها صديقك لنزهة: ماذا تحضرون، وأين، ومتى.",
+   "model": "Dear Sara, let's have a picnic on Friday at the park. We can bring sandwiches, fruit and juice. Please come at ten o'clock. See you there!"
   }
  },
  {
@@ -3569,6 +3577,10 @@
    "title": "Ready for the Wadi Test",
    "text": "Omar reads the wadi test. He checks each answer. He knows that bigger means more than big. He says, \"I am ready for the test!\"",
    "meaning": "يقرأ عمر اختبار الوادي. يراجع كل إجابة. يعرف أن bigger تعني أكبر. ويقول: أنا مستعد للاختبار!"
+  },
+  "writing": {
+   "prompt": "اكتب فقرة من ثلاث جمل عن مكان في الوادي: ماذا يوجد فيه، وكيف هو، ولماذا يعجبك.",
+   "model": "There is a big wadi near my home. It has high mountains and clear water. I like it because it is quiet and beautiful."
   }
  },
  {
@@ -4685,6 +4697,10 @@
    "title": "Ready for the Jobs Test",
    "text": "Noora studies for the jobs test. She reads each question twice. She knows that she is driving, not drive. She says, \"I am ready!\"",
    "meaning": "تدرس نورة لاختبار الوظائف. تقرأ كل سؤال مرتين. تعرف أنها تقود، لا drive. تقول: أنا مستعدة!"
+  },
+  "writing": {
+   "prompt": "اكتب بطاقة تعريف عن وظيفة تعجبك: ماذا يفعل الشخص، وأين يعمل، ولماذا هي مهمة.",
+   "model": "A firefighter is a person who puts out fires. He works at the fire station. I think this job is very important because it saves lives."
   }
  },
  {
@@ -5793,6 +5809,10 @@
    "title": "Ready for the Hobbies Test",
    "text": "Yasir reads a story about his hobby. He goes fishing on Fridays. He checks each answer carefully. He says, \"I can do this test!\"",
    "meaning": "يقرأ ياسر قصة عن هوايته. يذهب للصيد يوم الجمعة. يراجع كل إجابة بعناية. ويقول: أستطيع أن أنجح في هذا الاختبار!"
+  },
+  "writing": {
+   "prompt": "اكتب ثلاث جمل عن هواياتك: ماذا تحب أن تفعل، وماذا تستطيع أن تفعل، وماذا تفضل.",
+   "model": "I like playing chess. I can play very well. I'd rather play chess than watch TV."
   }
  },
  {
@@ -6919,6 +6939,10 @@
    "title": "Ready for the Town Test",
    "text": "Mona reads the test questions. She checks was and were. \"Where were you yesterday?\" She knows the answer. She says, \"I am ready for the test!\"",
    "meaning": "تقرأ منى أسئلة الاختبار. تراجع was وwere. \"أين كنت أمس؟\" تعرف الجواب. تقول: أنا مستعدة للاختبار!"
+  },
+  "writing": {
+   "prompt": "اكتب وصفاً قصيراً لمدينتك قبل سنوات وبعد، في أربع جمل.",
+   "model": "Many years ago, my town was quiet. There were small shops. Now there is a big mall. I like my town because it is modern and friendly."
   }
  },
  {
@@ -8034,6 +8058,10 @@
    "title": "Ready for the History Test",
    "text": "Ali reads the test carefully. He chooses visited. He knows that didn't is followed by the base verb. He says, \"I am ready for the history test!\"",
    "meaning": "يقرأ علي الاختبار بعناية. يختار visited. يعرف أن didn't تتبعها الكلمة الأصلية. ويقول: أنا مستعد لاختبار التاريخ!"
+  },
+  "writing": {
+   "prompt": "اكتب ثلاث جمل عن شيء قديم رأيته في المتحف: ماذا كان، ومم صُنع، ومتى وجدوه.",
+   "model": "I saw an old jar at the museum. It was made of clay. People found it many years ago."
   }
  },
  {
@@ -9150,6 +9178,10 @@
    "title": "Ready for the Celebration Test",
    "text": "Malik reads the test. He chooses went for the past. He knows that didn't is followed by the base verb. He says, \"I am ready for the celebration test!\"",
    "meaning": "يقرأ مالك الاختبار. يختار went للماضي. يعرف أن didn't تتبعها الكلمة الأصلية. ويقول: أنا مستعد لاختبار الاحتفالات!"
+  },
+  "writing": {
+   "prompt": "اكتب دعوة لحفلة عيد ميلادك: التاريخ، والمكان، وما ستقدمه.",
+   "model": "You are invited to my birthday party on the fifteenth of June at the park at five o'clock. We will have games, a buffet and a big cake. Please wear your party hat!"
   }
  }
 ]
