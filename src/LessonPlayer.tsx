@@ -1,4 +1,4 @@
-import { Fragment, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, Lightbulb, RotateCcw } from 'lucide-react';
 import index from './curriculum/grade4-math.json';
 import part1 from './curriculum/grade4-math-lessons.json';
@@ -135,6 +135,8 @@ function saveProgress(p: Progress) { localStorage.setItem(PROGRESS_KEY, JSON.str
 export default function LessonPlayer() {
   const [openId, setOpenId] = useState<string | null>(null);
   const [progress, setProgress] = useState<Progress>(loadProgress);
+  const [semester, setSemester] = useState<number>(1);
+  const semesterLessons = LESSONS.filter(l => PART_OF[l.id] === semester);
 
   const lesson = LESSONS.find(l => l.id === openId) || null;
   if (!lesson) {
@@ -144,22 +146,24 @@ export default function LessonPlayer() {
         <h1>دروس الرياضيات</h1>
         <p className="lead">اختر الدرس، واتبع الخطوات بالترتيب، ثم حل التمارين. تنتقل إلى الدرس التالي بعد الإتقان.</p>
         <div className="library-list">
-          {LESSONS.map((l, i) => {
+          {[1, 2].map(n => (
+            <button key={n} onClick={() => setSemester(n)} style={{ opacity: semester === n ? 1 : 0.55 }}>
+              <b>{SEMESTER_NAME[n]}</b>
+              <small>{toAr(LESSONS.filter(l => PART_OF[l.id] === n).length)} دروس</small>
+            </button>
+          ))}
+        </div>
+        <h2 style={{ margin: '18px 0 6px', fontSize: 18 }}>{SEMESTER_NAME[semester]}</h2>
+        <div className="library-list">
+          {semesterLessons.map((l, i) => {
             const done = progress[l.id]?.passed;
-            const part = PART_OF[l.id];
-            const newSemester = i === 0 || PART_OF[LESSONS[i - 1].id] !== part;
             return (
-              <Fragment key={l.id}>
-                {newSemester && part && (
-                  <h2 style={{ margin: '18px 0 6px', fontSize: 18 }}>{SEMESTER_NAME[part]}</h2>
-                )}
-                <button onClick={() => setOpenId(l.id)}>
-                  <span>{toAr(i + 1)}</span>
-                  <b>{SYMBOL[l.id] ?? ''} {l.title}</b>
-                  <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
-                  <ChevronLeft size={17} />
-                </button>
-              </Fragment>
+              <button key={l.id} onClick={() => setOpenId(l.id)}>
+                <span>{toAr(i + 1)}</span>
+                <b>{SYMBOL[l.id] ?? ''} {l.title}</b>
+                <small>{done ? 'تم الإتقان ✓' : `ص ${toAr(l.bookPage)} في الكتاب`}</small>
+                <ChevronLeft size={17} />
+              </button>
             );
           })}
         </div>
