@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Check, ChevronLeft, Lightbulb, RotateCcw } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, Lightbulb, RotateCcw } from 'lucide-react';
 import part1 from './curriculum/grade4-math-lessons.json';
 import part2 from './curriculum/grade4-math-lessons-2.json';
 import part3 from './curriculum/grade4-math-lessons-3.json';
@@ -206,7 +206,7 @@ function LessonView({ lesson, onBack, onPassed, onFail, nextLesson, onGo }: {
 
   return (
     <section className="page-card">
-      <button className="soft-btn" onClick={onBack}>⮐ كل الدروس</button>
+      <button className="soft-btn" onClick={onBack}><ChevronRight size={16}/> كل الدروس</button>
       <div className="eyebrow">الصف الرابع · الرياضيات · ص {toAr(lesson.bookPage)} في الكتاب</div>
       <h1>{lesson.title}</h1>
       <p className="lead"><b>هدف الدرس:</b> {lesson.goal}</p>
