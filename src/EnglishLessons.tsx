@@ -8,6 +8,7 @@ type Practice = { question: string; answer: string };
 type Lesson = {
   id: string; title: string; titleAr: string; bookPage: number; unit: string; semester: number; goal: string;
   steps: Step[]; examples: Example[]; practice: Practice[];
+  methods?: { name: string; steps: Step[] }[];
   mastery: { passCount: number; outOf: number; onFail: string };
 };
 
@@ -85,6 +86,8 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
   lesson: Lesson; onBack: () => void; onResult: (passed: boolean, correct: number) => void;
 }) {
   const [stepIdx, setStepIdx] = useState(0);
+  const [methodIdx, setMethodIdx] = useState(0);
+  const steps = methodIdx === 0 ? lesson.steps : (lesson.methods?.[methodIdx - 1]?.steps ?? lesson.steps);
   const [phase, setPhase] = useState<'learn' | 'practice'>('learn');
   const [answers, setAnswers] = useState<string[]>(() => lesson.practice.map(() => ''));
   const [checked, setChecked] = useState(false);
@@ -92,7 +95,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
 
   const correct = lesson.practice.filter((p, i) => isCorrect(answers[i], p.answer)).length;
   const passed = correct >= lesson.mastery.passCount;
-  const step = lesson.steps[stepIdx];
+  const step = steps[stepIdx];
 
   if (phase === 'learn') {
     return (
@@ -101,8 +104,19 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
         <div className="eyebrow">الوحدة: {lesson.unit} · ص {toAr(lesson.bookPage)} في الكتاب</div>
         <h1>{lesson.titleAr}</h1>
         <p className="lead"><b>الهدف:</b> {lesson.goal}</p>
+        {lesson.methods && lesson.methods.length > 0 && (
+          <div className="help-row" style={{ flexWrap: 'wrap' }}>
+            {['الطريقة الأساسية', ...lesson.methods.map(m => m.name)].map((name, i) => (
+              <button
+                key={i}
+                className={i === methodIdx ? 'primary-btn' : 'soft-btn'}
+                onClick={() => { setMethodIdx(i); setStepIdx(0); }}
+              >{name}</button>
+            ))}
+          </div>
+        )}
         <div className="question-card">
-          <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(lesson.steps.length)}</div>
+          <div className="eyebrow">الخطوة {toAr(stepIdx + 1)} من {toAr(steps.length)}</div>
           <h2 style={{ fontSize: 18 }}>{step.title}</h2>
           <p>{step.text}</p>
           {step.table && (
@@ -113,7 +127,7 @@ function EnglishLessonView({ lesson, onBack, onResult }: {
           )}
           <div className="help-row">
             <button className="soft-btn" disabled={stepIdx === 0} onClick={() => setStepIdx(stepIdx - 1)}>السابق</button>
-            {stepIdx < lesson.steps.length - 1
+            {stepIdx < steps.length - 1
               ? <button className="primary-btn" onClick={() => setStepIdx(stepIdx + 1)}>التالي</button>
               : <button className="primary-btn" onClick={() => setPhase('practice')}>ابدأ التمارين</button>}
           </div>
