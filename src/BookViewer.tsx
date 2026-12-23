@@ -169,6 +169,10 @@ export default function BookViewer() {
       {!file && (
         <div className="book-shelf">
           <p className="lead">اختر الصف ثم اختر الكتاب، ثم افتح ملف PDF الموجود على جهازك.</p>
+          <a className="book-card" href="https://ict.moe.gov.om/book/" target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#f0fdf4', border: '0.5px solid #bbf7d0', borderRadius: 12, padding: 12, margin: '8px 0' }}>
+            <b>مكتبة المناهج العُمانية</b>
+            <small> (الموقع الرسمي لوزارة التربية والتعليم)</small>
+          </a>
           {[3, 4, 5, 6].map(g => (
             <div key={g} className="book-shelf-grade">
               <h2>الصف {g === 3 ? 'الثالث' : g === 4 ? 'الرابع' : g === 5 ? 'الخامس' : 'السادس'}</h2>
