@@ -1,5 +1,338 @@
 [
  {
+  "id": "g4e-u1-l1",
+  "title": "Vocabulary: school subjects and places",
+  "titleAr": "المفردات: مواد المدرسة وأماكنها",
+  "bookPage": 15,
+  "unit": "New school",
+  "semester": 1,
+  "goal": "أن تنطق أسماء مواد المدرسة وأماكنها بالإنجليزية، وتفهم معناها بالعربية، وتستعملها في جملة بسيطة.",
+  "steps": [
+   {
+    "title": "أولاً: مواد المدرسة",
+    "text": "هذه كلمات نستعملها لنتكلم عن الدروس. استمع إلى الكلمة وكررها بصوت عالٍ، ولاحظ أن الاختصار P.E. يعني التربية البدنية.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "Maths",
+       "الرياضيات"
+      ],
+      [
+       "Science",
+       "العلوم"
+      ],
+      [
+       "Arabic",
+       "اللغة العربية"
+      ],
+      [
+       "Islamic Studies",
+       "التربية الإسلامية"
+      ],
+      [
+       "English",
+       "اللغة الإنجليزية"
+      ],
+      [
+       "Social Studies",
+       "الدراسات الاجتماعية"
+      ],
+      [
+       "P.E.",
+       "التربية البدنية"
+      ],
+      [
+       "ICT",
+       "تقنية المعلومات"
+      ],
+      [
+       "Art",
+       "الفن"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: أماكن في المدرسة",
+    "text": "هذه أماكن نجدها داخل المدرسة، وكل مكان له اسم خاص بالإنجليزية.",
+    "table": {
+     "headers": [
+      "English",
+      "العربية"
+     ],
+     "rows": [
+      [
+       "science lab",
+       "مختبر العلوم"
+      ],
+      [
+       "headteacher",
+       "مدير المدرسة"
+      ],
+      [
+       "school nurse",
+       "ممرضة المدرسة"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: كيف نسأل عن المادة؟",
+    "text": "نسأل بالجملة: What subject do you have now? أي: ما المادة التي عندك الآن؟ وللإجابة نقول: I have Science now. أي: عندي العلوم الآن."
+   },
+   {
+    "title": "رابعاً: تدرّب على الكلمات",
+    "text": "اقرأ الكلمات بصوت عالٍ، ثم أغلق الكتاب واكتب كل كلمة بالعربية من ذاكرتك. ثم راجع نفسك."
+   }
+  ],
+  "examples": [
+   {
+    "question": "ما معنى Art؟",
+    "solution": "Art تعني الفن، وهي المادة التي نرسم فيها ونلوّن."
+   },
+   {
+    "question": "ما المادة التي تُستعمل فيها الأرقام والحساب؟",
+    "solution": "هي Maths، أي الرياضيات."
+   },
+   {
+    "question": "أين نذهب إذا احتجنا إلى إسعاف؟",
+    "solution": "نذهب إلى school nurse، أي ممرضة المدرسة."
+   }
+  ],
+  "practice": [
+   {
+    "question": "ما معنى Art بالعربية؟",
+    "answer": "الفن"
+   },
+   {
+    "question": "كيف نقول 'التربية البدنية' بالإنجليزية؟",
+    "answer": "P.E."
+   },
+   {
+    "question": "ما الكلمة الإنجليزية لـ 'مختبر العلوم'؟",
+    "answer": "science lab"
+   },
+   {
+    "question": "أي كلمة لا تنتمي للمواد: Maths، Art، Tuesday؟",
+    "answer": "Tuesday"
+   },
+   {
+    "question": "من الشخص الذي يساعد الطلاب عندما يمرضون؟",
+    "answer": "school nurse"
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u1-l3",
+  "title": "Grammar: days and times with on and at",
+  "titleAr": "القواعد: الأيام والأوقات مع on و at",
+  "bookPage": 18,
+  "unit": "New school",
+  "semester": 1,
+  "goal": "أن تستعمل on مع الأيام، وat مع الساعات، وتكتب جملة عن جدول حصصك.",
+  "steps": [
+   {
+    "title": "أولاً: on مع الأيام",
+    "text": "نستعمل on قبل اليوم. مثال: on Monday أي يوم الاثنين. وإذا كان الكلام عن كل أسبوع نضيف s إلى اليوم: on Mondays أي كل يوم اثنين.",
+    "table": {
+     "headers": [
+      "الجملة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "We have Art on Wednesday.",
+       "عندنا الفن يوم الأربعاء."
+      ],
+      [
+       "We have Science on Sundays.",
+       "عندنا العلوم كل يوم أحد."
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: at مع الوقت",
+    "text": "نستعمل at قبل الساعة. مثال: at eight o'clock أي الساعة الثامنة. وربع الساعة نقول quarter past، ونصفها half past.",
+    "table": {
+     "headers": [
+      "الوقت",
+      "الكتابة بالإنجليزية"
+     ],
+     "rows": [
+      [
+       "8:00",
+       "at eight o'clock"
+      ],
+      [
+       "9:15",
+       "at quarter past nine"
+      ],
+      [
+       "10:30",
+       "at half past ten"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثالثاً: ركّب الجملة",
+    "text": "الترتيب هو: الفاعل + have + المادة + on + اليوم + at + الوقت. مثال: We have Maths on Tuesdays at quarter past eleven."
+   },
+   {
+    "title": "رابعاً: تنبيه",
+    "text": "لا نقول on eight ولا at Sunday. on للأيام، و at للساعات."
+   }
+  ],
+  "examples": [
+   {
+    "question": "اكمل: We have ICT ___ Mondays.",
+    "solution": "on، لأن قبل الأيام نستعمل on."
+   },
+   {
+    "question": "اكمل: The bell rings ___ half past seven.",
+    "solution": "at، لأن قبل الوقت نستعمل at."
+   },
+   {
+    "question": "كوّن جملة عن حصة الفن يوم الخميس الساعة تسعة.",
+    "solution": "We have Art on Thursdays at nine o'clock."
+   }
+  ],
+  "practice": [
+   {
+    "question": "اكمل: We have Art ___ Wednesday.",
+    "answer": "on"
+   },
+   {
+    "question": "اكمل: The first lesson starts ___ eight o'clock.",
+    "answer": "at"
+   },
+   {
+    "question": "صحّح الجملة: We have English at Sunday.",
+    "answer": "We have English on Sunday."
+   },
+   {
+    "question": "اكتب الوقت 9:15 بالإنجليزية.",
+    "answer": "at quarter past nine"
+   },
+   {
+    "question": "ترجم: عندنا الرياضيات يوم الثلاثاء.",
+    "answer": "We have Maths on Tuesday."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
+  "id": "g4e-u1-l4",
+  "title": "Vocabulary and grammar: adverbs of frequency",
+  "titleAr": "المفردات والقواعد: ظروف التكرار",
+  "bookPage": 19,
+  "unit": "New school",
+  "semester": 1,
+  "goal": "أن تستعمل always وoften وsometimes وnever، وتضعها في المكان الصحيح داخل الجملة.",
+  "steps": [
+   {
+    "title": "أولاً: ما هي ظروف التكرار؟",
+    "text": "هي كلمات تخبرنا كم مرة يحدث الشيء. من الأكثر إلى الأقل: always دائماً، often غالباً، sometimes أحياناً، never أبداً.",
+    "table": {
+     "headers": [
+      "الكلمة",
+      "المعنى",
+      "التكرار التقريبي"
+     ],
+     "rows": [
+      [
+       "always",
+       "دائماً",
+       "١٠٠٪"
+      ],
+      [
+       "often",
+       "غالباً",
+       "كثيراً"
+      ],
+      [
+       "sometimes",
+       "أحياناً",
+       "قليلاً"
+      ],
+      [
+       "never",
+       "أبداً",
+       "٠٪"
+      ]
+     ]
+    }
+   },
+   {
+    "title": "ثانياً: مكان الكلمة في الجملة",
+    "text": "نضع الكلمة قبل الفعل العادي. مثال: I always walk to school. أما مع الفعل to be فنضعها بعده: I am always on time."
+   },
+   {
+    "title": "ثالثاً: الجمل المنفية والمثبتة",
+    "text": "مع never لا نستعمل not. نقول: She never comes late. ولا نقول: She doesn't never come late."
+   },
+   {
+    "title": "رابعاً: الترتيب الصحيح",
+    "text": "اسأل نفسك: أين مكان الكلمة؟ قبل الفعل أو بعد to be. ثم اكتب الجملة مرتبة."
+   }
+  ],
+  "examples": [
+   {
+    "question": "رتّب: I / always / go / to school.",
+    "solution": "I always go to school."
+   },
+   {
+    "question": "ضع often في الجملة: She plays tennis.",
+    "solution": "She often plays tennis."
+   },
+   {
+    "question": "ضع sometimes في الجملة: We are late.",
+    "solution": "We are sometimes late."
+   }
+  ],
+  "practice": [
+   {
+    "question": "رتّب: they / sometimes / read / books.",
+    "answer": "They sometimes read books."
+   },
+   {
+    "question": "ترجم كلمة 'أبداً' إلى الإنجليزية.",
+    "answer": "never"
+   },
+   {
+    "question": "ضع always في الجملة: He is on time.",
+    "answer": "He is always on time."
+   },
+   {
+    "question": "صحّح الجملة: She doesn't never come late.",
+    "answer": "She never comes late."
+   },
+   {
+    "question": "ضع often في الجملة: I play football.",
+    "answer": "I often play football."
+   }
+  ],
+  "mastery": {
+   "passCount": 4,
+   "outOf": 5,
+   "onFail": "يعود الطالب إلى الشرح ويعيد التمارين التي أخطأ فيها فقط، ثم يجيب عليها من جديد."
+  }
+ },
+ {
   "id": "g4e-u1-l5",
   "title": "Culture: unusual schools around the world",
   "titleAr": "ثقافة: مدارس غير عادية حول العالم",
@@ -283,7 +616,7 @@
   ],
   "examples": [
    {
-    "question": "ما الكلمة التي تقافي fly؟",
+    "question": "ما الكلمة التي تشبه fly في صوت آخرها؟",
     "solution": "try، لأن الكلمتين تنتهيان بالصوت نفسه."
    }
   ],
@@ -293,7 +626,7 @@
     "answer": "sky"
    },
    {
-    "question": "أي كلمة تقافي 'fly'؟ (cry / cup)",
+    "question": "أي كلمة تشبه في صوت آخرها 'fly'؟ (cry / cup)",
     "answer": "cry"
    },
    {
