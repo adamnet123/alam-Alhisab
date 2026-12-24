@@ -158,8 +158,6 @@ export default function ArabicGames({ subject }: { subject?: string }) {
         <div>
           <button className="soft-btn" onClick={() => setOpenId(null)}>رجوع إلى العناصر</button>
           <h2>{item.title}</h2>
-          <p className="lead">ص {toAr(item.bookPage)} في الكتاب</p>
-          {item.note && <p>{item.note}</p>}
           {item.explain && (
             <div className="help-row" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
               <h3>شرح الدرس</h3>
@@ -167,6 +165,8 @@ export default function ArabicGames({ subject }: { subject?: string }) {
               {item.explain.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
             </div>
           )}
+          <p className="lead">ص {toAr(item.bookPage)} في الكتاب</p>
+          {item.note && <p>{item.note}</p>}
           {item.games.length === 0 && <p>{item.pending ?? 'لا توجد ألعاب بعد.'}</p>}
           {item.games.map((g, i) => <GameCard key={i} g={g} />)}
         </div>
