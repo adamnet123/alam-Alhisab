@@ -7,6 +7,7 @@ import data4 from './curriculum/islamic-s1-unit2.json';
 import data5 from './curriculum/islamic-s2-unit1.json';
 import data6 from './curriculum/islamic-s2-unit2.json';
 import data7 from './curriculum/citizenship-s1.json';
+import data8 from './curriculum/citizenship-s2.json';
 
 type Pair = [string, string];
 type Game = {
@@ -19,7 +20,7 @@ type Game = {
 type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string };
 type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
 
-const DOCS = [data as Doc, data2 as Doc, data3 as Doc, data4 as Doc, data5 as Doc, data6 as Doc, data7 as Doc];
+const DOCS = [data as Doc, data2 as Doc, data3 as Doc, data4 as Doc, data5 as Doc, data6 as Doc, data7 as Doc, data8 as Doc];
 const AR = '٠١٢٣٤٥٦٧٨٩';
 const toAr = (n: number | string) => String(n).replace(/[0-9]/g, d => AR[Number(d)]);
 const norm = (s: string) => s.replace(/[.,!?؟،]/g, '').replace(/\s+/g, ' ').trim();
