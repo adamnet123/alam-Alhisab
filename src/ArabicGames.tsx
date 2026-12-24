@@ -1,0 +1,155 @@
+import { useState } from 'react';
+import { Check, ChevronLeft, RotateCcw } from 'lucide-react';
+import data from './curriculum/arabic-s2-theme1.json';
+
+type Pair = [string, string];
+type Game = {
+  kind: string; name: string; rules: string;
+  pairs?: Pair[];
+  order?: string[];
+  questions?: { q: string; a: string }[];
+  choices?: { task: string; good: boolean }[];
+};
+type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string };
+type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
+
+const DOC = data as Doc;
+const AR = '٠١٢٣٤٥٦٧٨٩';
+const toAr = (n: number | string) => String(n).replace(/[0-9]/g, d => AR[Number(d)]);
+const norm = (s: string) => s.replace(/[.,!?؟،]/g, '').replace(/\s+/g, ' ').trim();
+const shuffle = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
+
+function PairsGame({ pairs }: { pairs: Pair[] }) {
+  const options = shuffle(pairs.map(p => p[1]));
+  const [picks, setPicks] = useState<Record<number, string>>({});
+  const [checked, setChecked] = useState(false);
+  const score = pairs.filter((p, i) => picks[i] === p[1]).length;
+  return (
+    <div>
+      {pairs.map((p, i) => (
+        <div key={i} className="help-row" style={{ alignItems: 'center' }}>
+          <b style={{ minWidth: 120 }}>{p[0]}</b>
+          <select value={picks[i] ?? ''} onChange={e => setPicks({ ...picks, [i]: e.target.value })}>
+            <option value="">اختر</option>
+            {options.map(o => <option key={o} value={o}>{o}</option>)}
+          </select>
+          {checked && <span>{picks[i] === p[1] ? '✓' : '✗'}</span>}
+        </div>
+      ))}
+      <div className="help-row">
+        <button className="primary-btn" onClick={() => setChecked(true)}>تحقق <Check size={16} /></button>
+        {checked && <span>النتيجة: {toAr(score)} من {toAr(pairs.length)}</span>}
+      </div>
+    </div>
+  );
+}
+
+function OrderGame({ order }: { order: string[] }) {
+  const [shuffled] = useState(() => shuffle(order));
+  const [seq, setSeq] = useState<string[]>([]);
+  const [checked, setChecked] = useState(false);
+  const ok = seq.length === order.length && seq.every((s, i) => s === order[i]);
+  return (
+    <div>
+      <p>اضغط العبارات بالترتيب الصحيح:</p>
+      <div className="help-row" style={{ flexWrap: 'wrap' }}>
+        {shuffled.filter(s => !seq.includes(s)).map(s => (
+          <button key={s} className="soft-btn" onClick={() => setSeq([...seq, s])}>{s}</button>
+        ))}
+      </div>
+      <ol>{seq.map(s => <li key={s}>{s}</li>)}</ol>
+      <div className="help-row">
+        <button className="primary-btn" onClick={() => setChecked(true)}>تحقق <Check size={16} /></button>
+        <button className="soft-btn" onClick={() => { setSeq([]); setChecked(false); }}><RotateCcw size={15} /> إعادة</button>
+        {checked && <span>{ok ? 'ترتيب صحيح، أحسنت!' : 'ليس بعد، جرّب مرة أخرى.'}</span>}
+      </div>
+    </div>
+  );
+}
+
+function QuestionsGame({ questions }: { questions: { q: string; a: string }[] }) {
+  const [answers, setAnswers] = useState<Record<number, string>>({});
+  const [checked, setChecked] = useState(false);
+  return (
+    <div>
+      {questions.map((x, i) => (
+        <div key={i} style={{ marginBottom: 8 }}>
+          <p>{x.q}</p>
+          <input value={answers[i] ?? ''} onChange={e => setAnswers({ ...answers, [i]: e.target.value })} placeholder="اكتب إجابتك" />
+          {checked && <span style={{ marginInlineStart: 8 }}>{norm(answers[i] ?? '') === norm(x.a) ? '✓' : `الجواب: ${x.a}`}</span>}
+        </div>
+      ))}
+      <button className="primary-btn" onClick={() => setChecked(true)}>تحقق <Check size={16} /></button>
+    </div>
+  );
+}
+
+function ChoicesGame({ choices }: { choices: { task: string; good: boolean }[] }) {
+  const [picks, setPicks] = useState<Record<number, boolean>>({});
+  const [checked, setChecked] = useState(false);
+  const score = choices.filter((c, i) => picks[i] === c.good).length;
+  return (
+    <div>
+      {choices.map((c, i) => (
+        <div key={i} className="help-row" style={{ alignItems: 'center' }}>
+          <span style={{ minWidth: 200 }}>{c.task}</span>
+          <button className={picks[i] === true ? 'primary-btn' : 'soft-btn'} onClick={() => setPicks({ ...picks, [i]: true })}>مفيد</button>
+          <button className={picks[i] === false ? 'primary-btn' : 'soft-btn'} onClick={() => setPicks({ ...picks, [i]: false })}>غير مفيد</button>
+          {checked && <span>{picks[i] === c.good ? '✓' : '✗'}</span>}
+        </div>
+      ))}
+      <div className="help-row">
+        <button className="primary-btn" onClick={() => setChecked(true)}>تحقق <Check size={16} /></button>
+        {checked && <span>النتيجة: {toAr(score)} من {toAr(choices.length)}</span>}
+      </div>
+    </div>
+  );
+}
+
+function GameCard({ g }: { g: Game }) {
+  return (
+    <div className="question-card">
+      <div className="eyebrow">{g.kind}</div>
+      <h3>{g.name}</h3>
+      <p className="lead">{g.rules}</p>
+      {g.pairs && <PairsGame pairs={g.pairs} />}
+      {g.order && <OrderGame order={g.order} />}
+      {g.questions && <QuestionsGame questions={g.questions} />}
+      {g.choices && <ChoicesGame choices={g.choices} />}
+    </div>
+  );
+}
+
+export default function ArabicGames() {
+  const [openId, setOpenId] = useState<string | null>(null);
+  const item = DOC.items.find(i => i.id === openId);
+  return (
+    <section className="page-card">
+      <div className="eyebrow">{DOC.subject} · الصف {toAr(DOC.grade)} · {DOC.book}</div>
+      <h1>{DOC.theme}</h1>
+      <p className="lead">{DOC.note}</p>
+      {!item && (
+        <div className="library-list">
+          {DOC.items.map((it, i) => (
+            <button key={it.id} onClick={() => setOpenId(it.id)}>
+              <span>{toAr(i + 1)}</span>
+              <b>{it.title}</b>
+              <small>{it.games.length ? `${toAr(it.games.length)} ألعاب · ص ${toAr(it.bookPage)}` : `قيد الإعداد · ص ${toAr(it.bookPage)}`}</small>
+              <ChevronLeft size={17} />
+            </button>
+          ))}
+        </div>
+      )}
+      {item && (
+        <div>
+          <button className="soft-btn" onClick={() => setOpenId(null)}>رجوع إلى العناصر</button>
+          <h2>{item.title}</h2>
+          <p className="lead">ص {toAr(item.bookPage)} في الكتاب</p>
+          {item.note && <p>{item.note}</p>}
+          {item.games.length === 0 && <p>{item.pending ?? 'لا توجد ألعاب بعد.'}</p>}
+          {item.games.map((g, i) => <GameCard key={i} g={g} />)}
+        </div>
+      )}
+    </section>
+  );
+}
