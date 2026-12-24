@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Check, ChevronLeft, RotateCcw } from 'lucide-react';
 import data from './curriculum/arabic-s2-theme1.json';
+import data2 from './curriculum/arabic-s2-theme2.json';
 
 type Pair = [string, string];
 type Game = {
@@ -13,7 +14,7 @@ type Game = {
 type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string };
 type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
 
-const DOC = data as Doc;
+const DOCS = [data as Doc, data2 as Doc];
 const AR = '٠١٢٣٤٥٦٧٨٩';
 const toAr = (n: number | string) => String(n).replace(/[0-9]/g, d => AR[Number(d)]);
 const norm = (s: string) => s.replace(/[.,!?؟،]/g, '').replace(/\s+/g, ' ').trim();
@@ -121,10 +122,13 @@ function GameCard({ g }: { g: Game }) {
 }
 
 export default function ArabicGames() {
+  const [docIdx, setDocIdx] = useState(0);
   const [openId, setOpenId] = useState<string | null>(null);
+  const DOC = DOCS[docIdx];
   const item = DOC.items.find(i => i.id === openId);
   return (
     <section className="page-card">
+      <div className="help-row">{DOCS.map((d, i) => <button key={i} className={i === docIdx ? 'primary-btn' : 'soft-btn'} onClick={() => { setDocIdx(i); setOpenId(null); }}>{d.theme}</button>)}</div>
       <div className="eyebrow">{DOC.subject} · الصف {toAr(DOC.grade)} · {DOC.book}</div>
       <h1>{DOC.theme}</h1>
       <p className="lead">{DOC.note}</p>
