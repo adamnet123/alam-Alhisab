@@ -18,7 +18,7 @@ type Game = {
   questions?: { q: string; a: string }[];
   choices?: { task: string; good: boolean }[];
 };
-type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string };
+type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string; explain?: { paragraphs: string[]; svg?: string } };
 type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
 
 const DOCS = [data as Doc, data2 as Doc, data3 as Doc, data4 as Doc, data5 as Doc, data6 as Doc, data7 as Doc, data8 as Doc, data9 as Doc];
@@ -160,6 +160,13 @@ export default function ArabicGames({ subject }: { subject?: string }) {
           <h2>{item.title}</h2>
           <p className="lead">ص {toAr(item.bookPage)} في الكتاب</p>
           {item.note && <p>{item.note}</p>}
+          {item.explain && (
+            <div className="help-row" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
+              <h3>شرح الدرس</h3>
+              {item.explain.svg && <div dangerouslySetInnerHTML={{ __html: item.explain.svg }} />}
+              {item.explain.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
+            </div>
+          )}
           {item.games.length === 0 && <p>{item.pending ?? 'لا توجد ألعاب بعد.'}</p>}
           {item.games.map((g, i) => <GameCard key={i} g={g} />)}
         </div>
