@@ -10,6 +10,8 @@ import data7 from './curriculum/citizenship-s1.json';
 import data8 from './curriculum/citizenship-s2.json';
 import data9 from './curriculum/science-s1.json';
 
+const asset = (p: string) => import.meta.env.BASE_URL + p.replace(/^\//, '');
+
 type Pair = [string, string];
 type Game = {
   kind: string; name: string; rules: string;
@@ -164,7 +166,7 @@ export default function ArabicGames({ subject }: { subject?: string }) {
               {item.explain.img && (
                 <div>
                   <div style={{ position: 'relative', maxWidth: 414, margin: '0 auto' }}>
-                    <img src={item.explain.img.src} alt={item.title} style={{ width: '100%', display: 'block' }} />
+                    <img src={asset(item.explain.img.src)} alt={item.title} style={{ width: '100%', display: 'block' }} />
                     {item.explain.img.marks.map(m => (
                       <span key={m.n} style={{ position: 'absolute', left: `${m.x}%`, top: `${m.y}%`, transform: 'translate(-50%, -50%)', background: '#0f766e', color: '#fff', borderRadius: '50%', width: 26, height: 26, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', fontSize: 14 }}>{toAr(m.n)}</span>
                     ))}
@@ -174,7 +176,7 @@ export default function ArabicGames({ subject }: { subject?: string }) {
                   </ol>
                 </div>
               )}
-              {item.explain.photo && <img src={item.explain.photo} alt={item.title} style={{ width: '100%', maxWidth: 520, margin: '0 auto', display: 'block', borderRadius: 12 }} />}
+              {item.explain.photo && <img src={asset(item.explain.photo)} alt={item.title} style={{ width: '100%', maxWidth: 520, margin: '0 auto', display: 'block', borderRadius: 12 }} />}
               {item.explain.svg && <div dangerouslySetInnerHTML={{ __html: item.explain.svg }} />}
               {item.explain.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
             </div>
