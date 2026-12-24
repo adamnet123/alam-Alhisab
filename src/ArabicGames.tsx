@@ -18,7 +18,7 @@ type Game = {
   questions?: { q: string; a: string }[];
   choices?: { task: string; good: boolean }[];
 };
-type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string; explain?: { paragraphs: string[]; svg?: string; img?: { src: string; marks: { n: number; x: number; y: number; name: string; detail: string }[] } } };
+type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string; explain?: { paragraphs: string[]; svg?: string; photo?: string; img?: { src: string; marks: { n: number; x: number; y: number; name: string; detail: string }[] } } };
 type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
 
 const DOCS = [data as Doc, data2 as Doc, data3 as Doc, data4 as Doc, data5 as Doc, data6 as Doc, data7 as Doc, data8 as Doc, data9 as Doc];
@@ -174,6 +174,7 @@ export default function ArabicGames({ subject }: { subject?: string }) {
                   </ol>
                 </div>
               )}
+              {item.explain.photo && <img src={item.explain.photo} alt={item.title} style={{ width: '100%', maxWidth: 520, margin: '0 auto', display: 'block', borderRadius: 12 }} />}
               {item.explain.svg && <div dangerouslySetInnerHTML={{ __html: item.explain.svg }} />}
               {item.explain.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
             </div>
