@@ -18,7 +18,7 @@ type Game = {
   questions?: { q: string; a: string }[];
   choices?: { task: string; good: boolean }[];
 };
-type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string; explain?: { paragraphs: string[]; svg?: string } };
+type Item = { id: string; title: string; bookPage: number; type: string; games: Game[]; pending?: string; note?: string; explain?: { paragraphs: string[]; svg?: string; img?: { src: string; marks: { n: number; x: number; y: number; name: string; detail: string }[] } } };
 type Doc = { subject: string; grade: number; semester: number; book: string; theme: string; note: string; items: Item[] };
 
 const DOCS = [data as Doc, data2 as Doc, data3 as Doc, data4 as Doc, data5 as Doc, data6 as Doc, data7 as Doc, data8 as Doc, data9 as Doc];
@@ -161,6 +161,19 @@ export default function ArabicGames({ subject }: { subject?: string }) {
           {item.explain && (
             <div className="help-row" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
               <h3>شرح الدرس</h3>
+              {item.explain.img && (
+                <div>
+                  <div style={{ position: 'relative', maxWidth: 414, margin: '0 auto' }}>
+                    <img src={item.explain.img.src} alt={item.title} style={{ width: '100%', display: 'block' }} />
+                    {item.explain.img.marks.map(m => (
+                      <span key={m.n} style={{ position: 'absolute', left: `${m.x}%`, top: `${m.y}%`, transform: 'translate(-50%, -50%)', background: '#0f766e', color: '#fff', borderRadius: '50%', width: 26, height: 26, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', fontSize: 14 }}>{toAr(m.n)}</span>
+                    ))}
+                  </div>
+                  <ol style={{ paddingRight: 20 }}>
+                    {item.explain.img.marks.map(m => <li key={m.n}><b>{m.name}:</b> {m.detail}</li>)}
+                  </ol>
+                </div>
+              )}
               {item.explain.svg && <div dangerouslySetInnerHTML={{ __html: item.explain.svg }} />}
               {item.explain.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
             </div>
