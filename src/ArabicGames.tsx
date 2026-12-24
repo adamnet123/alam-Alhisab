@@ -10,7 +10,7 @@ import data7 from './curriculum/citizenship-s1.json';
 import data8 from './curriculum/citizenship-s2.json';
 import data9 from './curriculum/science-s1.json';
 
-const asset = (p: string) => import.meta.env.BASE_URL + p.replace(/^\//, '');
+const asset = (p: string) => ((import.meta as unknown as { env: { BASE_URL: string } }).env.BASE_URL) + p.replace(/^\//, '');
 
 type Pair = [string, string];
 type Game = {
