@@ -133,9 +133,12 @@ export default function ArabicGames() {
   const [openId, setOpenId] = useState<string | null>(null);
   const DOC = DOCS[docIdx];
   const item = DOC.items.find(i => i.id === openId);
+  const subjects = Array.from(new Set(DOCS.map(d => d.subject)));
+  const themes = DOCS.map((d, i) => ({ d, i })).filter(x => x.d.subject === DOC.subject);
   return (
     <section className="page-card">
-      <div className="help-row">{DOCS.map((d, i) => <button key={i} className={i === docIdx ? 'primary-btn' : 'soft-btn'} onClick={() => { setDocIdx(i); setOpenId(null); }}>{d.theme}</button>)}</div>
+      <div className="help-row">{subjects.map(sub => <button key={sub} className={sub === DOC.subject ? 'primary-btn' : 'soft-btn'} onClick={() => { setDocIdx(DOCS.findIndex(d => d.subject === sub)); setOpenId(null); }}>{sub}</button>)}</div>
+      {themes.length > 1 && <div className="help-row">{themes.map(({ d, i }) => <button key={i} className={i === docIdx ? 'primary-btn' : 'soft-btn'} onClick={() => { setDocIdx(i); setOpenId(null); }}>{d.theme}</button>)}</div>}
       <div className="eyebrow">{DOC.subject} · الصف {toAr(DOC.grade)} · {DOC.book}</div>
       <h1>{DOC.theme}</h1>
       <p className="lead">{DOC.note}</p>
