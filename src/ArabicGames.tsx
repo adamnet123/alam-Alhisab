@@ -28,7 +28,7 @@ const norm = (s: string) => s.replace(/[.,!?؟،]/g, '').replace(/\s+/g, ' ').tr
 const shuffle = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
 
 function PairsGame({ pairs }: { pairs: Pair[] }) {
-  const options = shuffle(pairs.map(p => p[1]));
+  const [options] = useState(() => shuffle(pairs.map(p => p[1])));
   const [picks, setPicks] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState(false);
   const score = pairs.filter((p, i) => picks[i] === p[1]).length;
