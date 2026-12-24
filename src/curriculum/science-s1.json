@@ -1164,7 +1164,7 @@
           "عند تسخين المادة الصلبة نسجل الوقت ودرجة الحرارة لنرى متى تبدأ في الانصهار.",
           "عند التسخين نحذر من الحرارة الشديدة، ونستعمل مصدر حرارة هادئاً تحت المراقبة."
         ],
-        "svg": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:360px;width:100%\"><rect x=\"20\" y=\"60\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"2.5\"/><rect x=\"135\" y=\"60\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"2.5\"/><rect x=\"250\" y=\"60\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"2.5\"/><text x=\"65\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">الشمع</text><text x=\"180\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">الزبدة</text><text x=\"295\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">الثلج</text><text x=\"65\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">درجة انصهار مختلفة</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">لكل مادة</text><text x=\"295\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#0f766e\">عند التسخين</text></svg>"
+        "photo": "/science/sci-3-5.jpg"
       }
     },
     {
